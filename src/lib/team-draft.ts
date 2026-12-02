@@ -96,8 +96,21 @@ function draftPageCopy(markdown: string): string {
   if (afterHeading === -1) {
     return "";
   }
-  const nextSection = markdown.indexOf("\n## ", afterHeading);
-  const section = markdown.slice(afterHeading + 1, nextSection === -1 ? undefined : nextSection);
+  // Blog essays use ## H2s inside draft copy. End at known trailer sections,
+  // not at the first nested ## heading.
+  const endMarkers = [
+    "\n## Internal-link checklist",
+    "\n## Humanizer notes",
+    "\n## Open questions",
+  ];
+  let end = -1;
+  for (const endMarker of endMarkers) {
+    const at = markdown.indexOf(endMarker, afterHeading);
+    if (at !== -1 && (end === -1 || at < end)) {
+      end = at;
+    }
+  }
+  const section = markdown.slice(afterHeading + 1, end === -1 ? undefined : end);
   return section.trim();
 }
 
