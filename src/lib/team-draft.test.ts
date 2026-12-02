@@ -70,3 +70,43 @@ test("legal and home drafts do not replace the live body", () => {
   assert.equal(usageForMarketingPath("/blog/the-hand-off-gap"), "blog-revision");
   assert.equal(marketingDocumentId("/"), "marketingPage.home");
 });
+
+test("blog revision drafts keep essay h2 sections through the closer", () => {
+  const handOff = readFileSync(
+    path.join(
+      process.cwd(),
+      "marketing/drafts/agentomatic/team/live-and-company/the-hand-off-gap.md"
+    ),
+    "utf8"
+  );
+  const draft = parseTeamDraft(handOff);
+
+  assert.equal(draft.path, "/blog/the-hand-off-gap");
+  assert.equal(draft.h1, "The Hand-off Gap");
+  assert.equal(
+    draft.seoTitle,
+    "the hand-off gap: first telling doesn't travel | agentomatic"
+  );
+
+  const headings = draft.body.flatMap((block) => {
+    if (!isTextBlock(block) || block.style !== "h2") {
+      return [];
+    }
+    const child = block.children?.[0];
+    return child && "text" in child && typeof child.text === "string" ? [child.text] : [];
+  });
+  assert.equal(headings.includes("What Invisible Labour And The Interruption Tax Don't Cover"), true);
+  assert.equal(headings.includes("The Second Telling"), true);
+  assert.equal(headings.some((heading) => heading.includes("Internal-link")), false);
+
+  const linkedWarmTransfer = draft.body.some((block) => {
+    if (!isTextBlock(block) || !block.markDefs) {
+      return false;
+    }
+    return block.markDefs.some(
+      (mark) => mark._type === "link" && mark.href === "/warm-transfer"
+    );
+  });
+  assert.equal(linkedWarmTransfer, true);
+  assert.ok(draft.body.length > 20);
+});
