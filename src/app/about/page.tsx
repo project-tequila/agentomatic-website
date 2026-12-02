@@ -1,17 +1,32 @@
 import type { Metadata } from "next";
 
 import { SiteCard, SiteMain, SitePageHeader } from "@/components/site/marketing-page";
+import { SanityMarketingPage } from "@/components/site/sanity-marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
+import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { pageMetadata } from "@/lib/seo";
+import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
-export const metadata: Metadata = pageMetadata({
-  title: "about — agentomatic",
-  description:
-    "agentomatic builds phone-ready ai front desk agents that answer instantly, qualify leads, and hand off with context.",
-  path: "/about",
-});
+export const revalidate = 60;
 
-export default function AboutPage() {
+export async function generateMetadata(): Promise<Metadata> {
+  return metadataFromMarketingPage(
+    "/about",
+    pageMetadata({
+      title: "about — agentomatic",
+      description:
+        "agentomatic builds phone-ready ai front desk agents that answer instantly, qualify leads, and hand off with context.",
+      path: "/about",
+    })
+  );
+}
+
+export default async function AboutPage() {
+  const page = await getPublishedMarketingPageByPath("/about");
+  if (page?.usage === "full-page") {
+    return <SanityMarketingPage page={page} />;
+  }
+
   const values = [
     [
       "voice-first",

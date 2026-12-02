@@ -1,21 +1,44 @@
 import type { Metadata } from "next";
 
+import { PostBody } from "@/components/blog/post-body";
 import { ContactSection } from "@/components/site/contact-section";
 import { SitePageShell } from "@/components/site/site-page-shell";
+import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { pageMetadata } from "@/lib/seo";
+import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
-export const metadata: Metadata = pageMetadata({
-  title: "contact — agentomatic",
-  description:
-    "get in touch with agentomatic — request a voice demo, ask about pricing, or tell us where your front desk gets stuck.",
-  path: "/contact",
-});
+export const revalidate = 60;
 
-export default function ContactPage() {
+export async function generateMetadata(): Promise<Metadata> {
+  return metadataFromMarketingPage(
+    "/contact",
+    pageMetadata({
+      title: "contact — agentomatic",
+      description:
+        "get in touch with agentomatic — request a voice demo, ask about pricing, or tell us where your front desk gets stuck.",
+      path: "/contact",
+    })
+  );
+}
+
+export default async function ContactPage() {
+  const page = await getPublishedMarketingPageByPath("/contact");
+  const intro = page?.usage === "contact" ? page : null;
+
   return (
     <SitePageShell>
       <main id="main-content" className="site-main site-main--contact" tabIndex={-1}>
-        <ContactSection headingLevel="h1" />
+        {intro ? (
+          <article className="site-blog-article site-container w-full max-w-3xl pb-4">
+            <h1 className="site-display">{intro.h1}</h1>
+            {intro.body?.length ? (
+              <div className="mt-6">
+                <PostBody value={intro.body} />
+              </div>
+            ) : null}
+          </article>
+        ) : null}
+        <ContactSection headingLevel={intro ? "h2" : "h1"} />
       </main>
     </SitePageShell>
   );

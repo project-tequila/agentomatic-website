@@ -1,4 +1,4 @@
-import { defineArrayMember, defineType } from "sanity";
+import { defineArrayMember, defineField, defineType } from "sanity";
 
 export const blockContent = defineType({
   name: "blockContent",
@@ -42,6 +42,39 @@ export const blockContent = defineType({
           },
         ],
       },
+    }),
+    defineArrayMember({
+      type: "object",
+      name: "contentTable",
+      title: "Table",
+      fields: [
+        defineField({
+          name: "rows",
+          title: "Rows",
+          type: "array",
+          of: [
+            defineArrayMember({
+              type: "object",
+              name: "tableRow",
+              fields: [
+                defineField({
+                  name: "cells",
+                  title: "Cells",
+                  type: "array",
+                  of: [{ type: "string" }],
+                }),
+              ],
+              preview: {
+                select: { cells: "cells" },
+                prepare({ cells }) {
+                  const values = Array.isArray(cells) ? cells.filter((cell) => typeof cell === "string") : [];
+                  return { title: values.join(" · ") || "Row" };
+                },
+              },
+            }),
+          ],
+        }),
+      ],
     }),
     defineArrayMember({
       type: "image",

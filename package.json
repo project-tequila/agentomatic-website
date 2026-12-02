@@ -11,7 +11,8 @@
     "sanity:deploy": "sanity deploy",
     "sanity:manage": "sanity manage",
     "sanity:login": "sanity login",
-    "sanity:cors": "sanity cors add http://localhost:3000 --credentials"
+    "sanity:cors": "sanity cors add http://localhost:3000 --credentials",
+    "sanity:seed-pages": "node --experimental-strip-types scripts/seed-writing-team-pages.ts"
   },
   "dependencies": {
     "@helios-project/core": "^5.13.1",

@@ -2,15 +2,25 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { SiteCard, SiteMain, SitePageHeader } from "@/components/site/marketing-page";
+import { SanityMarketingPage } from "@/components/site/sanity-marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
+import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { pageMetadata } from "@/lib/seo";
+import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
-export const metadata: Metadata = pageMetadata({
-  title: "pricing — agentomatic",
-  description:
-    "simple pricing for ai front desk voice agents — starter, growth, and enterprise tiers for inbound calls, qualification, and booking.",
-  path: "/pricing",
-});
+export const revalidate = 60;
+
+export async function generateMetadata(): Promise<Metadata> {
+  return metadataFromMarketingPage(
+    "/pricing",
+    pageMetadata({
+      title: "pricing — agentomatic",
+      description:
+        "simple pricing for ai front desk voice agents — starter, growth, and enterprise tiers for inbound calls, qualification, and booking.",
+      path: "/pricing",
+    })
+  );
+}
 
 type PricingTier = {
   name: string;
@@ -54,7 +64,12 @@ const tiers: PricingTier[] = [
   },
 ];
 
-export default function PricingPage() {
+export default async function PricingPage() {
+  const page = await getPublishedMarketingPageByPath("/pricing");
+  if (page?.usage === "full-page") {
+    return <SanityMarketingPage page={page} />;
+  }
+
   return (
     <SitePageShell>
       <SiteMain>

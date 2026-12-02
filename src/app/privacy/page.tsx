@@ -3,15 +3,23 @@ import Link from "next/link";
 
 import { SiteMain } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
-import { LEGAL_ENTITY } from "@/lib/site-contact";
+import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { pageMetadata } from "@/lib/seo";
+import { LEGAL_ENTITY } from "@/lib/site-contact";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Privacy Policy — agentomatic",
-  description:
-    "How Agentomatic Innovation Labs Pvt. Ltd. collects, uses, and protects personal information on agentomatic.in and related services.",
-  path: "/privacy",
-});
+export const revalidate = 60;
+
+export async function generateMetadata(): Promise<Metadata> {
+  return metadataFromMarketingPage(
+    "/privacy",
+    pageMetadata({
+      title: "Privacy Policy — agentomatic",
+      description:
+        "How Agentomatic Innovation Labs Pvt. Ltd. collects, uses, and protects personal information on agentomatic.in and related services.",
+      path: "/privacy",
+    })
+  );
+}
 
 const LAST_UPDATED = "11 September 2026";
 
