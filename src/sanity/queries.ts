@@ -1,5 +1,7 @@
-import type { PortableTextBlock } from "@portabletext/types";
+import type { TypedObject } from "@portabletext/types";
 import { groq } from "next-sanity";
+
+import type { MarketingPageGroup, MarketingPageUsage } from "@/lib/team-draft";
 
 export interface SanityCoverImage {
   asset?: { _ref: string };
@@ -23,10 +25,28 @@ export interface PostSitemapEntry {
 }
 
 export interface PostDetail extends PostListItem {
-  body: PortableTextBlock[];
+  body: TypedObject[];
   seoTitle?: string;
   seoDescription?: string;
   _updatedAt?: string;
+}
+
+export interface MarketingPageDetail {
+  _id: string;
+  _updatedAt?: string;
+  title: string;
+  path: string;
+  group?: MarketingPageGroup;
+  usage?: MarketingPageUsage;
+  h1: string;
+  body: TypedObject[];
+  seoTitle?: string;
+  seoDescription?: string;
+}
+
+export interface MarketingPageSitemapEntry {
+  path: string;
+  _updatedAt: string;
 }
 
 export const postsQuery = groq`
@@ -68,5 +88,30 @@ export const postBySlugQuery = groq`
     body,
     seoTitle,
     seoDescription
+  }
+`;
+
+const marketingPageFields = groq`{
+  _id,
+  _updatedAt,
+  title,
+  path,
+  group,
+  usage,
+  h1,
+  body,
+  seoTitle,
+  seoDescription
+}`;
+
+export const marketingPageByPathQuery = groq`
+  *[_type == "marketingPage" && published == true && path == $path][0]
+  ${marketingPageFields}
+`;
+
+export const marketingPageSitemapQuery = groq`
+  *[_type == "marketingPage" && published == true && defined(path)]{
+    path,
+    _updatedAt
   }
 `;

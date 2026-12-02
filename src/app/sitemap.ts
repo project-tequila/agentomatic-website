@@ -1,7 +1,10 @@
 import type { MetadataRoute } from "next";
 
 import { canonicalUrl, STATIC_ROUTE_LASTMOD, STATIC_ROUTES } from "@/lib/seo";
-import { getPublishedPostsForSitemap } from "@/sanity/fetch";
+import {
+  getPublishedMarketingPagesForSitemap,
+  getPublishedPostsForSitemap,
+} from "@/sanity/fetch";
 
 /**
  * Sitemap must never 500 — Google treats failed sitemap fetches as
@@ -28,5 +31,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     console.error("[sitemap] Failed to load published post slugs; serving static routes only.", error);
   }
 
-  return [...staticEntries, ...blogEntries];
+  let pageEntries: MetadataRoute.Sitemap = [];
+  try {
+    const pages = await getPublishedMarketingPagesForSitemap();
+    const staticPaths = new Set<string>(STATIC_ROUTES);
+    pageEntries = pages
+      .filter((page) => page.path !== "/" && !staticPaths.has(page.path) && !page.path.startsWith("/blog"))
+      .map((page) => ({
+        url: canonicalUrl(page.path),
+        lastModified: page._updatedAt,
+        changeFrequency: "monthly" as const,
+        priority: 0.7,
+      }));
+  } catch (error) {
+    console.error("[sitemap] Failed to load published marketing pages.", error);
+  }
+
+  return [...staticEntries, ...blogEntries, ...pageEntries];
 }

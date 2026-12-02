@@ -1,17 +1,32 @@
 import type { Metadata } from "next";
 
 import { SiteCard, SiteMain, SitePageHeader } from "@/components/site/marketing-page";
+import { SanityMarketingPage } from "@/components/site/sanity-marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
+import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { pageMetadata } from "@/lib/seo";
+import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
-export const metadata: Metadata = pageMetadata({
-  title: "solutions — agentomatic",
-  description:
-    "voice agents that answer instantly, qualify leads, book appointments, and hand off with context — not a chatbot, a phone-ready front desk.",
-  path: "/solutions",
-});
+export const revalidate = 60;
 
-export default function SolutionsPage() {
+export async function generateMetadata(): Promise<Metadata> {
+  return metadataFromMarketingPage(
+    "/solutions",
+    pageMetadata({
+      title: "solutions — agentomatic",
+      description:
+        "voice agents that answer instantly, qualify leads, book appointments, and hand off with context — not a chatbot, a phone-ready front desk.",
+      path: "/solutions",
+    })
+  );
+}
+
+export default async function SolutionsPage() {
+  const page = await getPublishedMarketingPageByPath("/solutions");
+  if (page?.usage === "full-page") {
+    return <SanityMarketingPage page={page} />;
+  }
+
   const solutions = [
     ["inbound calls", "answer instantly, capture intent, and keep the caller moving."],
     ["lead qualification", "ask the right questions, score fit, and send warm context to sales."],

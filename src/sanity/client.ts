@@ -10,12 +10,14 @@ export function getSanityClient(): SanityClient | null {
   }
 
   if (!client) {
+    const token = process.env.SANITY_API_READ_TOKEN;
     client = createClient({
       projectId,
       dataset,
       apiVersion,
-      useCdn: true,
+      useCdn: !token,
       perspective: "published",
+      ...(token ? { token } : {}),
     });
   }
 

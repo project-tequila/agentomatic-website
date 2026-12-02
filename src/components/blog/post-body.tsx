@@ -3,7 +3,7 @@ import {
   PortableText,
   type PortableTextComponents,
 } from "@portabletext/react";
-import type { PortableTextBlock } from "@portabletext/types";
+import type { TypedObject } from "@portabletext/types";
 
 import { urlForImage } from "@/sanity/image";
 
@@ -47,6 +47,41 @@ const components: PortableTextComponents = {
     },
   },
   types: {
+    contentTable: ({ value }) => {
+      const rows = Array.isArray(value?.rows) ? value.rows : [];
+      if (rows.length === 0) {
+        return null;
+      }
+
+      const [header, ...body] = rows;
+
+      return (
+        <div className="site-blog-prose__table-wrap">
+          <table className="site-blog-prose__table">
+            {header?.cells ? (
+              <thead>
+                <tr>
+                  {header.cells.map((cell: string, index: number) => (
+                    <th key={`${header._key ?? "header"}-${index}`} scope="col">
+                      {cell}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+            ) : null}
+            <tbody>
+              {body.map((row: { _key?: string; cells?: string[] }) => (
+                <tr key={row._key}>
+                  {(row.cells ?? []).map((cell, index) => (
+                    <td key={`${row._key}-${index}`}>{cell}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    },
     image: ({ value }) => {
       if (!value?.asset) {
         return null;
@@ -72,7 +107,7 @@ const components: PortableTextComponents = {
   },
 };
 
-export function PostBody({ value }: { value: PortableTextBlock[] }) {
+export function PostBody({ value }: { value: TypedObject[] }) {
   return (
     <div className="site-blog-prose">
       <PortableText value={value} components={components} />

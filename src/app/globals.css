@@ -1910,6 +1910,32 @@
   list-style: decimal;
 }
 
+.site-blog-prose__table-wrap {
+  margin-block: 1.5rem;
+  overflow-x: auto;
+}
+
+.site-blog-prose__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.site-blog-prose__table th,
+.site-blog-prose__table td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--rumik-surface-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.site-blog-prose__table th {
+  font-weight: 600;
+  color: var(--rumik-text);
+}
+
 .site-blog-prose__figure {
   margin-block: 2rem;
   overflow: hidden;

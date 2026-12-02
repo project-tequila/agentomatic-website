@@ -1,6 +1,16 @@
+import { cache } from "react";
+
 import { getSanityClient } from "@/sanity/client";
-import type { PostDetail, PostListItem, PostSitemapEntry } from "@/sanity/queries";
+import type {
+  MarketingPageDetail,
+  MarketingPageSitemapEntry,
+  PostDetail,
+  PostListItem,
+  PostSitemapEntry,
+} from "@/sanity/queries";
 import {
+  marketingPageByPathQuery,
+  marketingPageSitemapQuery,
   postBySlugQuery,
   postSitemapQuery,
   postSlugsQuery,
@@ -53,4 +63,34 @@ export async function getPublishedPostBySlug(
   }
 
   return client.fetch<PostDetail | null>(postBySlugQuery, { slug });
+}
+
+export const getPublishedMarketingPageByPath = cache(
+  async (path: string): Promise<MarketingPageDetail | null> => {
+    const client = getSanityClient();
+    if (!client) {
+      return null;
+    }
+
+    try {
+      return await client.fetch<MarketingPageDetail | null>(marketingPageByPathQuery, { path });
+    } catch (error) {
+      console.error("[sanity] getPublishedMarketingPageByPath failed", error);
+      return null;
+    }
+  }
+);
+
+export async function getPublishedMarketingPagesForSitemap(): Promise<MarketingPageSitemapEntry[]> {
+  const client = getSanityClient();
+  if (!client) {
+    return [];
+  }
+
+  try {
+    return await client.fetch<MarketingPageSitemapEntry[]>(marketingPageSitemapQuery);
+  } catch (error) {
+    console.error("[sanity] getPublishedMarketingPagesForSitemap failed", error);
+    return [];
+  }
 }

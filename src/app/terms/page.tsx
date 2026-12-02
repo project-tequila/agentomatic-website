@@ -3,15 +3,23 @@ import Link from "next/link";
 
 import { SiteMain } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
-import { LEGAL_ENTITY } from "@/lib/site-contact";
+import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { pageMetadata } from "@/lib/seo";
+import { LEGAL_ENTITY } from "@/lib/site-contact";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Terms of Use — agentomatic",
-  description:
-    "Terms for using agentomatic.in and related Agentomatic Innovation Labs services — demos, voice agents, and the marketing site.",
-  path: "/terms",
-});
+export const revalidate = 60;
+
+export async function generateMetadata(): Promise<Metadata> {
+  return metadataFromMarketingPage(
+    "/terms",
+    pageMetadata({
+      title: "Terms of Use — agentomatic",
+      description:
+        "Terms for using agentomatic.in and related Agentomatic Innovation Labs services — demos, voice agents, and the marketing site.",
+      path: "/terms",
+    })
+  );
+}
 
 const LAST_UPDATED = "11 September 2026";
 
