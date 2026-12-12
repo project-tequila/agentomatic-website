@@ -8,6 +8,7 @@ import {
   organizationJsonLd,
   pageMetadata,
   rootMetadata,
+  softwareApplicationJsonLd,
   websiteJsonLd,
 } from "./seo.ts";
 
@@ -97,5 +98,49 @@ test("faqPageJsonLd emits FAQPage with Question/Answer entities", () => {
 });
 
 test("organizationJsonLd sameAs is preserved (FAQ work must not strip it)", () => {
+  assert.equal(organizationJsonLd().sameAs.length, 3);
+});
+
+test("softwareApplicationJsonLd emits claim-safe SoftwareApplication with published offers only", () => {
+  const data = softwareApplicationJsonLd();
+
+  assert.equal(data["@context"], "https://schema.org");
+  assert.equal(data["@type"], "SoftwareApplication");
+  assert.equal(data.name, "AI receptionist");
+  assert.equal(data.alternateName, "AI front desk");
+  assert.equal(data.brand.name, "Agentomatic");
+  assert.equal(data.brand["@type"], "Brand");
+  assert.equal(data.url, "https://www.agentomatic.in/ai-receptionist");
+
+  assert.equal(data.offers.length, 3);
+
+  const [starter, growth, enterprise] = data.offers;
+  assert.equal(starter?.["@type"], "Offer");
+  assert.equal(starter?.name, "starter");
+  assert.equal(starter?.price, "299");
+  assert.equal(starter?.priceCurrency, "USD");
+  assert.equal(starter?.url, "https://www.agentomatic.in/pricing");
+
+  assert.equal(growth?.["@type"], "Offer");
+  assert.equal(growth?.name, "growth");
+  assert.equal(growth?.price, "799");
+  assert.equal(growth?.priceCurrency, "USD");
+  assert.equal(growth?.url, "https://www.agentomatic.in/pricing");
+
+  assert.equal(enterprise?.["@type"], "Offer");
+  assert.equal(enterprise?.name, "enterprise");
+  assert.equal(enterprise?.description, "custom");
+  assert.equal("price" in (enterprise ?? {}), false);
+  assert.equal(enterprise?.url, "https://www.agentomatic.in/pricing");
+
+  assert.equal("aggregateRating" in data, false);
+  assert.equal("review" in data, false);
+  assert.equal("aggregateRating" in (starter ?? {}), false);
+});
+
+test("organizationJsonLd sameAs is preserved (product schema work must not strip it)", () => {
+  const before = organizationJsonLd().sameAs;
+  softwareApplicationJsonLd();
+  assert.deepEqual(organizationJsonLd().sameAs, before);
   assert.equal(organizationJsonLd().sameAs.length, 3);
 });
