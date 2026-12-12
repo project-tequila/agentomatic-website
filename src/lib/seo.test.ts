@@ -31,6 +31,16 @@ test("organizationJsonLd does not expose a contact email", () => {
   assert.equal("email" in organizationJsonLd(), false);
 });
 
+test("organizationJsonLd().sameAs is the founder-approved Facebook, Instagram, LinkedIn trio", () => {
+  const { sameAs } = organizationJsonLd();
+  assert.deepEqual(sameAs, [
+    "https://www.facebook.com/688287001043344",
+    "https://www.instagram.com/agentomatic/",
+    "https://www.linkedin.com/company/agentomatic",
+  ]);
+  assert.equal(sameAs.length, 3);
+});
+
 test("websiteJsonLd().url matches the homepage canonical character-for-character", () => {
   assert.equal(websiteJsonLd().url, canonicalUrl("/"));
   assert.equal(websiteJsonLd().url, HOMEPAGE);

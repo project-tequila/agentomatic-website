@@ -167,6 +167,11 @@ export function organizationJsonLd() {
     url,
     description: DEFAULT_DESCRIPTION,
     logo: `${origin}/icon`,
+    sameAs: [
+      "https://www.facebook.com/688287001043344",
+      "https://www.instagram.com/agentomatic/",
+      "https://www.linkedin.com/company/agentomatic",
+    ],
     ...(CONTACT_PHONE_E164 ? { telephone: CONTACT_PHONE_E164 } : {}),
   };
 }
