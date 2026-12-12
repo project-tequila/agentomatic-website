@@ -28,9 +28,9 @@ export const STATIC_ROUTES = [
  * route’s public content ships. Never use `new Date()` at sitemap generate time.
  */
 export const STATIC_ROUTE_LASTMOD = {
-  "/": "2026-08-18",
+  "/": "2026-12-13",
   "/solutions": "2026-08-12",
-  "/about": "2026-07-28",
+  "/about": "2026-12-13",
   "/pricing": "2026-08-05",
   "/blog": "2026-08-15",
   "/contact": "2026-08-01",

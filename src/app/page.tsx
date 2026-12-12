@@ -22,8 +22,9 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function Home() {
   return (
     <SitePageShell immersive3d showFooter={false}>
-      <HomeSeoContent />
-      <HomeImmersiveExperience />
+      <HomeImmersiveExperience>
+        <HomeSeoContent />
+      </HomeImmersiveExperience>
     </SitePageShell>
   );
 }

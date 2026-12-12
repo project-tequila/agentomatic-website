@@ -532,6 +532,98 @@
   background: transparent;
 }
 
+/* Phase 6 crawlable homepage pack — visible below immersive hero */
+.home-seo-content {
+  position: relative;
+  z-index: 5;
+  padding-block: clamp(3rem, 8vw, 5.5rem) clamp(4rem, 10vw, 6.5rem);
+  background:
+    linear-gradient(180deg, rgba(18, 20, 24, 0.55) 0%, rgba(14, 16, 20, 0.92) 28%, #0e1014 100%);
+}
+
+.home-seo-content__stack {
+  display: grid;
+  gap: clamp(2rem, 5vw, 3.25rem);
+  max-width: min(48rem, 100%);
+}
+
+.home-seo-content__block {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.home-seo-content__title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--rumik-text);
+}
+
+.home-seo-content__subtitle {
+  font-family: var(--font-heading);
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--rumik-text);
+}
+
+.home-seo-content__body {
+  font-family: var(--font-body);
+  font-size: clamp(0.92rem, 1.8vw, 1.02rem);
+  line-height: 1.6;
+  color: var(--rumik-subtle);
+}
+
+.home-seo-content__features,
+.home-seo-content__faq {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 0.35rem;
+}
+
+.home-seo-content__feature,
+.home-seo-content__faq-item {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1rem 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.home-seo-content__links {
+  display: grid;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.home-seo-content__link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-seo-content__link {
+  color: var(--rumik-text);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.home-seo-content__link:hover {
+  color: #8cffd2;
+}
+
+.home-seo-content__cta {
+  font-family: var(--font-body);
+  font-size: clamp(0.92rem, 1.8vw, 1.02rem);
+  line-height: 1.55;
+  color: var(--rumik-subtle);
+}
+
 .site-3d__scroll--story-paging {
   overflow-y: hidden;
   overscroll-behavior: none;
