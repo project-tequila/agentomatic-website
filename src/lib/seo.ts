@@ -33,7 +33,7 @@ export const STATIC_ROUTE_LASTMOD = {
   "/about": "2026-12-13",
   "/pricing": "2026-08-05",
   "/blog": "2026-08-15",
-  "/contact": "2026-08-01",
+  "/contact": "2026-12-13",
   "/privacy": "2026-09-11",
   "/terms": "2026-09-11",
 } as const satisfies Record<(typeof STATIC_ROUTES)[number], string>;
@@ -243,5 +243,29 @@ export function articleJsonLd({
       "@type": "WebPage",
       "@id": url,
     },
+  };
+}
+
+export type FaqPageItem = {
+  question: string;
+  answer: string;
+};
+
+/**
+ * FAQPage JSON-LD for pages that already expose matching FAQ HTML.
+ * Pass plain-text answers (no markup). Only emit when FAQ HTML is on the page.
+ */
+export function faqPageJsonLd(faqs: readonly FaqPageItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
   };
 }
