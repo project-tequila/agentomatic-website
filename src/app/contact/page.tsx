@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 
 import { PostBody } from "@/components/blog/post-body";
+import { ContactExtractabilitySections } from "@/components/site/contact-extractability-sections";
 import { ContactSection } from "@/components/site/contact-section";
+import { JsonLd } from "@/components/site/json-ld";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
-import { pageMetadata } from "@/lib/seo";
+import { contactFaqs } from "@/lib/phase-6-extractability-content";
+import { faqPageJsonLd, pageMetadata } from "@/lib/seo";
 import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -27,6 +30,7 @@ export default async function ContactPage() {
 
   return (
     <SitePageShell>
+      <JsonLd data={faqPageJsonLd(contactFaqs)} />
       <main id="main-content" className="site-main site-main--contact" tabIndex={-1}>
         {intro ? (
           <article className="site-blog-article site-container w-full max-w-3xl pb-4">
@@ -38,6 +42,8 @@ export default async function ContactPage() {
             ) : null}
           </article>
         ) : null}
+        <ContactExtractabilitySections />
+        {/* Keep form chrome as the sole h1 when Sanity intro is absent (Mahima pack). */}
         <ContactSection headingLevel={intro ? "h2" : "h1"} />
       </main>
     </SitePageShell>

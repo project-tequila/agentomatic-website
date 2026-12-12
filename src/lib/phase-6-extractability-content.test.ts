@@ -3,10 +3,14 @@ import { test } from "node:test";
 
 import {
   PHASE6_LOCKED,
+  PHASE6_REQUIRED_CONTACT_LINKS,
   PHASE6_REQUIRED_HOME_LINKS,
   aboutCrawlablePlainText,
   aboutFaqs,
   aboutOpening,
+  contactCrawlablePlainText,
+  contactFaqs,
+  contactOpening,
   homeCrawlablePlainText,
   homeFaqs,
   homeProductDefinition,
@@ -51,4 +55,24 @@ test("about pack opens with entity-rich dual-label product and locked legal", ()
   assert.match(text, /www\.agentomatic\.in/);
   assert.doesNotMatch(text, /"@type"\s*:\s*"Person"/);
   assert.doesNotMatch(aboutOpening, /\bCEO\b|\bfounder\b/i);
+});
+
+test("contact pack meets Phase 6 extractability floor (~300 words, ≥3 FAQ)", () => {
+  const text = contactCrawlablePlainText();
+  assert.ok(wordCount(text) >= 300, `expected ≥300 words, got ${wordCount(text)}`);
+  assert.ok(contactFaqs.length >= 3, `expected ≥3 FAQ, got ${contactFaqs.length}`);
+});
+
+test("contact pack dual-labels product and keeps locked entities", () => {
+  assert.match(contactOpening.body, /AI receptionist/i);
+  assert.match(contactOpening.body, /AI front desk/i);
+  assert.match(contactOpening.body, /same product, two labels/i);
+  const text = contactCrawlablePlainText();
+  assert.match(text, new RegExp(PHASE6_LOCKED.legal));
+  assert.match(text, new RegExp(PHASE6_LOCKED.umbrella));
+  assert.match(text, /www\.agentomatic\.in/);
+  for (const href of PHASE6_REQUIRED_CONTACT_LINKS) {
+    assert.ok(text.includes(href), `missing required link ${href}`);
+  }
+  assert.doesNotMatch(contactOpening.body, /\bCEO\b|\bfounder biography\b/i);
 });

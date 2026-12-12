@@ -4,6 +4,7 @@ import { test } from "node:test";
 import {
   articleJsonLd,
   canonicalUrl,
+  faqPageJsonLd,
   organizationJsonLd,
   pageMetadata,
   rootMetadata,
@@ -75,4 +76,26 @@ test("articleJsonLd dateModified falls back to publishedAt then prefers _updated
     dateModified: updatedAt,
   });
   assert.equal(withUpdate.dateModified, updatedAt);
+});
+
+test("faqPageJsonLd emits FAQPage with Question/Answer entities", () => {
+  const data = faqPageJsonLd([
+    { question: "What is an AI receptionist?", answer: "A phone-ready desk for inbound calls." },
+    { question: "Is AI front desk different?", answer: "No. Same product, alias label." },
+  ]);
+
+  assert.equal(data["@context"], "https://schema.org");
+  assert.equal(data["@type"], "FAQPage");
+  assert.equal(data.mainEntity.length, 2);
+  assert.equal(data.mainEntity[0]?.["@type"], "Question");
+  assert.equal(data.mainEntity[0]?.name, "What is an AI receptionist?");
+  assert.equal(data.mainEntity[0]?.acceptedAnswer["@type"], "Answer");
+  assert.equal(
+    data.mainEntity[0]?.acceptedAnswer.text,
+    "A phone-ready desk for inbound calls."
+  );
+});
+
+test("organizationJsonLd sameAs is preserved (FAQ work must not strip it)", () => {
+  assert.equal(organizationJsonLd().sameAs.length, 3);
 });
