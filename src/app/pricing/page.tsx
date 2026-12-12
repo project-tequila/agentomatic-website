@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { JsonLd } from "@/components/site/json-ld";
 import { SiteCard, SiteMain, SitePageHeader } from "@/components/site/marketing-page";
 import { SanityMarketingPage } from "@/components/site/sanity-marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, softwareApplicationJsonLd } from "@/lib/seo";
 import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -72,6 +73,7 @@ export default async function PricingPage() {
 
   return (
     <SitePageShell>
+      <JsonLd data={softwareApplicationJsonLd()} />
       <SiteMain>
         <SitePageHeader
           kicker="pricing"

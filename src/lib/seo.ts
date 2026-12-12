@@ -31,7 +31,7 @@ export const STATIC_ROUTE_LASTMOD = {
   "/": "2026-12-13",
   "/solutions": "2026-08-12",
   "/about": "2026-12-13",
-  "/pricing": "2026-08-05",
+  "/pricing": "2026-12-13",
   "/blog": "2026-08-15",
   "/contact": "2026-12-13",
   "/privacy": "2026-09-11",
@@ -267,5 +267,54 @@ export function faqPageJsonLd(faqs: readonly FaqPageItem[]) {
         text: faq.answer,
       },
     })),
+  };
+}
+
+/** Paths that emit SoftwareApplication JSON-LD (product hub + pricing). */
+export const SOFTWARE_APPLICATION_SCHEMA_PATHS = [
+  "/ai-receptionist",
+  "/pricing",
+] as const;
+
+/**
+ * Claim-safe SoftwareApplication JSON-LD for the AI receptionist product.
+ * Offers mirror published /pricing tiers only. Never invent ratings or reviews.
+ */
+export function softwareApplicationJsonLd() {
+  const productUrl = canonicalUrl("/ai-receptionist");
+  const pricingUrl = canonicalUrl("/pricing");
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "AI receptionist",
+    alternateName: "AI front desk",
+    brand: {
+      "@type": "Brand",
+      name: "Agentomatic",
+    },
+    url: productUrl,
+    offers: [
+      {
+        "@type": "Offer",
+        name: "starter",
+        price: "299",
+        priceCurrency: "USD",
+        url: pricingUrl,
+      },
+      {
+        "@type": "Offer",
+        name: "growth",
+        price: "799",
+        priceCurrency: "USD",
+        url: pricingUrl,
+      },
+      {
+        "@type": "Offer",
+        name: "enterprise",
+        description: "custom",
+        url: pricingUrl,
+      },
+    ],
   };
 }
