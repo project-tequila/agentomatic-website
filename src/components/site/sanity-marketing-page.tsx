@@ -1,11 +1,18 @@
 import { PostBody } from "@/components/blog/post-body";
+import { JsonLd } from "@/components/site/json-ld";
 import { SiteMain } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
+import { extractFaqsFromPortableText } from "@/lib/extract-faqs-from-body";
+import { faqPageJsonLd } from "@/lib/seo";
 import type { MarketingPageDetail } from "@/sanity/queries";
 
 export function SanityMarketingPage({ page }: { page: MarketingPageDetail }) {
+  const faqs = extractFaqsFromPortableText(page.body);
+  const faqLd = faqs.length > 0 ? <JsonLd data={faqPageJsonLd(faqs)} /> : null;
+
   return (
     <SitePageShell>
+      {faqLd}
       <SiteMain>
         <article className="site-blog-article w-full max-w-3xl">
           <header className="site-page-header w-full">
