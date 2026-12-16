@@ -10,7 +10,7 @@ export const SITE_NAME = "agentomatic";
 export const DEFAULT_TITLE = "agentomatic — ai frontdesk";
 
 export const DEFAULT_DESCRIPTION =
-  "streamline your front desk with ai — routine calls handled automatically, warm human transfer when it matters. phone, whatsapp, email, and calendar in one place.";
+  "Streamline your front desk with AI — routine calls handled automatically, warm human transfer when it matters. Phone, WhatsApp, email, and calendar in one place.";
 
 export const STATIC_ROUTES = [
   "/",
