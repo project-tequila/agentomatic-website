@@ -34,10 +34,11 @@ test("speech and cascade language speakers stay separate", () => {
   assert.ok(speech.includes("en"));
   assert.ok(speech.includes("zh-Hans"));
   assert.ok(speech.includes("or"));
-  assert.equal(speech.includes("od"), false);
+  // Cast: includes() rejects codes outside each catalog's literal union.
+  assert.equal((speech as readonly string[]).includes("od"), false);
   assert.ok(cascade.includes("od"));
   assert.ok(cascade.includes("kok"));
-  assert.equal(cascade.includes("zh-Hans"), false);
+  assert.equal((cascade as readonly string[]).includes("zh-Hans"), false);
   assert.equal(normalizeSpeechLlmLanguage("od"), "or");
   assert.equal(normalizeSpeechLlmLanguage("zh-CN"), "zh-Hans");
   assert.equal(normalizeSpeechLlmLanguage("kok"), "en");
