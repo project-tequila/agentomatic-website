@@ -21,9 +21,11 @@ export async function generateMetadata(): Promise<Metadata> {
   return metadataFromMarketingPage(
     "/contact",
     pageMetadata({
-      title: "contact — agentomatic",
+      // Option A (Phase 11 P2a): brand is embedded as "contact agentomatic" —
+      // do not wrap with withBrandTitle or the suffix doubles.
+      title: "request a voice demo | contact agentomatic",
       description:
-        "get in touch with agentomatic — request a voice demo, ask about pricing, or tell us where your front desk gets stuck.",
+        "request a voice demo with agentomatic — ask about pricing, or tell us where your front desk gets stuck.",
       path: "/contact",
     })
   );
