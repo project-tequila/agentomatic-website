@@ -44,7 +44,7 @@ export default async function SolutionsPage() {
         <SitePageHeader
           kicker="solutions"
           title="voice agents that do the work after hello."
-          lead="not a chatbot. a phone-ready agent that listens, answers, qualifies, schedules, and hands off with context."
+          lead="Not a chatbot. A phone-ready agent that listens, answers, qualifies, schedules, and hands off with context."
         />
 
         <div className="site-grid site-grid--2">
