@@ -37,6 +37,9 @@ export function SiteFooter() {
           <Link className="site-footer__link" href="/terms">
             terms
           </Link>
+          <Link className="site-footer__link" href="/editorial-policy">
+            Editorial policy
+          </Link>
         </nav>
 
         <p className="site-footer__copy">© {year} agentomatic labs</p>

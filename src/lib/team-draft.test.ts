@@ -65,6 +65,7 @@ test("legal and home drafts do not replace the live body", () => {
   assert.equal(usageForMarketingPath("/"), "metadata-only");
   assert.equal(usageForMarketingPath("/privacy"), "metadata-only");
   assert.equal(usageForMarketingPath("/terms"), "metadata-only");
+  assert.equal(usageForMarketingPath("/editorial-policy"), "metadata-only");
   assert.equal(usageForMarketingPath("/contact"), "contact");
   assert.equal(usageForMarketingPath("/blog"), "blog-index");
   assert.equal(usageForMarketingPath("/blog/the-hand-off-gap"), "blog-revision");
