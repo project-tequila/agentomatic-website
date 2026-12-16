@@ -6,7 +6,12 @@ import { SiteCard, SiteMain, SitePageHeader } from "@/components/site/marketing-
 import { SanityMarketingPage } from "@/components/site/sanity-marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
-import { pageMetadata, softwareApplicationJsonLd } from "@/lib/seo";
+import {
+  breadcrumbItemsForPath,
+  breadcrumbJsonLd,
+  pageMetadata,
+  softwareApplicationJsonLd,
+} from "@/lib/seo";
 import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -71,9 +76,12 @@ export default async function PricingPage() {
     return <SanityMarketingPage page={page} />;
   }
 
+  const crumbs = breadcrumbItemsForPath("/pricing", "pricing");
+
   return (
     <SitePageShell>
       <JsonLd data={softwareApplicationJsonLd()} />
+      {crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null}
       <SiteMain>
         <SitePageHeader
           kicker="pricing"

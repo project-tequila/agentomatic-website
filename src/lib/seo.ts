@@ -85,6 +85,20 @@ type PageMetadataOptions = {
   robots?: Metadata["robots"];
 };
 
+/**
+ * Ensure a document title ends with ` — agentomatic` exactly once.
+ * Strips a trailing `|` / `—` / `–` / `- agentomatic` (any case) before append
+ * so Sanity seoTitle values that already include the brand do not double up.
+ */
+export function withBrandTitle(title: string): string {
+  const brandSuffix = /\s*[|—–-]\s*agentomatic\s*$/i;
+  let base = title.trim();
+  while (brandSuffix.test(base)) {
+    base = base.replace(brandSuffix, "").trim();
+  }
+  return `${base} — ${SITE_NAME}`;
+}
+
 export function pageMetadata({
   title,
   description = DEFAULT_DESCRIPTION,
@@ -268,6 +282,84 @@ export function faqPageJsonLd(faqs: readonly FaqPageItem[]) {
       },
     })),
   };
+}
+
+export type BreadcrumbItem = {
+  name: string;
+  path: string;
+};
+
+/**
+ * BreadcrumbList JSON-LD. Pass items that match visible nav/URL hierarchy.
+ * Homepage callers should omit emission (see breadcrumbItemsForPath).
+ */
+export function breadcrumbJsonLd(items: readonly BreadcrumbItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: canonicalUrl(crumb.path),
+    })),
+  };
+}
+
+/**
+ * Derive breadcrumb items for a public path.
+ * - Homepage `/`: null (omit)
+ * - Industries spoke: Home → Industries → {Spoke}
+ * - `/industries`: Home → Industries
+ * - Blog post: Home → Shop Talk → {Post}
+ * - `/blog`: Home → Shop Talk
+ * - Features / other: Home → {Current}
+ */
+export function breadcrumbItemsForPath(
+  path: string,
+  currentName: string
+): BreadcrumbItem[] | null {
+  const withSlash = path.startsWith("/") ? path : `/${path}`;
+  const pathname = withSlash.replace(/\/+$/, "") || "/";
+
+  if (pathname === "/") {
+    return null;
+  }
+
+  if (pathname === "/blog") {
+    return [
+      { name: "Home", path: "/" },
+      { name: "Shop Talk", path: "/blog" },
+    ];
+  }
+
+  if (pathname.startsWith("/blog/")) {
+    return [
+      { name: "Home", path: "/" },
+      { name: "Shop Talk", path: "/blog" },
+      { name: currentName, path: pathname },
+    ];
+  }
+
+  if (pathname === "/industries") {
+    return [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ];
+  }
+
+  if (pathname.startsWith("/industries/")) {
+    return [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+      { name: currentName, path: pathname },
+    ];
+  }
+
+  return [
+    { name: "Home", path: "/" },
+    { name: currentName, path: pathname },
+  ];
 }
 
 /** Paths that emit SoftwareApplication JSON-LD (product hub + pricing). */

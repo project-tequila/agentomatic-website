@@ -8,7 +8,13 @@ import { JsonLd } from "@/components/site/json-ld";
 import { SiteMain } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { formatPostDate } from "@/lib/format-date";
-import { articleJsonLd, pageMetadata, SITE_NAME } from "@/lib/seo";
+import {
+  articleJsonLd,
+  breadcrumbItemsForPath,
+  breadcrumbJsonLd,
+  pageMetadata,
+  withBrandTitle,
+} from "@/lib/seo";
 import { getPublishedPostBySlug, getPublishedPostSlugs } from "@/sanity/fetch";
 import { urlForImage } from "@/sanity/image";
 
@@ -43,7 +49,7 @@ export async function generateMetadata({
     : undefined;
 
   return pageMetadata({
-    title: `${title} — ${SITE_NAME}`,
+    title: withBrandTitle(title),
     description,
     path: `/blog/${slug}`,
     twitterImages: ogImage ? [ogImage] : undefined,
@@ -82,6 +88,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     ? urlForImage(post.coverImage).width(1200).height(630).url()
     : undefined;
 
+  const crumbs = breadcrumbItemsForPath(`/blog/${slug}`, post.title);
+
   return (
     <SitePageShell>
       <JsonLd
@@ -95,6 +103,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           imageUrl: ogImageUrl,
         })}
       />
+      {crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null}
       <SiteMain>
         <article className="site-blog-article w-full">
           <div className="site-page-header w-full">

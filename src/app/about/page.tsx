@@ -7,7 +7,12 @@ import { SitePageShell } from "@/components/site/site-page-shell";
 import { PostBody } from "@/components/blog/post-body";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { aboutFaqs } from "@/lib/phase-6-extractability-content";
-import { faqPageJsonLd, pageMetadata } from "@/lib/seo";
+import {
+  breadcrumbItemsForPath,
+  breadcrumbJsonLd,
+  faqPageJsonLd,
+  pageMetadata,
+} from "@/lib/seo";
 import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -27,6 +32,8 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function AboutPage() {
   const page = await getPublishedMarketingPageByPath("/about");
   const faqLd = <JsonLd data={faqPageJsonLd(aboutFaqs)} />;
+  const crumbs = breadcrumbItemsForPath("/about", page?.h1 || "about");
+  const breadcrumbLd = crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null;
 
   // Live production publishes about as Sanity full-page (thin). Keep that HTML,
   // then append Phase 6 extractability sections so no-JS density meets criteria
@@ -35,6 +42,7 @@ export default async function AboutPage() {
     return (
       <SitePageShell>
         {faqLd}
+        {breadcrumbLd}
         <SiteMain>
           <article className="site-blog-article w-full max-w-3xl">
             <header className="site-page-header w-full">
@@ -55,6 +63,7 @@ export default async function AboutPage() {
   return (
     <SitePageShell>
       {faqLd}
+      {breadcrumbLd}
       <SiteMain>
         <SitePageHeader
           kicker="about"

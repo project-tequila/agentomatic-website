@@ -4,6 +4,8 @@ import { SiteMain } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { extractFaqsFromPortableText } from "@/lib/extract-faqs-from-body";
 import {
+  breadcrumbItemsForPath,
+  breadcrumbJsonLd,
   faqPageJsonLd,
   SOFTWARE_APPLICATION_SCHEMA_PATHS,
   softwareApplicationJsonLd,
@@ -18,11 +20,14 @@ export function SanityMarketingPage({ page }: { page: MarketingPageDetail }) {
   const productLd = softwareApplicationPaths.has(page.path) ? (
     <JsonLd data={softwareApplicationJsonLd()} />
   ) : null;
+  const crumbs = breadcrumbItemsForPath(page.path, page.h1);
+  const breadcrumbLd = crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null;
 
   return (
     <SitePageShell>
       {faqLd}
       {productLd}
+      {breadcrumbLd}
       <SiteMain>
         <article className="site-blog-article w-full max-w-3xl">
           <header className="site-page-header w-full">

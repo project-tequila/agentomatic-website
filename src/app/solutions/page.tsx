@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 
+import { JsonLd } from "@/components/site/json-ld";
 import { SiteCard, SiteMain, SitePageHeader } from "@/components/site/marketing-page";
 import { SanityMarketingPage } from "@/components/site/sanity-marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbItemsForPath, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -34,8 +35,11 @@ export default async function SolutionsPage() {
     ["conversation memory", "every call becomes a clean summary your team can use."],
   ];
 
+  const crumbs = breadcrumbItemsForPath("/solutions", "solutions");
+
   return (
     <SitePageShell>
+      {crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null}
       <SiteMain>
         <SitePageHeader
           kicker="solutions"
