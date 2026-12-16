@@ -121,7 +121,7 @@ export default async function PricingPage() {
         </div>
 
         <p className="site-lead mt-10 text-center">
-          need a custom quote?{" "}
+          Need a custom quote?{" "}
           <Link href="/contact" className="site-link site-link--active">
             talk to us
           </Link>{" "}

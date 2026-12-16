@@ -159,7 +159,7 @@ export function ContactSection({ headingLevel = "h1" }: ContactSectionProps) {
               <span className="site-contact-section__title-line">we call back.</span>
             </HeadingTag>
             <p className="site-lead">
-              tell us where calls, bookings, or front-desk questions get stuck. a person on our
+              Tell us where calls, bookings, or front-desk questions get stuck. A person on our
               side reads it and follows up.
             </p>
             <dl className="site-contact-section__details">
