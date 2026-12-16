@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 
 import { BlogPostListItem } from "@/components/blog/post-list-item";
+import { JsonLd } from "@/components/site/json-ld";
 import { SiteMain, SitePageHeader } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbItemsForPath, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { getPublishedMarketingPageByPath, getPublishedPosts } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -26,9 +27,11 @@ export default async function BlogPage() {
   const posts = await getPublishedPosts();
   const page = await getPublishedMarketingPageByPath("/blog");
   const heading = page?.usage === "blog-index" ? page.h1 : "Notes on building voices people trust.";
+  const crumbs = breadcrumbItemsForPath("/blog", "Shop Talk");
 
   return (
     <SitePageShell>
+      {crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null}
       <SiteMain className="site-blog-list">
         <SitePageHeader
           kicker="Shop Talk"

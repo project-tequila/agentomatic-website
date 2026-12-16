@@ -3,6 +3,8 @@ import { test } from "node:test";
 
 import {
   articleJsonLd,
+  breadcrumbItemsForPath,
+  breadcrumbJsonLd,
   canonicalUrl,
   faqPageJsonLd,
   organizationJsonLd,
@@ -10,6 +12,7 @@ import {
   rootMetadata,
   softwareApplicationJsonLd,
   websiteJsonLd,
+  withBrandTitle,
 } from "./seo.ts";
 
 const HOMEPAGE = "https://www.agentomatic.in/";
@@ -141,6 +144,92 @@ test("softwareApplicationJsonLd emits claim-safe SoftwareApplication with publis
 test("organizationJsonLd sameAs is preserved (product schema work must not strip it)", () => {
   const before = organizationJsonLd().sameAs;
   softwareApplicationJsonLd();
+  assert.deepEqual(organizationJsonLd().sameAs, before);
+  assert.equal(organizationJsonLd().sameAs.length, 3);
+});
+
+test("withBrandTitle appends brand once when title lacks brand", () => {
+  assert.equal(withBrandTitle("the hand-off gap"), "the hand-off gap — agentomatic");
+});
+
+test("withBrandTitle strips trailing | agentomatic before appending once", () => {
+  assert.equal(
+    withBrandTitle("the hand-off gap | agentomatic"),
+    "the hand-off gap — agentomatic"
+  );
+});
+
+test("withBrandTitle strips trailing — agentomatic before appending once", () => {
+  assert.equal(
+    withBrandTitle("the interruption tax — agentomatic"),
+    "the interruption tax — agentomatic"
+  );
+});
+
+test("withBrandTitle collapses double brand suffix to a single brand", () => {
+  assert.equal(
+    withBrandTitle("the hand-off gap | agentomatic — agentomatic"),
+    "the hand-off gap — agentomatic"
+  );
+});
+
+test("breadcrumbJsonLd emits BreadcrumbList with absolute item URLs", () => {
+  const data = breadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Shop Talk", path: "/blog" },
+    { name: "the hand-off gap", path: "/blog/the-hand-off-gap" },
+  ]);
+
+  assert.equal(data["@context"], "https://schema.org");
+  assert.equal(data["@type"], "BreadcrumbList");
+  assert.equal(data.itemListElement.length, 3);
+  assert.equal(data.itemListElement[0]?.["@type"], "ListItem");
+  assert.equal(data.itemListElement[0]?.position, 1);
+  assert.equal(data.itemListElement[0]?.name, "Home");
+  assert.equal(data.itemListElement[0]?.item, HOMEPAGE);
+  assert.equal(data.itemListElement[1]?.position, 2);
+  assert.equal(data.itemListElement[1]?.item, "https://www.agentomatic.in/blog");
+  assert.equal(data.itemListElement[2]?.position, 3);
+  assert.equal(
+    data.itemListElement[2]?.item,
+    "https://www.agentomatic.in/blog/the-hand-off-gap"
+  );
+});
+
+test("breadcrumbItemsForPath omits homepage", () => {
+  assert.equal(breadcrumbItemsForPath("/", "home"), null);
+});
+
+test("breadcrumbItemsForPath industries spoke is Home → Industries → Spoke", () => {
+  assert.deepEqual(breadcrumbItemsForPath("/industries/law-firms", "law firms"), [
+    { name: "Home", path: "/" },
+    { name: "Industries", path: "/industries" },
+    { name: "law firms", path: "/industries/law-firms" },
+  ]);
+});
+
+test("breadcrumbItemsForPath feature page is Home → Feature", () => {
+  assert.deepEqual(breadcrumbItemsForPath("/warm-transfer", "warm transfer"), [
+    { name: "Home", path: "/" },
+    { name: "warm transfer", path: "/warm-transfer" },
+  ]);
+});
+
+test("breadcrumbItemsForPath blog post is Home → Shop Talk → Post", () => {
+  assert.deepEqual(
+    breadcrumbItemsForPath("/blog/the-hand-off-gap", "the hand-off gap"),
+    [
+      { name: "Home", path: "/" },
+      { name: "Shop Talk", path: "/blog" },
+      { name: "the hand-off gap", path: "/blog/the-hand-off-gap" },
+    ]
+  );
+});
+
+test("organizationJsonLd sameAs is preserved (breadcrumb work must not strip it)", () => {
+  const before = organizationJsonLd().sameAs;
+  breadcrumbJsonLd([{ name: "Home", path: "/" }]);
+  withBrandTitle("note | agentomatic");
   assert.deepEqual(organizationJsonLd().sameAs, before);
   assert.equal(organizationJsonLd().sameAs.length, 3);
 });

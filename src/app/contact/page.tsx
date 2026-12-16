@@ -7,7 +7,12 @@ import { JsonLd } from "@/components/site/json-ld";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { metadataFromMarketingPage } from "@/lib/marketing-page-metadata";
 import { contactFaqs } from "@/lib/phase-6-extractability-content";
-import { faqPageJsonLd, pageMetadata } from "@/lib/seo";
+import {
+  breadcrumbItemsForPath,
+  breadcrumbJsonLd,
+  faqPageJsonLd,
+  pageMetadata,
+} from "@/lib/seo";
 import { getPublishedMarketingPageByPath } from "@/sanity/fetch";
 
 export const revalidate = 60;
@@ -27,10 +32,12 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ContactPage() {
   const page = await getPublishedMarketingPageByPath("/contact");
   const intro = page?.usage === "contact" ? page : null;
+  const crumbs = breadcrumbItemsForPath("/contact", intro?.h1 || "contact");
 
   return (
     <SitePageShell>
       <JsonLd data={faqPageJsonLd(contactFaqs)} />
+      {crumbs ? <JsonLd data={breadcrumbJsonLd(crumbs)} /> : null}
       <main id="main-content" className="site-main site-main--contact" tabIndex={-1}>
         {intro ? (
           <article className="site-blog-article site-container w-full max-w-3xl pb-4">
