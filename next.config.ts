@@ -80,6 +80,20 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        source: "/llms.txt",
+        headers: [
+          ...securityHeaders,
+          { key: "Content-Type", value: "text/plain; charset=utf-8" },
+        ],
+      },
+      {
+        source: "/pricing.md",
+        headers: [
+          ...securityHeaders,
+          { key: "Content-Type", value: "text/markdown; charset=utf-8" },
+        ],
+      },
+      {
         source: "/:path*",
         headers: securityHeaders,
       },
