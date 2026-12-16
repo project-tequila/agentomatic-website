@@ -19,28 +19,19 @@ const ibmPlexMono = IBM_Plex_Mono({
   preload: true,
 });
 
+// Variable font: one loader for normal + italic (italic CSS var was unused).
 const harveySerif = Newsreader({
   variable: "--font-harvey-serif",
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  style: "normal",
+  style: ["normal", "italic"],
   display: "swap",
   preload: false,
 });
 
-const harveySerifItalic = Newsreader({
-  variable: "--font-harvey-serif-italic",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  style: "italic",
-  display: "swap",
-  preload: false,
-});
-
+// Variable font: omit weight array so Turbopack emits a single font query.
 const marketingDmSans = DM_Sans({
   variable: "--font-marketing-dm",
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
   display: "swap",
   preload: false,
 });
@@ -62,7 +53,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${ibmPlexMono.variable} ${marketingDmSans.variable} ${harveySerif.variable} ${harveySerifItalic.variable} h-full antialiased`}
+      className={`${ibmPlexMono.variable} ${marketingDmSans.variable} ${harveySerif.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-[var(--brand-ink)] text-[var(--rumik-text)]" suppressHydrationWarning>

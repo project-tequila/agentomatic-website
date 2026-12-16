@@ -21,6 +21,7 @@ export const STATIC_ROUTES = [
   "/contact",
   "/privacy",
   "/terms",
+  "/editorial-policy",
 ] as const;
 
 /**
@@ -32,10 +33,11 @@ export const STATIC_ROUTE_LASTMOD = {
   "/solutions": "2026-08-12",
   "/about": "2026-12-13",
   "/pricing": "2026-12-13",
-  "/blog": "2026-08-15",
+  "/blog": "2026-12-17",
   "/contact": "2026-12-13",
   "/privacy": "2026-09-11",
   "/terms": "2026-09-11",
+  "/editorial-policy": "2026-12-17",
 } as const satisfies Record<(typeof STATIC_ROUTES)[number], string>;
 
 const DEFAULT_OG_IMAGE = {

@@ -9,7 +9,7 @@
 - [AI receptionist](https://www.agentomatic.in/ai-receptionist): product hub — what it is, how calls work, dual-label
 - [Solutions & features](https://www.agentomatic.in/solutions): feature overview
 - [Pricing](https://www.agentomatic.in/pricing): Starter $299/mo, Growth $799/mo, Enterprise custom
-- [Pricing (machine-readable)](https://www.agentomatic.in/pricing.md): structured plans for agents (when shipped)
+- [Pricing (machine-readable)](https://www.agentomatic.in/pricing.md): structured plans for agents
 
 ## Guides
 

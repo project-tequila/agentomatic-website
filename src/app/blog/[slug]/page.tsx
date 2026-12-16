@@ -3,11 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { AuthorEeatCard } from "@/components/blog/author-eeat-card";
 import { PostBody } from "@/components/blog/post-body";
 import { JsonLd } from "@/components/site/json-ld";
 import { SiteMain } from "@/components/site/marketing-page";
 import { SitePageShell } from "@/components/site/site-page-shell";
 import { formatPostDate } from "@/lib/format-date";
+import {
+  formatAuthorByline,
+  shouldShowAuthorEeatCard,
+} from "@/lib/phase-13-core-eeat-content";
 import {
   articleJsonLd,
   breadcrumbItemsForPath,
@@ -89,6 +94,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     : undefined;
 
   const crumbs = breadcrumbItemsForPath(`/blog/${slug}`, post.title);
+  const byline = formatAuthorByline(post.authorName);
+  const showAuthorCard = shouldShowAuthorEeatCard(post.authorName);
 
   return (
     <SitePageShell>
@@ -113,10 +120,18 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </Link>
               <span aria-hidden> · </span>
               <time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
-              {post.authorName ? (
+              {byline ? (
                 <>
                   <span aria-hidden> · </span>
-                  <span>{post.authorName}</span>
+                  <span>
+                    {showAuthorCard ? (
+                      <a href="#author" className="site-link hover:opacity-80">
+                        {byline}
+                      </a>
+                    ) : (
+                      byline
+                    )}
+                  </span>
                 </>
               ) : null}
             </p>
@@ -141,6 +156,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <div className="mt-10 w-full">
             <PostBody value={post.body} />
           </div>
+
+          {showAuthorCard ? <AuthorEeatCard /> : null}
 
           <div className="mt-12 w-full border-t border-[var(--rumik-surface-border)] pt-8">
             <Link href="/blog" className="site-link text-sm hover:opacity-80">

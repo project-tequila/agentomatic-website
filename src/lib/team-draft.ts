@@ -50,7 +50,12 @@ interface Span {
 }
 
 function usageForPath(path: string): MarketingPageUsage {
-  if (path === "/" || path === "/privacy" || path === "/terms") {
+  if (
+    path === "/" ||
+    path === "/privacy" ||
+    path === "/terms" ||
+    path === "/editorial-policy"
+  ) {
     return "metadata-only";
   }
   if (path === "/contact") {
