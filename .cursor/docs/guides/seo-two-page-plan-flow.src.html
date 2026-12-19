@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-register="blueprint">
+<head>
+<title>8 steps to do SEO — from locked brief to writer hand-off</title>
+<link rel="stylesheet" href="kit.css" data-ve-kit>
+<style>
+:root {
+  --bg: #F5F2EB;
+  --surface: #EFEBE3;
+  --text: #121418;
+  --text-dim: #5C6168;
+  --accent: #1E4A6E;
+  --accent-dim: #9CC7FF;
+  --border: #D4CFC4;
+  --border-bright: #121418;
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">agentomatic · 8 steps to do SEO</p>
+    <h1>Eight steps, in order, stop at hand-off</h1>
+    <p class="lead">Locked brief in. Writer-ready package out. <b>Approve</b> gates the briefs.</p>
+    <p class="meta">skill · seo-keyword-to-page-plan · Mark plans · Medha executes</p>
+  </header>
+
+  <figure class="ve-steps" id="flow">
+    <ve-flow label="Eight ordered steps from inputs to hand-off; approval gates the content plan.">
+      <ve-node id="p1" at="1 1" sub="locked brief" data-s="1" data-ref="inputs">Inputs</ve-node>
+      <ve-node id="p2" at="2 1" sub="filtered list" data-s="2" data-ref="keywords">Keywords</ve-node>
+      <ve-node id="p3" at="3 1" sub="what they cover" data-s="3" data-ref="gap">Gap</ve-node>
+      <ve-node id="p4" at="4 1" sub="groups + Google" data-s="4" data-ref="cluster">Group</ve-node>
+      <ve-node id="p5" at="4 2" sub="URL + links" data-s="5" data-ref="pagemap">Page map</ve-node>
+      <ve-node id="p6" at="3 2" sub="owner yes" key data-s="6" data-ref="approve">Approve</ve-node>
+      <ve-node id="p7" at="2 2" sub="briefs" data-s="7" data-ref="plan">Plan + briefs</ve-node>
+      <ve-node id="p8" at="1 2" sub="package" data-s="8" data-ref="handoff">Hand-off</ve-node>
+      <ve-edge from="p1" to="p2" label="locks" data-s="2"/>
+      <ve-edge from="p2" to="p3" label="filters" data-s="3"/>
+      <ve-edge from="p3" to="p4" label="merges" data-s="4"/>
+      <ve-edge from="p4" to="p5" label="maps" data-s="5"/>
+      <ve-edge from="p5" to="p6" label="rechecks" hot data-s="6"/>
+      <ve-edge from="p6" to="p7" label="opens" data-s="7"/>
+      <ve-edge from="p7" to="p8" label="packages" data-s="8"/>
+    </ve-flow>
+    <div class="ve-player">
+      <ol class="ve-cap">
+        <li data-n="1/8">Lock country, starter phrases, filters, what you can claim, competitors, and approver before any pull.</li>
+        <li data-n="2/8">Pull related search phrases, check odd spikes, filter, then drop terms you cannot claim.</li>
+        <li data-n="3/8">Find what competitors cover that you don't; filter the same way; note gap topics too.</li>
+        <li data-n="4/8">Check live Google results; group terms that share ranking URLs; pick a main phrase each.</li>
+        <li data-n="5/8">One page per group with URL path, place in the site, and links; new pages only after approval.</li>
+        <li data-n="6/8">Recheck Google results; show adds and moves; stop until the approval owner says yes.</li>
+        <li data-n="7/8">Only after yes: strategy, prioritized schedule, and one writer-ready brief per page.</li>
+        <li data-n="8/8">Hand over the full package in schedule order. Writing starts here — not before.</li>
+      </ol>
+      <button type="button" data-go="-1" aria-label="Previous step">Prev</button>
+      <button type="button" data-play aria-label="Play">Play</button>
+      <input type="range" min="1" max="8" value="8" aria-label="Step"/>
+      <button type="button" data-go="1" aria-label="Next step">Next</button>
+    </div>
+    <figcaption><span class="fig-n"></span>Steps run in order; nothing in plan + briefs starts before Approve.</figcaption>
+  </figure>
+
+  <section class="sources" aria-label="Sources">
+    <p class="ve-label caps">Sources</p>
+    <p><code>.cursor/skills/marketing/seo-keyword-to-page-plan/SKILL.md</code></p>
+    <p><code>.cursor/docs/guides/8-steps-to-do-seo.md</code></p>
+  </section>
+</main>
+</body>
+</html>

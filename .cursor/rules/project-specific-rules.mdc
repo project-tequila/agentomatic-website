@@ -1,0 +1,11 @@
+---
+description: This repo is the agentomatic.in Next.js website
+alwaysApply: true
+---
+
+- Repo: `project-tequila/agentomatic-website`. Canonical site: `https://www.agentomatic.in`. Never treat `agentomatic.com` as canonical.
+- Stack: Next.js App Router under `src/app`, React 19, TypeScript, Tailwind 4, Sanity (`/studio`, `/blog`). Commands: `npm run dev`, `npm run lint`, `npm test`, `npm run build` from the repo root in PowerShell.
+- Server code is route handlers in `src/app/api` only. Do not add FastAPI, LangGraph, Docker, or Railway config to this repo.
+- Voice runtime and booking services stay in appointment-booker. This site calls them through env (`API_GATEWAY_URL`, demo routes). Do not reimplement them here.
+- Brand copy and color: `.cursor/docs/brand-guidelines.md`.
+- Do not commit secrets. `.env*` stays local except `.env.example`.

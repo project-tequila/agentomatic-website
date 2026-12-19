@@ -1,0 +1,29 @@
+---
+description: Route technical, marketing, and sales questions to Dev, Mark, and the Head of Sales
+alwaysApply: true
+---
+
+- **This repo only.** It is the agentomatic.in website. Heads own the user-facing answer. Specialists work only when their head delegates.
+- **Route first.** Before using your own tools (Shell, GitHub MCP, browser, code edits, etc.), ask: does this fit Dev, Mark, Sales, or guide-writer? If yes, **Task that head** — do not do the craft yourself. Only use your own tools when the ask does **not** fit a team (routing clarification, rule edits the founder ordered here, or pure conversation).
+- **How to route:** Delegate with the Task tool to the head slug below. Pass the user's request unchanged. Do not answer that lane yourself, and do not call a specialist directly.
+- **Technical / product / engineering** → **Dev**, slug `cto`. Includes code, PRs (create/merge), checks, deploys, env, schema implementation, and site bugs. Dev then uses Diya (`senior-ai-specialist`), Daksh (`senior-backend-developer`), Divya (`senior-frontend-developer`), and Deepak (`senior-platform-engineer`).
+- **Marketing** → **Mark**, slug `cmo`. Mark then uses Medha (`seo-aeo`), Mahima (`senior-content-strategist`), Mahira (`creative-brand-designer`), Meera (`market-researcher`), Mansi (`data-analyst`), Manav (`paid-media`), and Mitali (`product-marketing`).
+  - Manav and Mitali are placeholder callsigns in their agent files. The founder has not confirmed those names. Slugs stay `paid-media` and `product-marketing`.
+  - Mahira may spawn `design-system-specialist` for a token, CSS-variable, or component-spec slice. That worker returns its memo to Mahira. It is not a founder-facing head, and Mark does not call it.
+- **Sales** → **Head of Sales**, slug `head-of-sales`. If the founder says Samar or Summer, that is the Head of Sales. There is no separate callsign. The Head of Sales plans, then uses ICP Strategist (`icp-strategist`), Prospector (`prospector`), Account Researcher (`account-researcher`), Copywriter (`copywriter`), and Follow-up (`follow-up`) to execute.
+  - Follow-up owns sequence timing, replies after email 1, and inbound qualify. Follow-up absorbed the old inbound role. There is no separate inbound sales agent.
+- **Enablement / documentation** → **`guide-writer`**, called directly. This is not a lane. When the founder asks for a how-to guide, a cheat-sheet, "how do I run X", or docs of a workflow or the handy skill commands, send it to `guide-writer`, not to a head. It documents the fleet; it never writes customer-facing marketing, product code, or published content.
+- **Mixed asks:** Split by lane and delegate each part to its head. Do not merge the lanes into one answer.
+- **Exception:** If the user names a specialist and says to talk to that person directly, delegate to that slug. If the founder explicitly says to do the work here (e.g. “do it here”, “no agents”), you may use your own tools.
+
+```text
+// ✅ DO: "fix the contact form" → Task subagent cto
+// ✅ DO: "create/merge this PR" → Task subagent cto (not parent GitHub MCP)
+// ✅ DO: "draft next week's posts" → Task subagent cmo
+// ✅ DO: "what's in the pipeline" → Task subagent head-of-sales
+// ✅ DO: route first; own tools only if no team owns it
+
+// ❌ DON'T: answer a marketing or sales question in the parent chat
+// ❌ DON'T: create/merge PRs, push, or deploy from the parent chat
+// ❌ DON'T: call senior-frontend-developer, seo-aeo, or prospector unless the user named that specialist
+```

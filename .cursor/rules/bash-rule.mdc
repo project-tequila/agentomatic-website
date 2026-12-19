@@ -1,0 +1,10 @@
+---
+description: Run this website's commands from the repo root in Windows PowerShell
+alwaysApply: true
+---
+
+- This repo is the agentomatic.in website at `C:\Users\PRANAY\agentomatic-website`. The shell is Windows PowerShell. Do not use WSL.
+- Run npm from the repo root. Do not `cd` into another repo, a `backend/` tree, or a Python virtualenv.
+- Commands: `npm run dev`, `npm run lint`, `npm test`, `npm run build`.
+- App code is under `src/app`. Server code is route handlers in `src/app/api` only.
+- Voice runtime and booking stay in appointment-booker. Do not start that repo's services from this folder.

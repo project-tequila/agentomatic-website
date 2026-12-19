@@ -1,0 +1,1 @@
+positioning-truth-tracer, narrative-cascade-planner: from aaron-he-zhu/aaron-marketing-skills @5dbecca (Apache-2.0, see .cursor/AARON-LICENSE). Links to uninstalled Aaron skills mapped to installed equivalents.
