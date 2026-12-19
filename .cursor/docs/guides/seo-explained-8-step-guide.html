@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>seo explained: an 8-step guide · agentomatic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* Strict brand lock: ink / cream / muted / line / surface + orb teal (glow) + orb blue (illustration accent). No invented pastels. */
+    :root {
+      --ink: #121418;
+      --cream: #F5F2EB;
+      --orb-teal: #8CFFD2;
+      --orb-blue: #9CC7FF;
+      --muted: #5C6168;
+      --line: #D4CFC4;
+      --surface: #EFEBE3;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+      --font-sans: "DM Sans", system-ui, sans-serif;
+      --page-pad-x: 14mm;
+      --page-pad-top: 11mm;
+      --page-pad-bottom: 10mm;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      font-size: 11.35pt;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.5;
+      font-weight: 400;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      text-transform: lowercase;
+      line-height: 1;
+      text-decoration: none;
+      color: inherit;
+    }
+    .logo__mark {
+      display: grid;
+      place-items: center;
+      width: 1.15rem;
+      height: 1.15rem;
+      border-radius: 9999px;
+      border: 1px solid currentColor;
+      flex-shrink: 0;
+      opacity: 0.85;
+    }
+    .logo__dot {
+      width: 0.34rem;
+      height: 0.34rem;
+      border-radius: 9999px;
+      background: currentColor;
+    }
+    .logo--on-ink { color: var(--cream); }
+    .logo--on-cream { color: var(--ink); }
+    .logo--lg { font-size: 1.35rem; gap: 0.65rem; }
+    .logo--lg .logo__mark { width: 1.45rem; height: 1.45rem; }
+    .logo--lg .logo__dot { width: 0.42rem; height: 0.42rem; }
+    .logo--sm { font-size: 0.85rem; }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      min-height: 297mm;
+      max-height: 297mm;
+      margin: 0 auto;
+      padding: var(--page-pad-top) var(--page-pad-x) var(--page-pad-bottom);
+      position: relative;
+      background: var(--cream);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .page-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .page-body--spread {
+      justify-content: space-between;
+      gap: 0.95rem;
+    }
+
+    .page-body--stack {
+      gap: 0.9rem;
+    }
+
+    .grow {
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+
+    /* Cover: ink field + orb glow only */
+    .page--cover {
+      justify-content: space-between;
+      background: var(--ink);
+      color: var(--cream);
+      padding: 20mm 18mm 18mm;
+    }
+
+    .page--cover::before {
+      content: "";
+      position: absolute;
+      inset: -20% -10% auto auto;
+      width: 70%;
+      height: 55%;
+      background:
+        radial-gradient(ellipse at 70% 30%, rgba(140, 255, 210, 0.18), transparent 55%),
+        radial-gradient(ellipse at 40% 60%, rgba(156, 199, 255, 0.12), transparent 50%);
+      pointer-events: none;
+    }
+
+    .cover-top { position: relative; z-index: 1; }
+
+    .cover-mid {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 36ch;
+      padding: 8mm 0;
+      gap: 1.15rem;
+    }
+
+    .cover-mid h1 {
+      font-size: 2.55rem;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1.06;
+      text-transform: lowercase;
+    }
+
+    .cover-mid .subtitle {
+      font-size: 1.08rem;
+      line-height: 1.45;
+      color: rgba(245, 242, 235, 0.72);
+      max-width: 34ch;
+    }
+
+    .cover-mid .cover-lede {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(140, 255, 210, 0.75);
+      margin-top: 0.35rem;
+    }
+
+    .cover-bottom {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      border-top: 1px solid rgba(245, 242, 235, 0.14);
+      padding-top: 1.35rem;
+    }
+
+    .cover-host {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: rgba(245, 242, 235, 0.55);
+    }
+
+    .cover-orb {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(140, 255, 210, 0.35);
+      box-shadow:
+        0 0 28px rgba(140, 255, 210, 0.22),
+        inset 0 0 18px rgba(156, 199, 255, 0.12);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .cover-orb::after {
+      content: "";
+      position: absolute;
+      inset: 38%;
+      border-radius: 9999px;
+      background: var(--cream);
+      opacity: 0.9;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    /* Teal marker + glow ring only — not a fill surface */
+    .eyebrow::before {
+      content: "";
+      width: 0.4rem;
+      height: 0.4rem;
+      border-radius: 9999px;
+      background: var(--ink);
+      box-shadow: 0 0 0 2.5px rgba(140, 255, 210, 0.45);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.32rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      text-transform: lowercase;
+      margin-bottom: 0;
+    }
+
+    h3 {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      line-height: 1.35;
+      text-transform: lowercase;
+      margin-bottom: 0.35rem;
+      color: var(--ink);
+    }
+
+    p { max-width: 62ch; }
+    p + p { margin-top: 0.45rem; }
+
+    .lede {
+      font-size: 1.02rem;
+      line-height: 1.5;
+      margin-bottom: 0;
+      padding: 0.95rem 1.05rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--ink);
+      border-radius: 5px;
+      max-width: none;
+      flex-shrink: 0;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 0.86rem;
+      line-height: 1.4;
+      padding: 0.65rem 0.85rem;
+      background: var(--surface);
+      border-radius: 4px;
+      border: 1px dashed var(--line);
+      max-width: none;
+    }
+
+    .rule {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px solid var(--ink);
+      box-shadow: 0 2px 0 0 rgba(140, 255, 210, 0.35);
+      padding-bottom: 0.6rem;
+      margin-bottom: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .page-footer {
+      flex-shrink: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 0.5rem;
+      margin-top: 0.9rem;
+    }
+    .page-footer span:last-child {
+      color: var(--ink);
+      padding: 0.2rem 0.45rem;
+      background: var(--surface);
+      border-radius: 3px;
+      border: 1px solid var(--line);
+    }
+
+    .howto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.12fr;
+      gap: 0.85rem;
+      flex: 0 0 auto;
+    }
+
+    .panel {
+      padding: 1rem 1rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      break-inside: avoid;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .panel--run {
+      background: var(--surface);
+      border-left: 2px solid var(--ink);
+    }
+
+    .panel h3 { margin-bottom: 0.6rem; }
+
+    .plain-list {
+      list-style: none;
+      display: grid;
+      gap: 0.48rem;
+    }
+    .plain-list li {
+      display: grid;
+      grid-template-columns: 0.7rem 1fr;
+      gap: 0.4rem;
+      font-size: 0.84rem;
+      line-height: 1.38;
+      align-items: start;
+    }
+    /* Blue illustration ring on ink marker */
+    .plain-list li::before {
+      content: "";
+      width: 0.32rem;
+      height: 0.32rem;
+      margin-top: 0.42rem;
+      border-radius: 9999px;
+      background: var(--ink);
+      box-shadow: 0 0 0 2.5px rgba(156, 199, 255, 0.4);
+    }
+
+    .numbered {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+      counter-reset: run;
+    }
+    .numbered li {
+      display: grid;
+      grid-template-columns: 1.35rem 1fr;
+      gap: 0.4rem;
+      font-size: 0.84rem;
+      line-height: 1.38;
+      counter-increment: run;
+    }
+    .numbered li::before {
+      content: counter(run);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding-top: 0.12rem;
+    }
+
+    /* Ink callout: teal hairline + glow (not a teal fill) */
+    .defaults {
+      padding: 1rem 1.05rem;
+      background: var(--ink);
+      color: var(--cream);
+      border-radius: 5px;
+      border-left: 3px solid var(--orb-teal);
+      box-shadow: 0 0 18px rgba(140, 255, 210, 0.08);
+      break-inside: avoid;
+      flex-shrink: 0;
+    }
+    .defaults .label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--orb-teal);
+      margin-bottom: 0.45rem;
+    }
+    .defaults p {
+      font-size: 0.88rem;
+      line-height: 1.45;
+      max-width: none;
+      color: rgba(245, 242, 235, 0.88);
+    }
+
+    .deliver {
+      padding: 1rem 1.05rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--ink);
+      border-radius: 5px;
+      flex-shrink: 0;
+    }
+    .deliver p {
+      font-size: 0.92rem;
+      line-height: 1.45;
+      max-width: none;
+    }
+
+    .glance {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      gap: 0.5rem;
+    }
+    .glance > h2 { margin-bottom: 0.1rem; }
+
+    .flow {
+      flex: 1 1 auto;
+      margin: 0;
+      padding: 1rem 0.9rem 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .flow svg {
+      width: 100%;
+      height: auto;
+      flex: 1 1 auto;
+      display: block;
+      max-height: 100%;
+    }
+    .flow-caption {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      line-height: 1.4;
+      color: var(--muted);
+      margin-top: 0.6rem;
+      max-width: none;
+      flex-shrink: 0;
+      padding-top: 0.45rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .steps {
+      display: grid;
+      gap: 0.8rem;
+      flex: 1 1 auto;
+      min-height: 0;
+      align-content: stretch;
+    }
+    .steps--grid {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1.15fr;
+      gap: 0.8rem;
+    }
+    .steps--stack {
+      grid-template-rows: auto auto 1fr auto;
+      gap: 0.75rem;
+    }
+    .step {
+      display: grid;
+      grid-template-columns: 2.15rem minmax(0, 1fr);
+      gap: 0.35rem 0.7rem;
+      padding: 0.95rem 0.95rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--ink);
+      border-radius: 5px;
+      break-inside: avoid;
+      align-content: start;
+    }
+    .steps--grid .step {
+      height: 100%;
+    }
+    .steps--grid .step--wide {
+      grid-column: 1 / -1;
+      height: 100%;
+      background: var(--surface);
+    }
+    .step__num {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding-top: 0.12rem;
+    }
+    .step__body h3 { margin-bottom: 0.4rem; }
+    .step__body p {
+      font-size: 0.85rem;
+      line-height: 1.42;
+      max-width: none;
+    }
+    .step__get {
+      margin-top: 0.5rem;
+      padding-top: 0.4rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.78rem;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+    .step__get strong {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-right: 0.3rem;
+    }
+
+    .brief-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.32rem 0.85rem;
+      margin: 0.5rem 0 0.45rem;
+      padding: 0.55rem 0.65rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+    }
+    .brief-list li {
+      font-size: 0.78rem;
+      line-height: 1.32;
+      color: var(--ink);
+      padding-left: 0.7rem;
+      position: relative;
+    }
+    /* Blue illustration accents only */
+    .brief-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.42rem;
+      width: 0.28rem;
+      height: 0.28rem;
+      border-radius: 9999px;
+      background: var(--orb-blue);
+    }
+
+    /* Gate on ink: teal glow + hairline — no teal solid chip fills */
+    .step--gate {
+      background: var(--ink);
+      color: var(--cream);
+      border-color: var(--ink);
+      border-left: 3px solid var(--orb-teal);
+      box-shadow: 0 0 0 1px rgba(140, 255, 210, 0.25), 0 0 22px rgba(140, 255, 210, 0.08);
+    }
+    .step--gate .step__num { color: var(--orb-teal); }
+    .step--gate .step__body p { color: rgba(245, 242, 235, 0.88); }
+    .step--gate .step__get {
+      color: rgba(245, 242, 235, 0.62);
+      border-top-color: rgba(245, 242, 235, 0.14);
+    }
+    .step--gate .step__get strong { color: var(--orb-teal); }
+    .step--gate h3 { color: var(--cream); }
+
+    .gate-banner {
+      padding: 1.15rem 1.15rem;
+      background: var(--ink);
+      color: var(--cream);
+      border-radius: 6px;
+      border-left: 3px solid var(--orb-teal);
+      box-shadow: 0 0 22px rgba(140, 255, 210, 0.08);
+      break-inside: avoid;
+      flex-shrink: 0;
+    }
+    .gate-banner .label {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--orb-teal);
+      margin-bottom: 0.45rem;
+    }
+    .gate-banner p {
+      font-size: 0.92rem;
+      line-height: 1.48;
+      max-width: none;
+      color: rgba(245, 242, 235, 0.88);
+    }
+
+    .recv {
+      list-style: none;
+      display: grid;
+      gap: 0;
+      flex: 1 1 auto;
+      min-height: 0;
+      align-content: stretch;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .recv li {
+      display: grid;
+      grid-template-columns: 1.1rem 1fr;
+      gap: 0.6rem;
+      font-size: 1rem;
+      line-height: 1.4;
+      align-items: center;
+      padding: 0.72rem 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .recv li:nth-child(odd) { background: var(--cream); }
+    .recv li:nth-child(even) { background: var(--surface); }
+    .recv li:last-child { border-bottom: 0; }
+    .recv li::before {
+      content: "";
+      width: 0.4rem;
+      height: 0.4rem;
+      border-radius: 9999px;
+      background: var(--ink);
+      box-shadow: 0 0 0 3px rgba(156, 199, 255, 0.35);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+      flex: 1 1 auto;
+      min-height: 0;
+      align-items: stretch;
+    }
+    .card {
+      padding: 1.15rem 1.1rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--ink);
+      border-radius: 5px;
+      break-inside: avoid;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: flex-start;
+      gap: 0.15rem;
+    }
+    .card h3 { margin-bottom: 0.55rem; }
+    .card p {
+      font-size: 0.9rem;
+      line-height: 1.48;
+      color: var(--muted);
+      max-width: none;
+    }
+
+    .closing-band {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.05rem 1.1rem;
+      flex-shrink: 0;
+      background: var(--ink);
+      color: var(--cream);
+      border-radius: 6px;
+      box-shadow: 0 0 18px rgba(140, 255, 210, 0.08);
+    }
+    .closing-band .host {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: rgba(245, 242, 235, 0.55);
+      letter-spacing: 0.08em;
+    }
+
+    .block-label { flex-shrink: 0; }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media screen {
+      body { background: #cfc9bd; padding: 12px 0 32px; }
+      .page {
+        box-shadow: 0 8px 32px rgba(18, 20, 24, 0.18);
+        margin-bottom: 14px;
+      }
+    }
+
+    @media print {
+      body { background: var(--cream); }
+      .page {
+        box-shadow: none;
+        margin: 0;
+        page-break-after: always;
+        break-after: page;
+        height: 297mm;
+        max-height: 297mm;
+      }
+      .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .step, .gate-banner, .card, .flow, .panel, .defaults, .deliver {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- COVER -->
+  <section class="page page--cover" aria-label="Cover">
+    <div class="cover-top">
+      <a class="logo logo--on-ink logo--lg" href="https://www.agentomatic.in">
+        <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+        <span>agentomatic</span>
+      </a>
+    </div>
+    <div class="cover-mid">
+      <h1>seo explained: an 8-step guide</h1>
+      <p class="subtitle">from seed keywords to a content plan and writer-ready briefs</p>
+      <p class="cover-lede">locked inputs · researched map · your approval · briefs</p>
+    </div>
+    <div class="cover-bottom">
+      <p class="cover-host">www.agentomatic.in</p>
+      <div class="cover-orb" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- HOW TO USE + DELIVERS -->
+  <section class="page" aria-label="How to use this">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">start here</p>
+        <h2>how to use this / how we run it</h2>
+      </div>
+      <a class="logo logo--on-cream logo--sm" href="https://www.agentomatic.in">
+        <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+        <span>agentomatic</span>
+      </a>
+    </header>
+
+    <div class="page-body page-body--stack">
+      <div class="howto-grid">
+        <div class="panel">
+          <h3>what you provide up front</h3>
+          <ul class="plain-list">
+            <li>country and language for search</li>
+            <li>2 to 5 seed keywords that describe what you sell</li>
+            <li>what you do and don't claim</li>
+            <li>3 to 5 closest competitors</li>
+            <li>who on your side approves the final page map</li>
+            <li>any page types to hold for later (for example comparison pages)</li>
+          </ul>
+        </div>
+        <div class="panel panel--run">
+          <h3>how we run it together</h3>
+          <ol class="numbered">
+            <li>we lock your inputs before any research.</li>
+            <li>we research keywords, competitor gaps, and live google results pages, then group related searches and map them to pages.</li>
+            <li>you approve the final keyword set and page map (step 6). we stop here until you say yes.</li>
+            <li>we build the content plan and one writer-ready brief per page.</li>
+            <li>we hand you the package. writing and publishing are separate.</li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="defaults">
+        <p class="label">defaults unless we agree otherwise</p>
+        <p>how hard a term is to rank: we keep easier terms (tool score 35 or below). at least 50 monthly searches. about one page a week. when the market isn't named, we plan india-first.</p>
+      </aside>
+
+      <div class="deliver">
+        <p class="eyebrow" style="margin-bottom:0.35rem;">what this engagement delivers</p>
+        <p>we turn a short seed list into a clear content plan and one brief per page that a writer can start from. search volumes and difficulty scores come from live tools. we don't invent numbers.</p>
+      </div>
+
+      <hr class="rule" />
+
+      <div class="glance grow">
+        <p class="eyebrow block-label">eight steps</p>
+        <h2>the path at a glance</h2>
+        <figure class="flow grow">
+          <svg viewBox="0 0 980 250" role="img" aria-label="Eight steps from locked brief to writer hand-off. Step 6 is the approval hard gate.">
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+                <path d="M0 0L10 5L0 10z" fill="#5C6168"/>
+              </marker>
+              <marker id="arr-gate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+                <path d="M0 0L10 5L0 10z" fill="#8CFFD2"/>
+              </marker>
+              <filter id="gateGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="3" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+
+            <g stroke="#5C6168" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+              <path d="M158 58 H278"/>
+              <path d="M422 58 H542"/>
+              <path d="M686 58 H806"/>
+              <path d="M876 90 V148"/>
+              <path d="M806 180 H686"/>
+              <path d="M542 180 H422" marker-end="url(#arr-gate)"/>
+              <path d="M278 180 H158"/>
+            </g>
+            <g fill="#5C6168" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">
+              <text x="218" y="48">locks</text>
+              <text x="482" y="48">filters</text>
+              <text x="746" y="48">merges</text>
+              <text x="894" y="124">maps</text>
+              <text x="746" y="170">rechecks</text>
+              <text x="482" y="170">unlocks</text>
+              <text x="218" y="170">packages</text>
+            </g>
+
+            <g font-family="DM Sans, sans-serif" text-anchor="middle">
+              <g transform="translate(18,26)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="14" font-weight="600" fill="#121418">1 · inputs</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C6168">locked brief</text>
+              </g>
+              <g transform="translate(282,26)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="14" font-weight="600" fill="#121418">2 · keywords</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C6168">filtered list</text>
+              </g>
+              <g transform="translate(546,26)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="14" font-weight="600" fill="#121418">3 · gap</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C6168">gap topics</text>
+              </g>
+              <g transform="translate(810,26)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="13" font-weight="600" fill="#121418">4 · groups</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5C6168">main terms + results</text>
+              </g>
+              <g transform="translate(810,148)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="14" font-weight="600" fill="#121418">5 · page map</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5C6168">url path + links</text>
+              </g>
+              <g transform="translate(546,148)" filter="url(#gateGlow)">
+                <rect width="140" height="64" rx="6" fill="#121418" stroke="#8CFFD2" stroke-width="2"/>
+                <text x="70" y="22" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8CFFD2" letter-spacing="0.08em">HARD GATE</text>
+                <text x="70" y="40" font-size="14" font-weight="600" fill="#F5F2EB">6 · approval</text>
+                <text x="70" y="55" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9CC7FF">your yes</text>
+              </g>
+              <g transform="translate(282,148)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="14" font-weight="600" fill="#121418">7 · plan</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C6168">briefs</text>
+              </g>
+              <g transform="translate(18,148)">
+                <rect width="140" height="64" rx="6" fill="#fff" stroke="#121418" stroke-width="1.25"/>
+                <text x="70" y="28" font-size="14" font-weight="600" fill="#121418">8 · hand-off</text>
+                <text x="70" y="46" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5C6168">package</text>
+              </g>
+            </g>
+
+            <circle cx="876" cy="58" r="3.5" fill="#9CC7FF"/>
+            <circle cx="876" cy="180" r="3.5" fill="#9CC7FF"/>
+          </svg>
+          <figcaption class="flow-caption">eight steps from locked brief to writer hand-off. research starts after inputs. briefs start only after your approval at step 6.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>agentomatic · www.agentomatic.in</span>
+      <span>seo explained · 2</span>
+    </footer>
+  </section>
+
+  <!-- STEPS 1–4 -->
+  <section class="page" aria-label="Steps 1 to 4">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">steps 1–4</p>
+        <h2>from locked brief to groups</h2>
+      </div>
+      <a class="logo logo--on-cream logo--sm" href="https://www.agentomatic.in">
+        <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+        <span>agentomatic</span>
+      </a>
+    </header>
+
+    <div class="page-body">
+      <div class="steps steps--grid grow">
+        <article class="step">
+          <div class="step__num">01</div>
+          <div class="step__body">
+            <h3>1 · inputs: locked brief</h3>
+            <p>we lock country and language, seeds, filters, what you claim, competitors, where keywords are stored, who approves, and parked page types.</p>
+            <p class="step__get"><strong>you get</strong> a locked input brief. no data pulls until this is done.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step__num">02</div>
+          <div class="step__body">
+            <h3>2 · keyword research: filtered list</h3>
+            <p>we pull search variations for each seed, check odd volume spikes against trends, apply your filters, and drop terms that don't match what you sell, with reasons kept.</p>
+            <p class="step__get"><strong>you get</strong> active keywords plus excluded terms with reasons.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step__num">03</div>
+          <div class="step__body">
+            <h3>3 · competitor gap: what they rank for that you don't</h3>
+            <p>we find keywords and topics competitors cover that you don't, run them through the same filters and claim rules, and note gap topics and formats for later pages.</p>
+            <p class="step__get"><strong>you get</strong> gap keywords merged into the list, plus a gap-topic list.</p>
+          </div>
+        </article>
+
+        <article class="step step--wide">
+          <div class="step__num">04</div>
+          <div class="step__body">
+            <h3>4 · google results and grouping: related searches on one page</h3>
+            <p>we pull the live top 10 google results for each keyword. if two keywords share three or more ranking urls, they belong on the same page. we pick the main search term for each group and note intent, format, top urls, length cues, common sections, and result-page features, with the check date.</p>
+            <p class="step__get"><strong>you get</strong> a group file with main terms, members, and results findings.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>agentomatic · www.agentomatic.in</span>
+      <span>seo explained · 3</span>
+    </footer>
+  </section>
+
+  <!-- STEPS 5–8 -->
+  <section class="page" aria-label="Steps 5 to 8">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">steps 5–8</p>
+        <h2>from page map to hand-off</h2>
+      </div>
+      <a class="logo logo--on-cream logo--sm" href="https://www.agentomatic.in">
+        <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+        <span>agentomatic</span>
+      </a>
+    </header>
+
+    <div class="page-body">
+      <div class="steps steps--stack grow">
+        <article class="step">
+          <div class="step__num">05</div>
+          <div class="step__body">
+            <h3>5 · page map: one page per group</h3>
+            <p>one page per group: url path (for example /ai-receptionist), page type, place in the site, and internal links. price and cost terms go to pricing only. new pages from gap topics are proposed and added only after your yes. parked types stay out.</p>
+            <p class="step__get"><strong>you get</strong> a page map (group to page, url path, parent, links).</p>
+          </div>
+        </article>
+
+        <article class="step step--gate">
+          <div class="step__num">06</div>
+          <div class="step__body">
+            <h3>6 · results recheck and your approval: final set and map</h3>
+            <p>we re-check live results, then show you adds, moves, and removals with volumes. after your yes, we sync the final keyword list, groups, page map, per-page targets, and the keyword-tool list so totals match.</p>
+            <p>hard gate: we stop until the approval owner says yes. no briefs before that.</p>
+            <p class="step__get"><strong>you get</strong> an approved, synced keyword set and page map.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step__num">07</div>
+          <div class="step__body">
+            <h3>7 · content plan and briefs: schedule plus one brief per page</h3>
+            <p>only after approval. we write a short strategy (main themes, intents, main competitor gaps), prioritize by volume, business value, and how winnable the difficulty looks now, and flag blockers such as pricing, compliance, or scope.</p>
+            <p>each page gets one writer-ready brief:</p>
+            <ul class="brief-list">
+              <li>page and url path</li>
+              <li>reader and the one next step you want them to take</li>
+              <li>main and supporting keywords</li>
+              <li>results findings</li>
+              <li>gap angle</li>
+              <li>outline directions (not finished copy)</li>
+              <li>title and meta direction</li>
+              <li>internal links</li>
+              <li>what the page may and may not claim</li>
+              <li>optional extra labels search engines can read, plus media notes</li>
+              <li>sources</li>
+            </ul>
+            <p>we cold-read each brief as if a writer had no other context.</p>
+            <p class="step__get"><strong>you get</strong> strategy summary, prioritized schedule, one brief per page.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step__num">08</div>
+          <div class="step__body">
+            <h3>8 · hand-off: the package writers start from</h3>
+            <p>we deliver in schedule order: content plan and strategy, every page brief, final keyword list (active and excluded), group file and page map, plus a short summary (page count, active keywords, total monthly searches, open questions and blockers).</p>
+            <p class="step__get"><strong>you get</strong> the full package. writers take it from here.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>agentomatic · www.agentomatic.in</span>
+      <span>seo explained · 4</span>
+    </footer>
+  </section>
+
+  <!-- HAND-OFF / SCOPE -->
+  <section class="page" aria-label="Hand-off package">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">package</p>
+        <h2>what you receive at hand-off</h2>
+      </div>
+      <a class="logo logo--on-cream logo--sm" href="https://www.agentomatic.in">
+        <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+        <span>agentomatic</span>
+      </a>
+    </header>
+
+    <div class="page-body page-body--spread">
+      <aside class="gate-banner">
+        <p class="label">hard gate · your approval</p>
+        <p>step 6 is the stop before briefs. we show adds, moves, and removals with volumes. nothing in the content plan or page briefs starts until the approval owner says yes. after yes, keyword list, groups, page map, and tool list stay in sync.</p>
+      </aside>
+
+      <ul class="recv">
+        <li>content plan and strategy</li>
+        <li>one writer-ready brief per page</li>
+        <li>final keyword list with exclusions and reasons</li>
+        <li>group file and page map</li>
+        <li>short summary: pages, active keywords, total monthly searches, open questions and blockers</li>
+      </ul>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>what this package doesn't include</h3>
+          <p>this package doesn't write pages, polish on-page copy, publish, request google indexing, or track rankings. those come after hand-off.</p>
+        </div>
+        <div class="card">
+          <h3>what's next after this package</h3>
+          <p>writing from the briefs; publishing when you're ready; then the post-ship indexing pass on the next page; then measuring search and ai-citation performance. those are separate engagements.</p>
+        </div>
+      </div>
+
+      <div class="closing-band">
+        <a class="logo logo--on-ink logo--lg" href="https://www.agentomatic.in">
+          <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+          <span>agentomatic</span>
+        </a>
+        <p class="host">www.agentomatic.in</p>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>agentomatic · www.agentomatic.in</span>
+      <span>seo explained · 5</span>
+    </footer>
+  </section>
+
+  <!-- AFTER SHIP / INDEXING -->
+  <section class="page" aria-label="After pages ship — Google indexing">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">after pages ship</p>
+        <h2>google indexing / reindex</h2>
+      </div>
+      <a class="logo logo--on-cream logo--sm" href="https://www.agentomatic.in">
+        <span class="logo__mark" aria-hidden="true"><span class="logo__dot"></span></span>
+        <span>agentomatic</span>
+      </a>
+    </header>
+
+    <div class="page-body page-body--spread">
+      <p class="lede">run only after urls from this package are live on www.agentomatic.in (new pages, major rewrites, or slug / canonical changes). sitemap discovery alone is slow — new and changed urls need an explicit search console <strong>request indexing</strong> pass before the cohort is treated as measurable.</p>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>inspect = gsc mcp only</h3>
+          <p>use gsc mcp (<span style="font-family:var(--font-mono); font-size:0.78rem;">index_inspect</span> / <span style="font-family:var(--font-mono); font-size:0.78rem;">batch_url_inspect</span>) to record coverage state, last crawl, crawl / indexing allowed, and blockers. the mcp is <strong>inspect-only</strong> — it cannot submit request indexing.</p>
+        </div>
+        <div class="card">
+          <h3>request = playwright mcp</h3>
+          <p>drive the logged-in gsc ui with playwright mcp: url inspection → paste url → <strong>request indexing</strong> (same for material rewrites / reindex). do not log a request as sent unless playwright or a human actually clicked it.</p>
+        </div>
+      </div>
+
+      <aside class="defaults">
+        <p class="label">quota · multi-day · log</p>
+        <p>google caps request indexing per property per day. prioritize money pages and new cluster urls first; when the ui shows quota exceeded, stop, list succeeded vs deferred, and finish the rest the next day. do not re-request urls that already succeeded. write a dated status file under <span style="font-family:var(--font-mono); font-size:0.78rem;">marketing/seo-audits/</span> (e.g. <span style="font-family:var(--font-mono); font-size:0.78rem;">indexing-request-status-yyyy-mm-dd.md</span>). then hand the locked cohort to seo-aeo-performance for measurement.</p>
+      </aside>
+
+      <div class="deliver">
+        <p class="eyebrow" style="margin-bottom:0.35rem;">you get</p>
+        <p>an indexing request log + inspect status per url + path to the audit file. measurement starts only after that hand-off.</p>
+      </div>
+
+      <p class="note">print-ready source: open this html in a browser and print to pdf (a4). no pdf binary is kept in the repo.</p>
+    </div>
+
+    <footer class="page-footer">
+      <span>agentomatic · www.agentomatic.in</span>
+      <span>seo explained · 6</span>
+    </footer>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+---
+description: Superseded by founder-query-routing
+alwaysApply: false
+---
+
+# Question routing
+
+Use `.cursor/rules/founder-query-routing.mdc`. Tech and product go to Dev (`cto`). Marketing goes to Mark (`cmo`). Sales goes to the Head of Sales (`head-of-sales`), including when the user says Samar or Summer. Those three plan only. Their specialists execute.

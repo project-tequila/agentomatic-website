@@ -24,8 +24,64 @@
 .DS_Store
 *.pem
 
-# cursor
-.cursor/
+# cursor — ignore local Cursor state, then track the lean agent fleet
+.cursor/*
+!.cursor/agents/
+!.cursor/rules/
+!.cursor/product/
+!.cursor/marketing/
+!.cursor/docs/
+!.cursor/skills/
+!.cursor/sales/
+!.cursor/memory/
+!.cursor/references/
+!.cursor/scripts/
+!.cursor/AARON-ATTRIBUTION.md
+!.cursor/AARON-LICENSE
+!.cursor/CONNECTORS.md
+!.cursor/SECURITY.md
+
+# cursor secrets and local MCP config
+.cursor/mcp.json
+mcp.json
+**/mcp.json
+
+# cursor backups, snapshots, and local campaign work
+.cursor-backup-*/
+.cursor/.cursor-backup-*/
+.cursor/**/.cursor-backup-*/
+.cursor/sales/campaigns/
+
+# bulky skill deps, media, archives, and generated blobs
+**/node_modules/
+.cursor/**/*.mp3
+.cursor/**/*.mp4
+.cursor/**/*.mov
+.cursor/**/*.webm
+.cursor/**/*.wav
+.cursor/**/*.pdf
+.cursor/**/*.wasm
+.cursor/**/*.tar.gz
+.cursor/docs/guides/*.png
+.cursor/docs/guides/*.pdf
+.cursor/skills/Soft Skills/archify/modules/code-analysis/vendor/typescript.cjs
+.cursor/skills/Soft Skills/archify/modules/code-analysis/vendor/deps.cjs
+.cursor/skills/Soft Skills/archify/renderers/shared/generated-validators.mjs
+.cursor/skills/Soft Skills/archify/assets/template.html
+.cursor/skills/Soft Skills/visual-explainer/kit/vendor/pele.mjs
+.cursor/skills/Soft Skills/archify/modules/code-analysis/overlay/vendor/three.min.js
+
+# backups and editor junk
+*.bak
+*.backup
+*~
+*.orig
+*.old
+*.tmp
+*.zip
+*.7z
+*.rar
+.playwright-mcp/
 
 # debug
 npm-debug.log*

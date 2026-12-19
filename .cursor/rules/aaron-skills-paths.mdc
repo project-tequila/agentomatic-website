@@ -1,0 +1,7 @@
+---
+description: Path conventions for the Aaron He Zhu SEO skills in .cursor/skills/marketing (Apache-2.0)
+alwaysApply: false
+---
+- Shared support files (references/, CONNECTORS.md, SECURITY.md, scripts/connectors/) live in `.cursor/`. `${CLAUDE_PLUGIN_ROOT}` means `.cursor`.
+- Skill `memory/...` paths mean `.cursor/memory/...` (hot-cache.md, open-loops.md, research/, content/, monitoring/, audits/). Agentomatic only; never mix with Craft Vanta.
+- Attribution: `.cursor/AARON-ATTRIBUTION.md`, license `.cursor/AARON-LICENSE`.
