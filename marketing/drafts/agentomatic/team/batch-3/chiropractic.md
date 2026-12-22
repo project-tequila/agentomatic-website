@@ -51,7 +51,7 @@ cancellations, no-shows, and patients who have missed planned visits can be take
 
 personal-injury and auto-accident calls need a different intake than a routine visit. the voice can capture the date of the accident, the auto carrier, the claim number, the adjuster's name and phone, and any attorney. billing on those cases often goes to the auto carrier, PIP or MedPay, or an attorney, not the health plan, and those questions are left for staff.
 
-attorney, lien, or letter-of-protection calls, and requests for records or a narrative report, are captured and routed. workers' compensation inquiries are taken the same way: report and documentation for staff, with no promise that a claim is compensable. the voice does not give legal advice on a lien or a claim, and it does not say whether insurance will pay.
+attorney, lien, or letter-of-protection calls, and requests for records or a narrative report, are captured and handed off to staff. workers' compensation inquiries are taken the same way: report and documentation for staff, with no promise that a claim is compensable. the voice does not give legal advice on a lien or a claim, and it does not say whether insurance will pay.
 
 ### peak hours and after hours
 
@@ -63,7 +63,7 @@ after close, the voice can take the request or book an allowed slot, and leave a
 
 clinical questions go to the doctor: whether an adjustment is safe, ice versus heat, how many visits someone will need, what an X-ray means, or any treatment recommendation. insurance or cost questions that would require promising coverage, a visit limit, or a verified benefit also go to staff. so do personal-injury, attorney, lien, or workers' comp disputes, records requests, complaints, and billing issues.
 
-when a person is needed, agentomatic can alert the designated on-call doctor or chiropractic assistant, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the visit type, the intake notes, and why the caller is on the line.
+when a person is needed, agentomatic can alert the designated on-call doctor or chiropractic assistant, [warm transfer](/warm-transfer) the call, or leave a context summary. On a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary.
 
 looking for a general medical office? see [medical](/industries/medical). the same [AI receptionist](/ai-receptionist) runs on every line. on a chiropractic line it books new-patient exams and short returning adjustments, rebooks care-plan visits, and takes personal-injury intake.
 
@@ -76,7 +76,7 @@ yes. a new patient is booked into the longer first-visit exam. a returning care-
 the voice can book a reserved acute slot or the next real opening, and pass notes to the doctor. it does not diagnose the pain, and it doesn't treat the call as a nurse line. a true emergency follows the clinic's written rule, which may include 911.
 
 **can it take an auto-accident or personal-injury call?**  
-yes. it can capture the date of the accident, the carrier, the claim number, the adjuster, and any attorney, then book or route the request to staff. it does not give legal advice, and it does not promise that a carrier or a lien will pay.
+yes. it can capture the date of the accident, the carrier, the claim number, the adjuster, and any attorney, then book when connected or hand the request to staff. it does not give legal advice, and it does not promise that a carrier or a lien will pay.
 
 **will it tell me if insurance covers chiropractic?**  
 no. it can take the question, including visit limits, copays, or whether a plan excludes maintenance care, and leave it for staff to verify benefits and call back with numbers. it does not guess at coverage or quote a fee.

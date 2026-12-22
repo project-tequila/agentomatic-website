@@ -19,7 +19,7 @@
 - warm human handoff
 - WhatsApp automation
 - calendar / appointment booking
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 
 ## Draft page copy
 
@@ -33,7 +33,7 @@ see [pricing](/pricing)
 
 ### booking into the calendar you already use
 
-the voice books into the calendar you already use, when connected to your system and with the right integration. agentomatic integrates with many tools; it doesn't replace them, name them, or count them.
+The voice books into the calendar you already use when connected to your system. agentomatic connects with your calendar, email, and WhatsApp when set up, and CRM, file storage, and many other tools can be added as a custom integration. It doesn't replace your tools.
 
 that's the difference between an [AI receptionist](/ai-receptionist) for a salon and a new scheduling product. a virtual salon receptionist, or an AI receptionist for salons, should leave the salon's existing book in place.
 
@@ -49,7 +49,7 @@ reminders can go out so fewer chairs sit empty. when reminders are in scope, tha
 
 ### when a person is needed
 
-complaints, walk-in conflicts, booking conflicts the calendar rules can't resolve, and requests that need a manager or a specific stylist to confirm shouldn't stay with the voice. anything the existing tool can't accept goes to a person as well. agentomatic can [warm transfer](/warm-transfer) the call, or leave a context summary, so the person who picks up already knows the service, the time, and the issue.
+complaints, walk-in conflicts, booking conflicts the calendar rules can't resolve, and requests that need a manager or a specific stylist to confirm shouldn't stay with the voice. anything the existing tool can't accept goes to a person as well. agentomatic can [warm transfer](/warm-transfer) the call, or leave a context summary, so the person picking up hears a short briefing on why the caller needs them, alongside a post-call summary.
 
 an AI receptionist for salon teams is still a front-desk voice, not a manager.
 

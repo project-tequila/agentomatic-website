@@ -44,7 +44,7 @@ export const EDITORIAL_POLICY = {
     {
       heading: "What we aim for",
       paragraphs: [
-        "We write for clinics, firms, and growth teams that still pick up the phone. The product is a phone-ready AI front desk (also called an AI receptionist): it answers, qualifies, books when calendars are connected, reminds, and hands off to a person with context. Channels in one thread can include phone, WhatsApp, email, and calendar. Language coverage is 100+ languages. Plan prices live only on /pricing.",
+        "We write for clinics, firms, and growth teams that still pick up the phone. The product is a phone-ready AI front desk (also called an AI receptionist): it answers, qualifies, books when calendars are connected, reminds, and hands off to a person with context. Channels can include phone, WhatsApp, email, and calendar. Language coverage is 100+ languages. Plan prices live only on /pricing.",
         "We prefer clear operational language over slogans. We don't invent call volumes, conversion lifts, customer logos, or case studies.",
       ],
     },

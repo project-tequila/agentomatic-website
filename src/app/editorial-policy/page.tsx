@@ -54,7 +54,7 @@ export default function EditorialPolicyPage() {
               We write for clinics, firms, and growth teams that still pick up the phone. The
               product is a phone-ready AI front desk (also called an AI receptionist): it answers,
               qualifies, books when calendars are connected, reminds, and hands off to a person with
-              context. Channels in one thread can include phone, WhatsApp, email, and calendar.
+              context. Channels can include phone, WhatsApp, email, and calendar.
               Language coverage is 100+ languages. Plan prices live only on{" "}
               <Link className="site-link" href="/pricing">
                 /pricing

@@ -17,7 +17,7 @@
 - no busy tone
 - multilingual (100+ languages)
 - WhatsApp automation
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 - 24/7
 - warm human handoff
 - calendar / appointment booking
@@ -34,7 +34,7 @@ partners enquire first and get pricing after.
 
 ### white label AI voice agent
 
-a white label AI voice agent is the same partner offer, named from the voice on the line rather than from the receptionist role. the product underneath is the [AI receptionist](/ai-receptionist): it answers every call, with no busy tone, can be set to 100+ languages, including Spanish, Hindi, and English, can run WhatsApp automation once it's set up, can book appointments when connected to that system, can work with the tools the partner's customer already runs when connected to that system, and is available 24/7, with a [warm transfer](/warm-transfer) or a context summary when a person is needed.
+a white label AI voice agent is the same partner offer, named from the voice on the line rather than from the receptionist role. the product underneath is the [AI receptionist](/ai-receptionist): it answers every call, with no busy tone, can be set to 100+ languages, including Spanish, Hindi, and English, can run WhatsApp automation once it's set up, can book appointments when connected to the customer's calendar, connects with their email and WhatsApp when set up, and can add CRM, file storage, and many other tools as a custom integration. it is available 24/7, with a [warm transfer](/warm-transfer) or a context summary when a person is needed.
 
 those are the features, summarized. there isn't a separate partner-only product on top of them.
 

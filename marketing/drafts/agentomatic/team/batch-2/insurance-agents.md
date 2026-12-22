@@ -19,7 +19,7 @@ Title leads with the approved primary. Supporting "answering service for insuran
 - no busy tone
 - 24/7
 - warm human handoff
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 
 ## Draft page copy
 
@@ -41,7 +41,7 @@ this is intake, not adjusting.
 
 an answering service for insurance agents, or an insurance agency answering service, also hears quote requests and everyday policy questions. quote requests can be captured by line of business and booked as a quote appointment or a licensed-agent callback. the voice does not give a number on the call.
 
-policy or billing questions, and questions about an existing claim, go to a person. existing-claim status may be looked up only when connected to your system, and with the right integration. otherwise the voice takes a message. agentomatic integrates with many tools, when connected to your system.
+policy, billing, and existing-claim questions go to a person on your team. the voice captures the caller's details, runs a warm transfer or on-call alert if your rules call for one, and leaves a post-call summary. agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 
 ### after hours and storms
 
@@ -56,7 +56,7 @@ an advisory practice that needs meetings booked, not claims intake, is a differe
 | first notice of loss | capture the approved details for the agency. no coverage decision |
 | quote request | take the line of business and book a callback or meeting. no premium on the call |
 | policy or billing question | take a message, or hand off to a person |
-| existing-claim status | hand off or take a message; a lookup only when connected to your system |
+| existing-claim status | capture details, run a warm transfer or on-call alert if needed, and leave a post-call summary |
 | injury, fire, total loss, or unsafe property | alert the on-call agent, warm-transfer, or leave a summary |
 
 ### FAQ
@@ -70,8 +70,8 @@ the fields the agency has approved, which often include a policy number if the c
 **what happens on an injury or fire call?**  
 the voice treats it as urgent. it can alert the designated on-call agent, warm-transfer the call, or leave a context summary. it does not tell the caller whether the loss is covered.
 
-**can it check claim status?**  
-those questions go to a person. the voice can hand the call off or take a message. a status lookup is available only when connected to the agency's system, and with the right integration, and only if that lookup is in scope.
+**can it check an existing claim?**  
+no. existing-claim questions go to a person on your team. the voice captures the caller's details, runs a warm transfer or on-call alert if your rules call for one, and leaves a post-call summary.
 
 ### hear it on an agency line
 
@@ -94,7 +94,7 @@ Breadcrumb when built: Home → Industries → Insurance agents. III homeowners-
 
 Ran `humanizer_humanize_text` (business, meaning preserved) on the draft page copy. Mechanical risk score 15 LOW → 5 LOW via contractions. The mechanical rewrite flattened markdown, so it was not used as the body. A copy-edit pass applied contractions by hand and left coverage limits uncontracted (no quoting, binding, settling, denying, or policy interpretation). First-person voice was not added. No claim-mix statistics or III shares were added.
 
-Copy-editing: first notice of loss is distinct from the financial-advisor appointment flow. The claim-status FAQ now leads with handoff; a connected lookup is optional, not the headline.
+Copy-editing: first notice of loss is distinct from the financial-advisor appointment flow. The existing-claim FAQ now states that those questions go to a person on the team, with a warm transfer or on-call alert and a post-call summary.
 
 ## Open questions
 

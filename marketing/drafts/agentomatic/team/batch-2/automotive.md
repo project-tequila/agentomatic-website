@@ -9,22 +9,22 @@
 ## Proposed title, meta, and H1
 
 - **Title:** automotive answering service that books visits | agentomatic (60 characters)
-- **Meta:** an automotive answering service that books service visits. status, whether the car is ready, only when connected to the shop's system. request voice demo. (154 characters)
-- **H1:** an automotive answering service that books the visit and answers status when connected (86 characters)
+- **Meta:** an automotive answering service that books service visits when connected to your calendar and hands off status calls with a briefing. request voice demo. (153 characters)
+- **H1:** an automotive answering service that books service visits when connected (72 characters)
 
 ## Features used
 
 - no busy tone
 - 24/7
 - warm human handoff
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 - calendar / appointment booking
 
 ## Draft page copy
 
-# an automotive answering service that books the visit and answers status when connected
+# an automotive answering service that books service visits when connected
 
-an automotive answering service is for shops that miss the phone when the floor is busy, or after the bay is closed. agentomatic answers every call, books a service visit when the shop's calendar rules allow it, and can capture an estimate request. "is my car ready" and other status questions are answered only when connected to the shop's system, with the right integration. that doesn't work out of the box.
+an automotive answering service is for shops that miss the phone when the floor is busy, or after the bay is closed. agentomatic answers every call, books a service visit when the shop's calendar rules allow it, and can capture an estimate request. when callers ask whether a car is ready or want a repair update, the voice captures their details and hands the call to your shop team or leaves a post-call summary.
 
 the same job applies to an independent repair shop and to a dealership service lane. this is not a sales-floor product, and it isn't a roadside dispatch network.
 
@@ -44,11 +44,11 @@ after close, the main job is to take a booking or a next-day drop-off request, o
 
 more on nights and weekends is on the after-hours answering service page.
 
-### status when connected to your system
+### handling repair-status calls
 
-when a caller asks whether the car is ready, or wants a repair-status update, agentomatic can answer only when connected to your system, and with the right integration. if that connection isn't in place, or the voice can't honestly answer, it takes a message or hands the call to a person. it does not invent a completion time, look up parts inventory, or decide a warranty question.
+when a caller asks whether a car is ready or wants a repair update, the voice doesn't guess or invent a completion time. it captures the caller's details, runs a warm transfer or on-call alert if your rules call for one, and leaves a post-call summary for your shop staff. it doesn't look up parts inventory or decide warranty questions.
 
-agentomatic integrates with many tools, when connected to your system. any promise about when the work will be done has to come from staff.
+agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration. any promise about when the work will be done still comes from your staff.
 
 when a person is needed (an angry customer, a billing or warranty dispute, a breakdown call, or a status question the voice shouldn't guess at), the shop can use an on-call alert, a warm transfer, or a context summary. it's the same [AI receptionist](/ai-receptionist) voice, set up for the shop floor.
 
@@ -57,7 +57,7 @@ when a person is needed (an angry customer, a billing or warranty dispute, a bre
 | service booking or a change | book or request it under the shop's calendar rules |
 | hours or directions | answer from the shop's approved facts |
 | estimate or callback request | capture the vehicle and the concern for staff |
-| "is my car ready" or repair status | answer only when connected to your system; otherwise take a message |
+| "is my car ready" or repair update | capture caller details, hand off to shop staff if needed, and leave a post-call summary |
 | after-hours breakdown or tow | escalate only if the shop offers that help: alert, warm-transfer, or leave a summary |
 
 ### FAQ
@@ -65,11 +65,11 @@ when a person is needed (an angry customer, a billing or warranty dispute, a bre
 **can it book a service appointment?**  
 yes, when the shop's calendar rules allow the visit. after close, it can take a booking or a next-day drop-off request, or leave the request for the morning if that slot can't be booked.
 
-**can it tell a caller the car is ready?**  
-only when connected to the shop's system, and with the right integration. if that connection isn't in place, the voice takes a message or hands the call to a person. it doesn't guess.
+**can it tell a caller whether a car is ready?**  
+no. the voice doesn't check shop repair boards or guess completion times. it takes the caller's details, hands the call to your staff via warm transfer or on-call alert if needed, and leaves a post-call summary.
 
-**does this work with our shop system out of the box?**  
-no. status lookups don't work out of the box. they work when connected to your system, with the right integration.
+**what tools does agentomatic connect with?**  
+agentomatic connects with your calendar, email, and WhatsApp when set up, and books service visits when connected to your calendar. CRM, file storage, and many other tools can be added as a custom integration. for repair-status questions, the voice takes a message or hands the call to your staff.
 
 **what happens after hours?**  
 the voice answers the call. it can take a booking or a message, and it can escalate a breakdown or tow question only if the shop has after-hours coverage, by alerting the on-call person, warm-transferring, or leaving a summary.
@@ -92,9 +92,9 @@ Breadcrumb when built: Home → Industries → Automotive. No mesh links to HVAC
 
 ## Humanizer notes
 
-Ran `humanizer_humanize_text` (business, meaning preserved) on the draft page copy. Mechanical risk score 15 LOW → 5 LOW via contractions. The mechanical rewrite flattened markdown, so it was not used as the body. A copy-edit pass applied contractions by hand and kept the connected-status limit explicit. First-person voice was not added. No shop-management tool names, completion-time promises, or invented supporting keywords were added.
+Ran `humanizer_humanize_text` (business, meaning preserved) on the draft page copy. Mechanical risk score 15 LOW → 5 LOW via contractions. The mechanical rewrite flattened markdown, so it was not used as the body. A copy-edit pass applied contractions by hand and kept repair-status calls on a handoff, not a lookup. First-person voice was not added. No shop-management tool names, completion-time promises, or invented supporting keywords were added.
 
-Copy-editing: "is my car ready" and other status answers work only when connected to the shop's system, never out of the box. After-hours breakdowns are an escalation option, not a roadside product.
+Copy-editing: "is my car ready" calls capture details and hand off to shop staff; the voice does not check repair boards or invent a completion time. After-hours breakdowns are an escalation option, not a roadside product.
 
 ## Open questions
 

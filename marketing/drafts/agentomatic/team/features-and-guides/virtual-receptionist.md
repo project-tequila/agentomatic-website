@@ -47,7 +47,7 @@ the right model depends on how much of the phone line a business wants covered, 
 
 ### virtual receptionist appointment scheduling
 
-appointment scheduling is part of the job. when connected to your system, the voice can offer real openings the business has allowed, or take a preferred time if the slot can't be booked on the call. appointment status may be confirmed when connected to your system.
+appointment scheduling is part of the job. when connected to your system, the voice can offer real openings the business has allowed, or take a preferred time if the slot can't be booked on the call. Appointments can be booked, rescheduled, or cancelled when connected to your calendar system.
 
 reminders and confirmation messages that already run on WhatsApp are described on [whatsapp automation](/whatsapp-automation). appointment booking and calendar follow-through happen when connected to your system; the feature page is [ai appointment booking](/ai-appointment-booking).
 

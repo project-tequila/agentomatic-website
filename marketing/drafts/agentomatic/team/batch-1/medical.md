@@ -9,8 +9,8 @@
 ## Proposed title, meta, and H1
 
 - **Title:** medical virtual receptionist for scheduling | agentomatic (57 characters)
-- **Meta:** medical virtual receptionist that answers every call, books or moves appointments, captures requests for staff, and routes urgent calls. not a nurse line. (154 characters)
-- **H1:** a medical virtual receptionist for scheduling and routing, not a nurse line (75 characters)
+- **Meta:** medical virtual receptionist that answers every call, books or moves appointments, captures requests for staff, and escalates urgent calls. not a nurse line. (157 characters)
+- **H1:** a medical virtual receptionist for scheduling and urgent handoffs, not a nurse line (83 characters)
 
 Title leads with the approved primary. Meta stays inside 150–160 characters and states that this is not a nurse line.
 
@@ -19,13 +19,13 @@ Title leads with the approved primary. Meta stays inside 150–160 characters an
 - no busy tone
 - 24/7
 - warm human handoff
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 - multilingual (100+ languages)
 - calendar / appointment booking
 
 ## Draft page copy
 
-# a medical virtual receptionist for scheduling and routing, not a nurse line
+# a medical virtual receptionist for scheduling and urgent handoffs, not a nurse line
 
 a medical virtual receptionist should answer the phone, book or move visits, and get urgent calls to a person. a virtual receptionist medical search is looking at this same scheduling and routing job. it shouldn't pretend to be a clinician. agentomatic is a phone-ready AI front desk for US medical offices and clinics, not a guide to hiring a remote human receptionist, and not a nurse line. it does not diagnose, treat, refill, or prescribe.
 
@@ -45,7 +45,7 @@ this is software on the practice's phone line, not a remote hire sitting in anot
 
 after hours, routine requests can wait for the next business day: a reschedule, a records request, an insurance question, a refill message for staff. true urgent calls follow the practice's on-call path, or 911 when that's the rule. more on nights and weekends is on the after-hours answering service page.
 
-when a call is urgent, agentomatic can alert the designated on-call clinician, [warm transfer](/warm-transfer) the caller, or leave a context summary. the person who picks up should already have the reason for the call.
+when a call is urgent, agentomatic can alert the designated on-call clinician, [warm transfer](/warm-transfer) the caller, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them.
 
 this coverage is available 24/7. if a patient calls in another language, the voice can be set to 100+ languages, including Spanish, Hindi, and English.
 
@@ -58,7 +58,7 @@ this coverage is available 24/7. if a patient calls in another language, the voi
 
 ### booking and messages, when connected to your system
 
-appointment changes and status lookups happen when connected to the practice's system, and with the right integration. it doesn't work out of the box. agentomatic integrates with many tools, when connected to your system; the practice decides what the voice is allowed to see and change.
+appointment booking, rescheduling, and cancellations happen when connected to the practice's calendar, and the practice decides what the voice may change. agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 
 ### AI voice for healthcare offices, in plain language
 
@@ -69,7 +69,7 @@ dental offices have a different after-hours pattern, including dental emergencie
 ### FAQ
 
 **can it book or cancel an appointment?**  
-yes, when the practice's calendar rules allow the change. if a slot can't be booked, the voice takes the request and leaves it for staff. status and calendar actions apply when connected to your system.
+yes, when the practice's calendar rules allow the change. if a slot can't be booked, the voice takes the request and leaves it for staff. calendar booking, rescheduling, and cancellations apply when connected to your calendar system.
 
 **does it refill prescriptions?**  
 no. it can capture a refill request and pass it to staff. it does not refill, prescribe, or decide what a patient should take.
@@ -102,7 +102,7 @@ Breadcrumb when built: Home → Industries → Medical. Veterinary is not treate
 
 Ran `humanizer_humanize_text` (business, meaning preserved) on the draft page copy. Mechanical risk score 15 LOW → 5 LOW via contractions. The mechanical rewrite flattened markdown, so it was not used as the body. A copy-edit pass applied contractions by hand and left clinical limits uncontracted ("does not diagnose," "does not refill," "does not prescribe," "this is not a nurse line"). Clinical certification claims and hedges are omitted entirely, including in this working copy. First-person voice was not added. No facts were invented.
 
-Copy-editing: the hiring-vs-software distinction and the nurse-line boundary stay above the fold; status lookups remain "when connected to your system."
+Copy-editing: the hiring-vs-software distinction and the nurse-line boundary stay above the fold; calendar booking, rescheduling, and cancellations apply when connected to the practice's calendar.
 
 ## Open questions
 

@@ -48,7 +48,7 @@ searches for the best AI answering service, or the best AI answering services, a
 - it can book when the business allows a slot to be booked
 - it can [warm transfer](/warm-transfer) a call, or leave a context summary, when a person is needed
 - coverage includes 24/7, not only posted office hours
-- booking and status work when connected to your system
+- follows your rules, with calendar booking when connected to your system
 - language coverage — the voice can be set to 100+ languages the business configures
 
 those are the checks to compare on.

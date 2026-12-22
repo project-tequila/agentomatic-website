@@ -54,7 +54,7 @@ trades, clinics, and building lines each have their own after-hours rules. those
 
 ### appointment scheduling after hours
 
-many evening calls are people trying to book after work. when connected to your system, the voice can offer real openings the business has allowed, or take the request and a preferred time for the morning. appointment status may be confirmed when connected to your system.
+many evening calls are people trying to book after work. when connected to your system, the voice can offer real openings the business has allowed, or take the request and a preferred time for the morning. Appointments can be booked, rescheduled, or cancelled when connected to your calendar system.
 
 if the slot can't be booked on the call, the voice still takes the details so the request isn't lost.
 

@@ -45,7 +45,7 @@ these are the official monthly plans.
 for teams testing voice on a single line. it includes 1 phone number, 500 inbound minutes, appointment booking, and call summaries.
 
 **growth: $799 / month**  
-for busy front desks and sales teams. it includes 3 phone numbers, 2,500 inbound minutes, lead qualification, CRM handoff, and priority support.
+for busy front desks and sales teams. it includes 3 phone numbers, 2,500 inbound minutes, lead qualification, lead details after every call in the post-call summary, and priority support.
 
 **enterprise: custom**  
 for multi-location operations and custom integrations. it includes unlimited lines, custom minute pools, SSO and audit logs, and a dedicated success manager. [contact us](/contact) if you need a custom quote, or [request voice demo](/contact) to hear the voice first.
@@ -58,7 +58,7 @@ if you want the product explained first, go to the [AI receptionist](/ai-recepti
 
 ### what is included
 
-at a high level, plans are built around an always-on front desk: no busy tone, 24/7 coverage, the voice can be set to 100+ languages, including Spanish, Hindi, and English, WhatsApp automation, appointment booking when connected to your system, integrations with many tools, and a warm human handoff when a person is needed. the voice answers every call. status lookups happen only when connected to your system. on-call alerting is an escalation option, not a separately priced dispatch network.
+at a high level, plans are built around an always-on front desk: no busy tone, 24/7 coverage, 100+ languages, appointment booking when connected to your calendar, email and WhatsApp connections when set up, and a warm human handoff when a person is needed. CRM, file storage, and many other tools can be added as a custom integration. the voice answers every call. on-call alerting is an escalation option, not a separately priced dispatch network.
 
 ### FAQ
 
@@ -106,7 +106,7 @@ Copy-editing: brand CTAs replace the live page's "get started" / "contact sales.
 
 ## Open questions
 
-- Live `/pricing` matched starter $299, growth $799, and enterprise custom on 21 November 2026 (Asia/Calcutta), including the plan inclusions used in this draft (starter: 1 number, 500 inbound minutes, appointment booking, call summaries; growth: 3 numbers, 2,500 inbound minutes, lead qualification, CRM handoff, priority support; enterprise: unlimited lines, custom minute pools, SSO and audit logs, dedicated success manager). Reconfirm immediately before any live edit. If the live page has moved, do not reconcile in copy; ask.
+- Live `/pricing` matched starter $299, growth $799, and enterprise custom on 21 November 2026 (Asia/Calcutta), including the plan inclusions used in this draft (starter: 1 number, 500 inbound minutes, appointment booking, call summaries; growth: 3 numbers, 2,500 inbound minutes, lead qualification, lead details after every call in the post-call summary, priority support; enterprise: unlimited lines, custom minute pools, SSO and audit logs, dedicated success manager). Reconfirm immediately before any live edit. If the live page has moved, do not reconcile in copy; ask.
 - The live page currently uses "get started" and "contact sales." This draft uses brand CTAs. Confirm that swap is intended before any live edit.
 - Free trial: resolved 25 November 2026 (founder via CoS, Asia/Calcutta). The model is: sign up in the app, no card needed, free credits, and when the credits run out, add a payment method in the app. Never state a trial length or a credit amount. The trial CTA is `start a free trial`, linking `https://www.agentomatic.in/signup`. The website demo remains `request voice demo` at `/contact`.
 - White-label / partner pricing is not stated, per the brief.

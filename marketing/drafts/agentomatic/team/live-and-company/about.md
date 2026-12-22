@@ -36,6 +36,10 @@ the company behind it is Agentomatic Innovation Labs Pvt. Ltd.
 
 the product page is [ai receptionist](/ai-receptionist). plans are on [pricing](/pricing). reach the team on [contact](/contact), or [request voice demo](/contact).
 
+Routine scheduling and call handoffs can run without a person on every ring.
+
+Each handled call leaves a post-call summary with who called, what they asked about, and what happened next, so your team isn't guessing from voicemail.
+
 ## Internal-link checklist
 
 - [x] `/` — "Home" in the breadcrumb

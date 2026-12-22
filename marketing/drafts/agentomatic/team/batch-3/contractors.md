@@ -57,11 +57,11 @@ when the call is a site emergency on an active job, the voice can alert the desi
 
 burst pipes, no-heat calls, downed power, and storm tarps belong on the trade-specific pages. here, the voice handles bids, estimates, and project coordination: who is calling, which job, a callback for a bid, or a scheduled site visit.
 
-### booking and project status, when connected to your system
+### booking visits when connected to your system
 
-callbacks and site visits can be booked when the firm's rules allow it. project-status questions may be answered when connected to the firm's system.
+site visits and estimates can be booked when connected to your calendar and allowed by your rules. when a caller asks about an active project, the voice takes their details and leaves a post-call summary or runs a warm transfer.
 
-change orders, angry clients, and anything involving safety on a site go to a person. when a project manager is needed, agentomatic can alert the on-call lead, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the job, the caller, and why the call couldn't stay with the voice.
+change orders, angry clients, and anything involving safety on a site go to a person. when a project manager is needed, agentomatic can alert the on-call lead, [warm transfer](/warm-transfer) the call, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary.
 
 the same [AI receptionist](/ai-receptionist) runs on every line, including a contractor line.
 

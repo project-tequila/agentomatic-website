@@ -53,7 +53,7 @@ those questions, and large commercial or multi-property jobs, go to a person.
 
 storm nights are the distinctive after-hours load. agentomatic answers those calls. no busy tone. coverage is 24/7.
 
-for an active leak, the voice can alert the designated on-call technician, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the address, where the water is, and whether it's still raining. more on nights and weekends is on the after-hours answering service page.
+for an active leak, the voice can alert the designated on-call technician, [warm transfer](/warm-transfer) the call, or leave a context summary. On a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary. more on nights and weekends is on the after-hours answering service page.
 
 inspections and quotes can be booked when the company's rules allow it.
 

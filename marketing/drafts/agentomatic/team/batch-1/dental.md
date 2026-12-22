@@ -21,7 +21,7 @@ Title leads with the approved primary. Higher-volume "answering service" terms a
 - warm human handoff
 - WhatsApp automation
 - calendar / appointment booking
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 
 ## Draft page copy
 
@@ -60,7 +60,7 @@ clinical questions, distressed callers, emergencies, and billing disputes should
 
 ### booking when connected to your system
 
-booking, moves, and calendar actions happen when connected to your system, and with the right integration. it doesn't work out of the box. agentomatic integrates with many tools, when connected to your system. the practice decides what the voice may change.
+Booking, rescheduling, and cancellations happen when connected to your calendar, and the practice decides what the voice may change. agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 
 medical offices have a different call mix (clinic scheduling, refill messages, a nurse-line boundary). that's a separate page: [medical](/industries/medical).
 

@@ -45,11 +45,11 @@ Spanish is part of that 100+ language coverage, not a second product.
 
 ### bilingual virtual receptionist
 
-a bilingual virtual receptionist is still this product, not a second hiring model. an answering service bilingual search is looking at the same job. the voice can work as the front desk in more than one language on the same line. when a person is needed, the handoff should carry the request and why the caller couldn't stay with the voice.
+a bilingual virtual receptionist is still this product, not a second hiring model. an answering service bilingual search is looking at the same job. the voice can work as the front desk in more than one language on the same line. when a person is needed, the person picking up hears a short briefing on why the caller needs them.
 
 ### when a person is needed
 
-language shouldn't be a reason to lose context. agentomatic can alert the designated person, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have what the caller needed.
+language shouldn't be a reason to lose context. agentomatic can alert the designated person, [warm transfer](/warm-transfer) the call, or leave a context summary. When a call goes beyond routine intake, agentomatic transfers to the number you set for that line, and the person picking up hears a short briefing on why the caller needs them. Every call also leaves a post-call summary for your team.
 
 plan detail is on [pricing](/pricing). industry examples of lines that often take calls in more than one language are on [all industries](/industries).
 

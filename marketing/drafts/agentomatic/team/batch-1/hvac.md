@@ -19,7 +19,7 @@ Title leads with the approved primary. The H1 promises on-call alerting, not a n
 - no busy tone
 - 24/7
 - warm human handoff
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 - calendar / appointment booking
 
 ## Draft page copy
@@ -49,7 +49,7 @@ more on nights and weekends is on the after-hours answering service page.
 | no heat or no cool that the company's rules treat as urgent | flag it; alert the on-call technician, warm-transfer, or leave a summary |
 | gas smell or carbon monoxide alarm | follow the company's safety rule, which may include directing the caller to fresh air and 911 or the gas utility. no troubleshooting |
 | routine service, tune-up, or quote | take the request, or book a scheduled visit when that's allowed |
-| job or request status | look it up only when connected to your system |
+| existing job question | capture caller details, hand off to your team if needed, and leave a post-call summary |
 
 ### alert the on-call technician, or transfer with context
 
@@ -57,9 +57,9 @@ when a call is urgent, agentomatic can alert the designated on-call technician, 
 
 the intake can include name, address, a callback number, what the caller is seeing, and whether anyone vulnerable is in the home, if the company collects those fields. specific temperature cutoffs stay with the company. they aren't published here as universal rules.
 
-### booking and job status, when connected to your system
+### booking service visits when connected to your system
 
-routine work can be booked when it's a scheduled request the company allows. job or request status is looked up only when connected to your system, and with the right integration. it doesn't work out of the box. agentomatic integrates with many tools, when connected to your system.
+routine work can be booked when connected to your calendar and allowed by your company's rules. agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration. if a caller asks about an existing job, the voice captures their details and leaves a post-call summary or runs a warm transfer to your team.
 
 ### HVAC virtual receptionist, in plain language
 
