@@ -9,8 +9,8 @@
 ## Proposed title, meta, and H1
 
 - **Title:** answering service for electricians, on call | agentomatic (57 characters)
-- **Meta:** an answering service for electricians that routes urgent calls and books routine work, with a way to reach the on-call electrician. request voice demo. (151 characters)
-- **H1:** an answering service for electricians that routes urgent calls and books the work (81 characters)
+- **Meta:** an answering service for electricians that escalates urgent calls and books service visits, with a way to reach the on-call electrician. request voice demo. (156 characters)
+- **H1:** an answering service for electricians that escalates urgent calls and books service visits (90 characters)
 
 ## Features used
 
@@ -20,7 +20,7 @@
 
 ## Draft page copy
 
-# an answering service for electricians that routes urgent calls and books the work
+# an answering service for electricians that escalates urgent calls and books service visits
 
 an answering service for electricians has to take a sparking-outlet or burning-smell call seriously, then still book the panel-upgrade quote when that's all the caller needs. agentomatic answers every call. it starts with safety questions, books routine electrical work, and on an urgent fault can alert the on-call technician, [warm transfer](/warm-transfer) the call, or leave a context summary. it does not give electrical repair advice, and it doesn't dispatch a crew on its own.
 
@@ -49,7 +49,7 @@ the voice does not diagnose the fault, and it does not give repair steps. urgent
 
 anything involving heat, smoke, sparks, or a burning smell is an emergency for safety instructions and an escalation, including after hours. agentomatic answers those calls too. no busy tone. coverage is 24/7.
 
-for a safety or urgent fault, the voice can alert the designated on-call electrician, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the symptom, the address, and whether the outage looks building-wide. more on nights and weekends is on the after-hours answering service page.
+for a safety or urgent fault, the voice can alert the designated on-call electrician, [warm transfer](/warm-transfer) the call, or leave a context summary. On a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary. more on nights and weekends is on the after-hours answering service page.
 
 power loss that affects medical equipment, and any call the script can't safely classify, also go to a person. routine quotes wait.
 
@@ -67,7 +67,7 @@ the same [AI receptionist](/ai-receptionist) runs on every line, including an el
 the voice treats it as a safety call. stay away from the panel or the outlet. if there is smoke or fire, the caller is directed to 911. then the voice can alert the on-call electrician, [warm transfer](/warm-transfer) the call, or leave a context summary. it does not diagnose the wiring.
 
 **can it reach the on-call electrician?**  
-yes. the on-call electrician can be alerted, or brought onto the line with a [warm transfer](/warm-transfer), already holding the symptom, the address, and whether the outage looks building-wide. the voice can also leave a context summary. that's on-call alerting, not an automatic dispatch network.
+yes. the on-call electrician can be alerted, or brought onto the line with a [warm transfer](/warm-transfer), where the person picking up hears a short briefing on why the caller needs them. the voice can also leave a context summary. that's on-call alerting, not an automatic dispatch network.
 
 **does this dispatch automatically?**  
 no. it captures the request and can reach the person the company has designated. there is no automatic vendor bench, and no response-time promise.

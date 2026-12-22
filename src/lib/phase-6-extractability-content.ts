@@ -32,7 +32,7 @@ export const PHASE6_LOCKED = {
 
 export const homeProductDefinition = {
   heading: "What is Agentomatic’s AI receptionist?",
-  body: "Agentomatic’s AI receptionist, also called the AI front desk, is the same phone-ready product. It answers inbound calls, qualifies intent, books when your calendar is connected, sends reminders, and hands off to your team with context. Built for clinics, firms, and growth teams that still pick up the phone. It works for your team, not instead of them. Routine lines stay covered; edge cases reach a person who already knows what happened.",
+  body: "Agentomatic’s AI receptionist, also called the AI front desk, is the same phone-ready product. It answers inbound calls, qualifies intent, books when your calendar is connected, sends reminders, and hands off to your team with a short briefing. Built for clinics, firms, and growth teams that still pick up the phone. It works for your team, not instead of them. Routine lines stay covered; edge cases reach a person who hears why the caller needs them.",
 } as const;
 
 export const homeBrandOrg = {
@@ -48,17 +48,17 @@ export const homeFeatureLead = {
 export const homeFeatureBlocks: readonly ExtractabilityBlock[] = [
   {
     heading: "How does warm handoff work?",
-    body: "When a call needs judgment, the AI receptionist transfers to your team with context: who called, what they asked, and what already happened. Callers don’t restart from zero. Your people take the edge cases; the front desk keeps the routine covered.",
+    body: "When a call needs human judgment, the AI receptionist runs a warm transfer to your team. The person picking up hears a short briefing on why the caller needs them. Your people take the edge cases; the front desk keeps the routine covered.",
     level: "h3",
   },
   {
     heading: "Which channels does the AI front desk cover?",
-    body: "Phone, WhatsApp, email, and calendar sit in one thread so the desk knows the whole story. The AI receptionist keeps those channels connected instead of scattering notes across inboxes. Your team sees one operational view when they step in.",
+    body: "Phone, WhatsApp, email, and calendar are the channels the desk can cover when set up. The AI receptionist keeps those channels connected instead of scattering notes across inboxes. Your team sees one operational view when they step in.",
     level: "h3",
   },
   {
     heading: "Can it book appointments?",
-    body: "Yes, when the AI receptionist is connected to your calendar or booking system. It can schedule, confirm, and send reminders under the rules you set. Booking isn’t out-of-the-box magic; it follows the systems you connect and the playbook you approve.",
+    body: "Yes, when the AI receptionist is connected to your calendar system. It can book, reschedule, or cancel appointments under the rules you set. Booking follows the calendar you connect and the playbook you approve.",
     level: "h3",
   },
   {
@@ -123,11 +123,11 @@ export const aboutBeliefs: readonly ExtractabilityBlock[] = [
   },
   {
     heading: "human when it matters",
-    body: "Routine scheduling and routing can run without a person on every ring. Edge cases and sensitive moments transfer to your team with the context already captured.",
+    body: "Routine scheduling and call handoffs can run without a person on every ring. Edge cases and sensitive moments transfer to your team with a short briefing on why the caller needs them.",
   },
   {
     heading: "operational memory",
-    body: "Each handled call should leave a clean trail: who called, what they need, what happened next, so the next person isn’t guessing from voicemail.",
+    body: "Each handled call leaves a post-call summary with who called, what they asked about, and what happened next, so your team isn't guessing from voicemail.",
   },
   {
     heading: "built for teams",

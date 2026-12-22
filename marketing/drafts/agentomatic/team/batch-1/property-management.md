@@ -9,7 +9,7 @@
 ## Proposed title, meta, and H1
 
 - **Title:** property management answering service | agentomatic (51 characters)
-- **Meta:** property management answering service for after-hours tenant and owner calls. emergencies routed or a warm transfer with context. then request voice demo. (154 characters)
+- **Meta:** 24/7 property management answering service for tenant, owner, and vendor calls. an AI call center alternative with warm emergency transfers. request voice demo. (160 characters)
 - **H1:** a property management answering service for after-hours tenant and owner calls (78 characters)
 
 The primary is long, so the title keeps it intact and drops extra modifiers, as the brief asks.
@@ -21,13 +21,13 @@ The primary is long, so the title keeps it intact and drops extra modifiers, as 
 - warm human handoff
 - multilingual (100+ languages)
 - WhatsApp automation
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 
 ## Draft page copy
 
 # a property management answering service for after-hours tenant and owner calls
 
-property managers need one number that still gets answered when the office is closed. tenants call about maintenance. owners call about their units. vendors call about access or a job already in motion. agentomatic is a property management answering service that classifies the caller, checks the manager's emergency list, captures work-order details, and can reach the on-call person. it isn't a contractor dispatch network, and it isn't a buyer or seller line for real estate showings.
+property managers need one number that still gets answered when the office is closed. tenants call about maintenance. owners call about their units. vendors call about access or a job already in motion. agentomatic is a phone-ready AI front desk built to answer your incoming property management calls 24/7. it identifies who is calling, checks your emergency list, takes the unit and issue on the call, runs a warm transfer or on-call alert when needed, and leaves a post-call summary. it isn't a contractor dispatch network, and it isn't a buyer or seller line for real estate showings.
 
 **request voice demo** ([/contact](/contact))  
 **start a free trial** ([https://www.agentomatic.in/signup](https://www.agentomatic.in/signup))  
@@ -35,9 +35,9 @@ see [pricing](/pricing)
 
 ### tenant, owner, and vendor calls
 
-a residential property management answering service has to know who is on the line, because the path is different for each role. a tenant maintenance call is logged against the unit and checked against the emergency list. an owner call is routed or summarized for a manager, not treated as a work order from a resident. a vendor or contractor message is about coordination (access, timing, a job already assigned), not a new dispatch from agentomatic.
+a residential property management answering service has to sort callers before taking action, because each role needs a different response. on a tenant maintenance call, the voice takes the unit and issue on the call and checks your written emergency list to decide whether the issue escalates now or waits for morning. on an owner call, the voice captures the owner's question or request for a manager and leaves a post-call summary, or transfers to the number you set for that line when your rules call for it. a vendor or contractor message is about coordination (access, timing, a job already assigned), not a new dispatch from agentomatic.
 
-the company's rules decide where each one goes.
+your team's rules decide how each call is handled.
 
 if tenants reach the office in another language, the voice can be set to 100+ languages, including Spanish, Hindi, and English, so the request is still taken.
 
@@ -51,19 +51,19 @@ more on nights and weekends is on the after-hours answering service page. if the
 
 | caller or issue | what the voice does |
 | --- | --- |
-| tenant maintenance | log the unit and issue; treat it as emergency or morning work per the company's list |
-| owner | take a message or route it to a manager, not as a resident work order |
+| tenant maintenance | takes the unit and issue on the call, then flags emergency vs. next-day work using your list |
+| owner | captures the owner's request in a post-call summary, or transfers to the number you set for that line |
 | vendor | capture the coordination message; don't dispatch a new vendor network |
 | defined emergency | alert the on-call manager or technician, warm-transfer, or leave a summary |
 | lockout | follow the company's policy. the voice doesn't set a fee |
 
 ### alert the on-call manager, or transfer with context
 
-on a defined emergency, or when a resident is already escalated, agentomatic can alert the on-call manager or technician, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the unit, the issue, and the caller role. the voice does not promise a habitability outcome, and it does not give landlord-tenant legal advice.
+on a defined emergency, or when a resident is already escalated, agentomatic can alert the on-call manager or technician, [warm transfer](/warm-transfer) the call, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them. every call also leaves a post-call summary for your team. the voice does not promise a habitability outcome, and it does not give landlord-tenant legal advice.
 
-### work orders and request status, when connected to your system
+### what agentomatic captures on maintenance calls
 
-work-order details can be captured on every relevant call. request status is looked up only when connected to your system, and with the right integration. it doesn't work out of the box. agentomatic integrates with many tools, when connected to your system.
+on every maintenance call, agentomatic takes the unit and issue on the call along with the caller's contact details and leaves a post-call summary for your team. it connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 
 buyer and seller calls, including showing requests, belong on [real estate](/industries/real-estate). the same [AI receptionist](/ai-receptionist) runs on this line.
 
@@ -72,14 +72,17 @@ buyer and seller calls, including showing requests, belong on [real estate](/ind
 **what is an after-hours maintenance emergency?**  
 whatever the company has put on its emergency list. that's often a habitability or safety problem that can't wait until morning, such as no heat in cold weather, a major leak, or a gas smell. the voice uses the manager's list, not a generic script published as a guarantee.
 
-**what waits until morning?**  
-routine work the company's list does not treat as an emergency: a minor drip, many appliance issues with no secondary damage, noise, and similar requests. those are logged for the next business day.
+**what happens to non-emergency calls at night?**  
+routine requests that aren't on your emergency list, such as a minor drip, a noise complaint, or an appliance issue with no water or safety damage, are captured with the unit and issue on the call and left in a post-call summary for the next business day.
 
 **how are tenant vs owner calls handled?**  
-the voice classifies the caller first. tenant calls are handled as unit maintenance or policy questions. owner calls are routed or summarized for a manager. vendor calls are coordination messages, not a new dispatch.
+the voice identifies the caller's role first. tenant calls follow your maintenance or policy rules, owner calls are captured for a manager, and vendor calls are taken as coordination notes rather than new dispatches.
 
 **what is a warm transfer to the on-call manager?**  
-the call is passed to the designated on-call manager or technician with the summary already attached, so they aren't starting over. an on-call alert or a context summary can be used instead of a live transfer.
+agentomatic runs a warm transfer to the number you set for that line, and the person picking up hears a short briefing on why the caller needs them. you can also use an on-call alert and rely on the post-call summary.
+
+**what tools does agentomatic connect with?**  
+agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 
 **what about lockouts?**  
 lockouts follow the company's policy. some managers treat them as after-hours emergencies; others don't. the voice applies the rule it has been given and does not set an unlock fee.

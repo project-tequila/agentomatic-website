@@ -9,7 +9,7 @@
 ## Proposed title, meta, and H1
 
 - **Title:** warm transfer | warm human handoff | agentomatic (48 characters)
-- **Meta:** when a person is needed, agentomatic can warm-transfer the call with context, alert the on-call person, or leave a summary so the caller is not starting over. (158 characters)
+- **Meta:** When a person is needed, agentomatic runs a warm transfer with a short briefing, sends an on-call alert, and leaves a post-call summary. Request voice demo. (156 characters)
 - **H1:** warm transfer: the warm human handoff with context (50 characters)
 
 Title leads with "warm transfer." "warm handoff" is not targeted as the head.
@@ -18,7 +18,7 @@ Title leads with "warm transfer." "warm handoff" is not targeted as the head.
 
 - warm human handoff
 - no busy tone
-- 24/7 (in the situation examples, where after-hours routing is the point)
+- 24/7 (in the situation examples, where after-hours call handling is the point)
 
 Other official features are left to the product and feature pages.
 
@@ -26,7 +26,7 @@ Other official features are left to the product and feature pages.
 
 # warm transfer: the warm human handoff with context
 
-when a caller needs a person, the next step shouldn't be a cold drop onto a new line. a warm transfer, agentomatic's warm human handoff, brings a person in with the story already attached. the team can also be alerted, or left a context summary, when a live transfer isn't the right move. for your team — not instead of them.
+when a caller needs a person, the next step shouldn't be a cold drop onto a new line. The voice screens the caller, gathers the key details, and connects a teammate who hears a short briefing on why the caller needs them. the team can also be alerted, or left a context summary, when a live transfer isn't the right move. for your team — not instead of them.
 
 **request voice demo** ([/contact](/contact))  
 **start a free trial** ([https://www.agentomatic.in/signup](https://www.agentomatic.in/signup))  
@@ -34,17 +34,17 @@ see [pricing](/pricing)
 
 ### what a warm transfer is
 
-a warm transfer is a handoff where a person is brought into the call with context. the voice has already screened the caller, taken the relevant details, and then connected a human who can hear why the person is calling, without asking them to start over. in telephony, that's the ordinary meaning of the term. on an [AI receptionist](/ai-receptionist), it's also the answer to a fair worry: the caller won't be left with a bot when a person is needed.
+a warm transfer is a handoff where a person is brought into the call with context. The voice screens the caller, gathers the key details, and connects a teammate who hears a short briefing on why the caller needs them. in telephony, that's the ordinary meaning of the term. on an [AI receptionist](/ai-receptionist), it's also the answer to a fair worry: the caller won't be left with a bot when a person is needed.
 
 ### warm transfer vs a cold transfer
 
-a cold transfer moves the caller to a new person or extension and leaves the context behind. the human who picks up often has to ask the same questions again. a warm transfer carries a summary with the call, so the person who takes it can continue the conversation.
+a cold transfer moves the caller to a new person or extension and leaves the context behind. the human who picks up often has to ask the same questions again. On a warm transfer, the person picking up hears a short briefing on why the caller needs them before joining the call.
 
 that difference belongs on this page. it isn't a separate comparison URL, and it isn't a list of vendors.
 
 | | what travels | what the caller experiences |
 | --- | --- | --- |
-| warm transfer | the intake or call summary, with the person brought in | they don't have to repeat the story |
+| warm transfer | a short briefing on why the caller needs them, with the person brought in | The person picking up hears a short briefing on why the caller needs them |
 | cold transfer | little or nothing | they often start over on a new line |
 
 ### what happens when a person is needed
@@ -52,44 +52,44 @@ that difference belongs on this page. it isn't a separate comparison URL, and it
 agentomatic answers every call, so a handoff isn't a "we missed you" follow-up. when a person should take over, there are three options the business can use:
 
 1. alert the designated on-call person.
-2. warm-transfer the call with context.
+2. warm-transfer the call with a short briefing.
 3. leave a context summary for the team.
 
 the business's rules decide which path a call takes. it isn't a dispatch product, and it doesn't imply an automatic vendor network.
 
 ### why this matters on an AI front desk
 
-the usual objection is that an AI voice will trap the caller. the design here is the opposite. routine work stays with the voice. when the call needs judgment, urgency, or a relationship the team already has, a person is brought in with the notes. that's the supporting line of the product: routine calls handled — warm handoff when it matters.
+the usual objection is that an AI voice will trap the caller. the design here is the opposite. routine work stays with the voice. when the call needs judgment, urgency, or a relationship the team already has, a person is brought in and hears a short briefing on why the caller needs them. that's the supporting line of the product: routine calls handled — warm handoff when it matters.
 
-nights and weekends are often when this matters most. after-hours routing is covered in more depth on the after-hours answering service page.
+nights and weekends are often when this matters most. after-hours call handling is covered in more depth on the after-hours answering service page.
 
 ### examples by situation
 
 these are short sketches, not a second industry site. each vertical has its own page.
 
-**a legal urgent matter.** if the call is an arrest, a safety issue, or a filing deadline, the voice stops short of legal advice and can alert the on-call attorney, warm-transfer with the intake summary, or leave that summary for the firm. see [law firms](/industries/law-firms).
+**a legal urgent matter.** if the call is an arrest, a safety issue, or a filing deadline, the voice stops short of legal advice and can alert the on-call attorney, run a warm transfer where the person picking up hears a short briefing, or leave a post-call summary for the firm. see [law firms](/industries/law-firms).
 
 **a dental after-hours emergency route.** the voice follows the practice's written rule, which may include a warm transfer, an on-call alert, or a direction to emergency care. it does not give treatment advice. see [dental](/industries/dental).
 
-**an HVAC on-call technician.** no-heat or no-cool calls, and safety calls, can alert the designated technician or be transferred with context. the voice does not dispatch a technician on its own. see [HVAC](/industries/hvac).
+**an HVAC on-call technician.** no-heat or no-cool calls, and safety calls, can alert the designated technician or run a warm transfer where the person picking up hears a short briefing. the voice does not dispatch a technician on its own. see [HVAC](/industries/hvac).
 
-**a property-manager after-hours maintenance call.** once the caller is classified and the emergency list is checked, the on-call manager or technician can be alerted or brought onto the line with the unit and the issue already attached. see [property management](/industries/property-management).
+**a property-manager after-hours maintenance call.** Once the caller is identified and your emergency list is checked, agentomatic can send an on-call alert or run a warm transfer where the person picking up hears a short briefing on why the caller needs them. see [property management](/industries/property-management).
 
 other verticals are listed under [industries](/industries). a related Shop Talk essay, [the hand-off gap](/blog/the-hand-off-gap), is about notes that don't travel; it's a story, not a substitute for this feature page. a wider list of capabilities is on [solutions](/solutions).
 
 ### FAQ
 
 **what is a warm transfer?**  
-it's a handoff in which a person is brought into the call with context, usually a short summary of who is calling and why. the caller shouldn't have to repeat the story to the human who picks up.
+It's a live handoff to the number you set for that line, where the person picking up hears a short briefing on why the caller needs them before joining the call.
 
 **how is it different from a cold transfer?**  
-a cold transfer moves the caller and drops the context. a warm transfer carries the summary with the call so the next person can continue, rather than start over.
+A cold transfer moves the caller with no context. On a warm transfer, the person picking up hears a short briefing on why the caller needs them before joining the call.
 
 **can you alert an on-call technician instead of transferring?**  
 yes. alerting the designated on-call person is one of the three options, alongside a warm transfer and a context summary. the company's rules choose the path.
 
 **does the person who picks up get the call summary?**  
-yes, on a warm transfer the summary travels with the call. if the business chooses an alert or a left summary instead, that same context is what the team receives.
+On a warm transfer, the person picking up hears a short briefing on why the caller needs them. if the business chooses an alert or a left summary instead, every call still leaves a post-call summary for the team.
 
 ### hear a handoff
 

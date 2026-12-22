@@ -50,13 +50,13 @@ the voice does not walk the caller through a shutoff tutorial. if the water can 
 
 nights and weekends are when a plumbing phone answering service is most useful, because technicians are often already under a house or between jobs, or the shop is closed. agentomatic answers those calls too. no busy tone. coverage is 24/7.
 
-a true emergency, after hours, is water that can't be shut off, sewage in the living space, or water near electrical equipment. for those calls, the voice can alert the designated on-call plumber, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the address, the symptom, and whether the water is still moving. more on nights and weekends is on the after-hours answering service page.
+a defined emergency, after hours, is water that can't be shut off, sewage in the living space, or water near electrical equipment. for those calls, the voice can alert the designated on-call plumber, [warm transfer](/warm-transfer) the call, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary. more on nights and weekends is on the after-hours answering service page.
 
 routine clogs and drips wait. callers who can't safely contain the problem, and any situation the script can't classify, go to a person.
 
-### booking and status, when connected to your system
+### booking service visits when connected to your system
 
-stable problems can be booked as a scheduled or next-morning visit when the company's rules allow it. job status may be confirmed when connected to the business's system.
+stable problems can be booked as a scheduled or next-morning visit when the company's rules allow it. if a caller asks about an existing job, the voice captures their details and leaves a post-call summary or hands the call to your team.
 
 the same [AI receptionist](/ai-receptionist) runs on every line, including a plumbing line.
 

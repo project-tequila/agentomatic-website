@@ -31,7 +31,7 @@ phone, WhatsApp, email, and calendar stay in one place.
 **request voice demo** ([/contact](/contact))  
 **start a free trial** ([https://www.agentomatic.in/signup](https://www.agentomatic.in/signup))
 
-the product page is [ai receptionist](/ai-receptionist). when a person should take the call, and the notes should travel with it, that's [warm transfer](/warm-transfer). what the front desk includes is on [solutions](/solutions). who it's for, by trade, is on [industries](/industries). plans are on [pricing](/pricing).
+the product page is [ai receptionist](/ai-receptionist). When a call needs human judgment, the AI receptionist runs a [warm transfer](/warm-transfer) to your team. The person picking up hears a short briefing on why the caller needs them. what the front desk includes is on [solutions](/solutions). who it's for, by trade, is on [industries](/industries). plans are on [pricing](/pricing).
 
 Talk to Agent is the immersive control on this page.
 

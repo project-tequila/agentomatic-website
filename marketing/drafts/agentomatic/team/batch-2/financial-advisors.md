@@ -25,7 +25,7 @@ Title leads with the approved primary and makes advisors visible. The page is ke
 
 # a finance answering service for financial advisors, not investment advice
 
-a finance answering service, in the sense this page means it, is for financial advisors and advisory-practice staff who still take calls. agentomatic answers the line, books or reschedules a meeting, and routes the caller to a registered person when that's what the call needs. it does not give investment advice, quote performance or account values, recommend a product, or solicit an account.
+a finance answering service, in the sense this page means it, is for financial advisors and advisory-practice staff who still take calls. agentomatic answers the line, books or reschedules a meeting when connected to your calendar, and transfers to the number you set for that line when the caller needs a registered person. it does not give investment advice, quote performance or account values, recommend a product, or solicit an account.
 
 **request voice demo** ([/contact](/contact))  
 **start a free trial** ([https://www.agentomatic.in/signup](https://www.agentomatic.in/signup))  
@@ -33,7 +33,7 @@ see [pricing](/pricing)
 
 ### what the voice can take
 
-the voice can schedule or reschedule a meeting with an advisor. it can take a request to speak with a registered person, capture a callback request from an existing client, and log a request for firm literature or an event invitation. those are the calls it's built to finish.
+the voice can schedule or reschedule a meeting with an advisor. It can take a request to speak with a registered person, capture a message from an existing client, and note a request for firm literature or an event invitation in the post-call summary. those are the calls it's built to finish.
 
 it can't take product recommendations, account values, or trade instructions. if the caller asks what to buy, what an account is worth, or how to move money, the voice stops and hands the call to a person.
 
@@ -49,7 +49,7 @@ a claims or first-notice-of-loss line is a different job. that lives on the [ins
 
 after-hours calls in this practice are usually a missed chance to book a meeting, or an existing client who needs their advisor. they're not life-safety dispatch. routine inquiries can be booked, or queued for the next business day. urgent existing-client requests should be handed off.
 
-when a person is needed, agentomatic can alert the designated advisor, [warm transfer](/warm-transfer) the call with context, or leave a context summary. the advisor who picks up should already know who called and why. more on the voice itself is on the [AI receptionist](/ai-receptionist) page.
+when a person is needed, agentomatic can alert the designated advisor, [warm transfer](/warm-transfer) the call, or leave a context summary. On a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary. more on the voice itself is on the [AI receptionist](/ai-receptionist) page.
 
 this coverage is available 24/7. no busy tone, even when the advisor is already in a meeting.
 
@@ -73,7 +73,7 @@ yes, when the practice's rules allow that slot to be booked. if after-hours book
 the voice doesn't try to solve an account or money question. it can alert the designated advisor, warm-transfer the call, or leave a context summary so the advisor can return the call with the facts already in hand.
 
 **how is context passed in a warm transfer?**  
-the call is passed to the designated advisor or staff member with a short summary already attached, so the person who picks up isn't starting over. an on-call alert or a left summary can be used instead of a live transfer.
+The call is transferred to the number you set for that line, and the person picking up hears a short briefing on why the caller needs them. Every call also leaves a post-call summary. an on-call alert or a left summary can be used instead of a live transfer.
 
 ### hear it on an advisor line
 

@@ -9,8 +9,8 @@
 ## Proposed title, meta, and H1
 
 - **Title:** vet answering service for after-hours calls | agentomatic (57 characters)
-- **Meta:** a vet answering service that books appointments and routes after-hours calls for veterinary practices, without giving treatment advice. request voice demo. (155 characters)
-- **H1:** a vet answering service that books visits and routes after-hours calls (70 characters)
+- **Meta:** a vet answering service that books appointments and handles after-hours calls for veterinary practices, without giving treatment advice. request voice demo. (156 characters)
+- **H1:** a vet answering service that books visits and handles after-hours calls (71 characters)
 
 ## Features used
 
@@ -21,7 +21,7 @@
 
 ## Draft page copy
 
-# a vet answering service that books visits and routes after-hours calls
+# a vet answering service that books visits and handles after-hours calls
 
 a vet answering service has to book the next wellness visit, take a refill request for staff, and still know what to do when someone calls after hours about an animal in distress. agentomatic answers that call. it books routine appointments, captures refill or records requests for the team, and after hours follows the clinic's written emergency path. it does not give treatment advice, and it is not an emergency veterinary hospital or an overnight clinician.
 
@@ -35,11 +35,11 @@ see [pricing](/pricing)
 
 a veterinary answering service during the day is mostly booking and messages. the voice can book a wellness or sick-pet appointment, take a cancellation, and capture vaccine, boarding, or refill requests for staff. it does not prescribe, and it doesn't decide a refill on its own.
 
-existing-client questions are taken and passed on when they need a person. species, the concern in the caller's words, and a callback number go with the request. appointment status may be confirmed when connected to the clinic's system.
+existing-client questions are taken and passed on when they need a person. species, the concern in the caller's words, and a callback number go with the request. appointments can be booked, rescheduled, or cancelled when connected to your calendar system.
 
 ### after hours and possible emergencies
 
-after hours, the job is routing, not diagnosis. if an animal may be in distress, the voice follows the practice's written rule. that path may include directing the caller to the clinic's chosen emergency or referral clinic, alerting the designated on-call veterinarian, a [warm transfer](/warm-transfer), or a context summary. the person who picks up, or the emergency clinic that receives the caller, should already have the species, the concern, and the callback.
+after hours, the job is intake and handoff, not diagnosis. if an animal may be in distress, the voice follows the practice's written rule. that path may include directing the caller to the clinic's chosen emergency or referral clinic, alerting the designated on-call veterinarian, a [warm transfer](/warm-transfer), or a context summary. on a transfer to the number you set for that line, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary.
 
 possible emergencies are described as needing a veterinarian now, not as a diagnosis. that includes distress, trauma, a possible toxin, difficulty breathing, or collapse. the voice does not tell the owner what to administer. after hours, callers follow the clinic's own emergency or referral path. more on nights and weekends is on the after-hours answering service page.
 
@@ -47,7 +47,7 @@ agentomatic answers these calls too. no busy tone. coverage is 24/7. it's still 
 
 ### a veterinary line, not a people-medicine office
 
-the patients are animals, and after-hours routing follows the veterinary clinic's emergency or referral path, not a nurse line. the same [AI receptionist](/ai-receptionist) runs on every line, including a veterinary line.
+the patients are animals, and after-hours call handling follows the veterinary clinic's emergency or referral path, not a nurse line. the same [AI receptionist](/ai-receptionist) runs on every line, including a veterinary line.
 
 distraught owners, clinical questions, and refill decisions go to a person. when a person is needed, agentomatic can alert the designated on-call veterinarian, [warm transfer](/warm-transfer) the call, leave a context summary, or direct the caller to the clinic's chosen emergency clinic.
 

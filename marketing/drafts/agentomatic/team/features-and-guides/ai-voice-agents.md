@@ -45,19 +45,19 @@ that can include:
 - booking a visit or a callback when the request is a scheduled one, when connected to your system
 - handing the call to a person, or leaving a summary, when judgment is required
 
-status questions may be answered when connected to your system. the voice only books what the business has allowed.
+the voice only books what the business has allowed.
 
 after hours, the same voice stays on the line. related coverage is on [after hours answering service](/after-hours-answering-service), [multilingual answering service](/multilingual-answering-service), and [whatsapp automation](/whatsapp-automation). for how this looks by vertical, go to [all industries](/industries), including [real estate](/industries/real-estate).
 
 ### best AI voice agents: what to look for
 
-searches for best AI voice agents, or best voice agents, are usually a checklist, not a scorecard. useful checks include whether the voice answers every call, whether a person can join with context, and whether booking and status work when connected to your system.
+searches for best AI voice agents, or best voice agents, are usually a checklist, not a scorecard. Useful checks include whether the voice answers every call, whether a person can join with a short briefing, and whether calendar booking works when connected to your system.
 
 if you're choosing an answering service for a small business, start at [best AI answering service](/best-ai-answering-service).
 
 ### then a person can join the call
 
-when a person is needed, agentomatic can alert them, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the request and why the caller couldn't stay with the voice.
+when a person is needed, agentomatic can alert them, [warm transfer](/warm-transfer) the call, or leave a context summary. On a transfer, the person picking up hears a short briefing on why the caller needs them.
 
 the product this voice belongs to is the [AI receptionist](/ai-receptionist). the features themselves are on [solutions](/solutions). plan detail is on [pricing](/pricing).
 

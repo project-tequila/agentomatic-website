@@ -34,7 +34,7 @@ see [pricing](/pricing)
 
 ### what this voice does on a new-client call
 
-a new-client call is usually a short set of facts, not a legal strategy session. the voice can collect the fields the firm has approved: contact details, practice area, location, any deadline the caller mentions, how they found the firm, and whether they want a callback or a consultation. it can also take existing-client messages about documents, appointments, or dates, and it can log referrals from other professionals.
+a new-client call is usually a short set of facts, not a legal strategy session. the voice can collect the fields the firm has approved: contact details, practice area, location, any deadline the caller mentions, how they found the firm, and whether they want a callback or a consultation. When an existing client calls about documents, appointments, or dates, the voice captures the message in a post-call summary or hands the call off per the firm's rules. referrals from other professionals are captured the same way.
 
 it doesn't guess the mix of matter types your firm sees, and it doesn't tell the caller how a matter will turn out.
 
@@ -42,7 +42,7 @@ it doesn't guess the mix of matter types your firm sees, and it doesn't tell the
 
 think of this as a legal intake answering service, not a junior associate on the line. an answering service with legal intake should stay inside basic screening: who is calling, what the matter is about, how urgent it sounds, and when a consultation can be booked. if the firm's rules allow a consultation to be scheduled, the voice books it. if the rules say the firm will call back, it captures that preference and leaves a clean summary.
 
-it never promises that the firm will take the case. that limit is the point of a law firm intake service: gather enough to book or route, then stop.
+it never promises that the firm will take the case. that limit is the point of a law firm intake service: gather enough to book when connected or hand off to your team, then stop.
 
 ### after hours and missed new-matter calls
 
@@ -56,7 +56,7 @@ agentomatic answers every call, including after hours. no busy tone. after hours
 
 some calls shouldn't stay with the voice. urgent or time-sensitive matters (an arrest, a safety issue, a court or filing deadline), questions from an existing client that need the assigned attorney, calls from opposing counsel or court staff, and anything that would take legal judgment should move to a person.
 
-when that happens, agentomatic can alert the designated on-call attorney, [warm transfer](/warm-transfer) the call with the intake summary, or leave a context summary for the firm. the caller shouldn't have to repeat the story.
+When that happens, agentomatic can send an on-call alert, run a [warm transfer](/warm-transfer) to the number you set for that line, and leave a post-call summary. On a transfer, the person picking up hears a short briefing on why the caller needs them.
 
 this coverage is available 24/7, including nights and weekends when the office is closed. if a caller reaches the firm in another language, the voice can be set to 100+ languages, including Spanish, Hindi, and English, so intake can still be taken.
 
@@ -65,7 +65,7 @@ this coverage is available 24/7, including nights and weekends when the office i
 | new-client inquiry | basic screening, then book a consultation if the firm allows it |
 | urgent or time-sensitive matter | flag it, then alert the on-call attorney, warm-transfer, or leave a summary |
 | existing-client question | take a message for the assigned attorney, or hand off if judgment is needed |
-| opposing counsel or court staff | hand the call to a person, with the context already attached |
+| opposing counsel or court staff | hand the call to a person; on a transfer, the person picking up hears a short briefing |
 
 ### legal answering service terms, in plain language
 
@@ -92,7 +92,7 @@ matters the firm treats as time-sensitive, including an arrest, a safety issue, 
 yes, when the firm's rules allow that slot to be booked. if after-hours booking isn't allowed, the voice takes the request and the preferred time, and leaves a summary for staff.
 
 **what is a warm transfer on a legal call?**  
-the call is passed to the designated attorney or staff member with the intake summary already attached, so the person who picks up isn't starting from a blank line. the firm can also choose an on-call alert or a context summary instead of a live transfer.
+the call is passed to the designated attorney or staff member, and the person picking up hears a short briefing on why the caller needs them. the firm can also choose an on-call alert or a context summary instead of a live transfer.
 
 ### hear it on an intake call
 

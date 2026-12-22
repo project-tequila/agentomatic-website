@@ -38,7 +38,7 @@ see [pricing](/pricing)
 basic screening, urgent flags, and consultation booking. it does not give legal advice.
 
 **[financial advisors](/industries/financial-advisors)**  
-books or routes the caller to a registered person. it does not give investment advice.
+books meetings when connected to your calendar and transfers callers who need a registered person to the number you set for that line. it does not give investment advice.
 
 **[insurance agents](/industries/insurance-agents)**  
 after-hours first notice of loss and quote capture. it does not quote or bind coverage.
@@ -46,13 +46,13 @@ after-hours first notice of loss and quote capture. it does not quote or bind co
 ### clinics and practices
 
 **[medical](/industries/medical)**  
-schedules routine visits, captures requests for staff, and routes urgent calls. this is not a nurse line.
+schedules routine visits, captures requests for staff, and escalates urgent calls. this is not a nurse line.
 
 **[dental](/industries/dental)**  
 answers busy and after-hours calls, books the chair, and hands off when a person is needed.
 
 **[veterinary](/industries/veterinary)**  
-books visits and routes after-hours calls. it does not give treatment advice.
+books visits and handles after-hours calls. it does not give treatment advice.
 
 **[chiropractic](/industries/chiropractic)**  
 care-plan rebooking, overflow during adjusting hours, and PI or lien intake. this isn't a medical-office page with the label changed.
@@ -63,13 +63,13 @@ care-plan rebooking, overflow during adjusting hours, and PI or lien intake. thi
 sorts emergency heat and cool from routine work, and can alert the on-call technician.
 
 **[property management](/industries/property-management)**  
-splits tenant, owner, and vendor calls, and routes habitability emergencies.
+identifies tenant, owner, and vendor calls, and escalates defined emergencies via warm transfer or on-call alert.
 
 **[plumbers](/industries/plumbers)**  
 takes burst-pipe and routine plumbing calls, with a way to reach the on-call person.
 
 **[electricians](/industries/electricians)**  
-intake for outages and electrical safety concerns, routed per the company's rules.
+intake for outages and electrical safety concerns, escalated per your rules.
 
 **[contractors](/industries/contractors)**  
 bid requests and project coordination, not a relabeled emergency-trade page.
@@ -80,7 +80,7 @@ storm, tarp, and insurance intake, with the company's after-hours rules applied.
 ### other businesses
 
 **[automotive](/industries/automotive)**  
-books the visit. job status is available only when connected to the shop's system.
+books service visits when connected to your calendar and hands off repair questions to your team.
 
 **[real estate](/industries/real-estate)**  
 lead and showing calls for buyers and sellers, not tenant maintenance.

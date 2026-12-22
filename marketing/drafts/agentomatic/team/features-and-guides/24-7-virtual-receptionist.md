@@ -47,13 +47,13 @@ people comparing best virtual receptionist services are usually asking whether t
 - it stays on at night and during overflow, not only during posted hours
 - every call is answered; no busy tone
 - a person can still be reached, with context, instead of a drop into voicemail
-- booking and status follow the business's rules, when connected to your system
+- Calendar booking, rescheduling, and cancellations follow your rules when connected to your system.
 
 those are the checks to start with. if the question is how to choose an AI answering service for a small business, start at [best AI answering service](/best-ai-answering-service). if the question is what a virtual receptionist is in the first place, start at [virtual receptionist](/virtual-receptionist).
 
 ### how this relates to after-hours answering
 
-for nights, weekends, urgent routing, and official [pricing](/pricing), see [after hours answering service](/after-hours-answering-service). this line is the always-on receptionist role, including overflow.
+for nights, weekends, urgent call handoffs, and official [pricing](/pricing), see [after hours answering service](/after-hours-answering-service). this line is the always-on receptionist role, including overflow.
 
 the same [AI receptionist](/ai-receptionist) runs on the line in both cases. see [solutions](/solutions) for the features.
 
@@ -63,10 +63,10 @@ the same [AI receptionist](/ai-receptionist) runs on the line in both cases. see
 it's a virtual receptionist that stays on the line around the clock, including nights, weekends, and overflow during the day. it answers, takes the request, and can reach a person when the business has said that should happen.
 
 **how is this different from an after-hours answering service?**
-an after-hours answering service is the feature for coverage when the office is closed, including urgent routing and cost. a 24/7 virtual receptionist is the always-on receptionist role, including overflow while the office is still open.
+an after-hours answering service is the feature for coverage when the office is closed, including urgent call handoffs and cost. a 24/7 virtual receptionist is the always-on receptionist role, including overflow while the office is still open.
 
 **what happens when a person is needed?**
-the voice can alert the designated person, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the request and why the caller couldn't stay with the voice.
+the voice can alert the designated person, [warm transfer](/warm-transfer) the call, or leave a context summary. On a transfer, the person picking up hears a short briefing on why the caller needs them.
 
 ### hear a 24/7 virtual receptionist
 

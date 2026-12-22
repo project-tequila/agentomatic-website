@@ -44,7 +44,7 @@ a chatbot pasted onto a number can wait for a button press or a typed reply. a p
 
 ### what it does on a call
 
-the voice answers. it triages against the business's rules, not a generic script published as a promise for every industry. when the request is something that can be scheduled, it can book. it looks up status only when connected to your system, with the right integration. it doesn't work out of the box. when a person is needed, it can alert an on-call person, [warm transfer](/warm-transfer) the caller with context, or leave a context summary.
+the voice answers. it triages against the business's rules, not a generic script published as a promise for every industry. when the request is something that can be scheduled, it can book. if a caller wants a time slot your calendar allows, the agent books, reschedules, or cancels it when connected to your calendar. when a person is needed, it can alert an on-call person, [warm transfer](/warm-transfer) the caller with context, or leave a context summary.
 
 no busy tone. if three lines ring at once, nobody is sent to a busy signal. the desk is available 24/7, including nights, weekends, and the rush after lunch.
 
@@ -57,10 +57,10 @@ the details that matter in that setup:
 - the line is answered, with no busy tone. more on the voice itself is on the [AI voice agents](/ai-voice-agents) page.
 - coverage is 24/7. after-hours depth lives on the [after-hours answering service](/after-hours-answering-service) page.
 - the voice can be set to 100+ languages, including Spanish, Hindi, and English. the language page is the [multilingual answering service](/multilingual-answering-service) page.
-- phone, email, WhatsApp, and calendar can sit in one thread.
+- phone, email, WhatsApp, and calendar when set up.
 - [WhatsApp automation](/whatsapp-automation) can run confirmations and reminders once the business has set it up.
 - appointment booking and calendar follow-through happen when connected to your system.
-- it integrates with many tools, when connected to your system.
+- it connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 - when a person should take the call, the handoff is warm, with context attached.
 
 an artificial intelligence receptionist and an AI front desk receptionist are the same product, described in the words people type. if you want a definition-first guide, see the [virtual receptionist](/virtual-receptionist) page. if you want buying criteria rather than a vendor shoot-out, see the [best AI answering service](/best-ai-answering-service) page. a list of capabilities is also on [solutions](/solutions).
@@ -77,10 +77,10 @@ it is not a nurse line. it is not legal advice. it isn't a salon scheduling prod
 it's a phone-ready voice that answers the line, handles routine front-desk work, and hands the caller to a person with context when that's needed. it isn't a chatbot pasted onto a phone number, and it isn't a replacement for the team.
 
 **how is this different from a chatbot?**  
-a chatbot often waits for a tap or a typed reply. this agent is built for a live phone call: it listens, answers, qualifies, schedules when it should, and hands off with a summary so the caller isn't starting over.
+a chatbot often waits for a tap or a typed reply. an automated receptionist listens to natural speech, answers routine questions from your rules, qualifies the caller, and moves the request forward on the live call.
 
 **can it book appointments?**  
-yes, when the request is a scheduled one the business allows. calendar changes and status lookups happen when connected to your system, with the right integration. they don't work out of the box.
+yes, when connected to your calendar system. agentomatic connects with your calendar, email, and WhatsApp when set up, while CRM, file storage, and many other tools can be added as a custom integration. if your calendar isn't connected yet, the voice still captures the caller's details and preferred time and leaves a post-call summary for your team.
 
 **what is a warm transfer?**  
 the call is passed to a person with the summary already attached. the business can also alert an on-call person or leave a context summary instead of a live transfer. the full explanation is on the [warm transfer](/warm-transfer) page.
@@ -114,7 +114,7 @@ Breadcrumb when built: Home → AI receptionist. On publish day, the homepage sh
 
 Ran `humanizer_humanize_text` (business, meaning preserved) on the draft page copy. Mechanical risk score 10 LOW → 5 LOW via contractions. The mechanical rewrite flattened markdown, so it was not used as the body. A copy-edit pass applied contractions by hand and left the nurse-line and legal-advice limits uncontracted. Official features are woven into the software section, not dumped as a second solutions page. `/solutions` is href'd (live, HTTP 200 on 21 November 2026). HOLD feature and guide URLs that 404'd on that check are named in body text but not href'd. First-person voice was not added. No metrics were added.
 
-Copy-editing: this URL is clearly a product hub, not the homepage; status lookups stay "when connected to your system."
+Copy-editing: this URL is clearly a product hub, not the homepage; calendar booking stays "when connected to your calendar."
 
 ## Open questions
 

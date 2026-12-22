@@ -54,7 +54,7 @@ const tiers: PricingTier[] = [
     price: "$799",
     period: "/ month",
     summary: "for busy front desks and sales teams.",
-    features: ["3 phone numbers", "2,500 inbound minutes", "lead qualification", "crm handoff", "priority support"],
+    features: ["3 phone numbers", "2,500 inbound minutes", "lead qualification", "lead details after every call in the post-call summary", "priority support"],
     highlighted: true,
     ctaLabel: "get started",
     ctaHref: "/contact",

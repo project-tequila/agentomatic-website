@@ -20,7 +20,7 @@ The approved primary is long, so the title keeps it at the front and drops extra
 - 24/7
 - warm human handoff
 - WhatsApp automation
-- integrations with many tools (no names, no counts)
+- calendar, email, and WhatsApp when set up (CRM, file storage, and many other tools as a custom integration)
 
 ## Draft page copy
 
@@ -48,9 +48,9 @@ agentomatic answers every call, including those evenings and weekends. no busy t
 
 ### when a person is needed
 
-offers, contract deadlines, lockbox or access problems, existing clients already in a transaction, and pricing or negotiation questions shouldn't stay with the voice. agentomatic can alert the designated on-call agent, [warm transfer](/warm-transfer) the call, or leave a context summary. the agent who picks up should already have the property, the caller, and the reason for the call.
+offers, contract deadlines, lockbox or access problems, existing clients already in a transaction, and pricing or negotiation questions shouldn't stay with the voice. agentomatic can alert the designated on-call agent, [warm transfer](/warm-transfer) the call, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them. every handled call also produces a post-call summary covering who called, the property or need they asked about, and the qualifying details captured during the conversation.
 
-listing or request status is looked up only when connected to your system, and with the right integration. it doesn't work out of the box. agentomatic integrates with many tools, when connected to your system.
+agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration. for listing or status questions beyond your approved notes, the voice captures the caller's details and hands the call to your team or leaves a post-call summary.
 
 ### this is not tenant maintenance
 
@@ -62,7 +62,6 @@ tenant maintenance, owner calls, and habitability emergencies belong on [propert
 | showing request | book it when the team's calendar rules allow, or take the preferred time |
 | price, location, or open-house question | answer only from approved listing facts; otherwise hand off |
 | offer, deadline, or access problem | alert the on-call agent, warm-transfer, or leave a summary |
-| listing status | look it up only when connected to your system |
 
 ### FAQ
 
@@ -75,8 +74,8 @@ no. it answers the line and hands off with context when a person is needed. rout
 **what happens after hours?**  
 the voice answers the call, takes the inquiry, and can book an allowed showing or callback, or leave a message. urgent offer or access calls can alert the designated agent, be warm-transferred, or be left as a summary.
 
-**can it look up a listing status?**  
-only when connected to the team's system, and with the right integration. if that connection isn't in place, the voice takes a message or hands the call to a person.
+**what tools does agentomatic connect with?**  
+agentomatic connects with your calendar, email, and WhatsApp when set up. CRM, file storage, and many other tools can be added as a custom integration.
 
 ### hear it on a listing line
 

@@ -26,7 +26,7 @@
 
 # ai voice agents for restaurants that take reservations and phone orders
 
-ai voice agents for restaurants have to work while the floor is slammed: a reservation, a takeout order, an hours question, or an event inquiry, all while the team is already with a guest. agentomatic answers that call. it can take a reservation, take a phone or takeout order, answer hours and wait questions, and capture a private-event request for a manager. it works alongside the ordering and reservation systems the restaurant already runs, when connected. if an item may be unavailable, it follows the restaurant's rule or hands the call to a person.
+ai voice agents for restaurants have to work while the floor is slammed: a reservation, a takeout order, an hours question, or an event inquiry, all while the team is already with a guest. agentomatic answers that call. it can take a reservation, take a phone or takeout order, answer hours and wait questions, and capture a private-event request for a manager. it connects with your calendar, email, and WhatsApp when set up, while CRM, file storage, and many other tools can be added as a custom integration. if an item may be unavailable, it follows the restaurant's rule or hands the call to a person.
 
 **request voice demo** ([/contact](/contact))  
 
@@ -46,7 +46,7 @@ reservation reminders and confirmations can run on WhatsApp automation, once the
 
 phone and takeout orders are in scope. the voice captures the order per the restaurant's rules. if an item may be unavailable, it follows the restaurant's rule or hands the call to a person. payment and delivery stay with the restaurant; the voice only takes the order by phone.
 
-if an item might be 86'd, the voice follows the restaurant's rule or hands the call to a person. the status of an order may be confirmed when connected to the restaurant's system. it works alongside the ordering system the restaurant already runs, when connected.
+if an item might be 86'd, the voice follows the restaurant's rule or hands the call to a person. when a caller asks about an existing order, the voice captures their details and hands the call to your team or leaves a post-call summary.
 
 ### during service and after hours
 
@@ -58,7 +58,7 @@ after close, the voice can take a message or follow the restaurant's last-order 
 
 large parties, private events, complaints, and allergy or special-request questions that need judgment go to a person. so does anything about kitchen timing or a wait the voice can't honestly state, and any order or payment issue that needs a manager.
 
-when a person is needed, agentomatic can [warm transfer](/warm-transfer) the call, capture the request for a manager callback, or leave a context summary. the person who picks up should already have the party size, the order or reservation, and why the caller couldn't stay with the voice.
+when a person is needed, agentomatic can [warm transfer](/warm-transfer) the call, capture the request for a manager callback, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them, and every call leaves a post-call summary.
 
 the same [AI receptionist](/ai-receptionist) runs on every line, including a restaurant line.
 
@@ -74,7 +74,7 @@ yes, when the restaurant's rules allow that slot to be booked. if booking isn't 
 the voice follows the restaurant's rule. if that rule says to check with the floor or to hand the call off, it does that. it doesn't guess that an item is still available.
 
 **does this replace our ordering platform?**  
-no. when connected to the restaurant's system, the voice can work with the tools the restaurant already runs. it doesn't ask the floor to switch products.
+no. agentomatic doesn't ask the floor to switch products. it connects with your calendar, email, and WhatsApp when set up, and CRM, file storage, and many other tools can be added as a custom integration. order questions go straight to your staff via warm transfer or a post-call summary.
 
 ### hear it on a restaurant line
 

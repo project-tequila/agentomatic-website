@@ -50,9 +50,9 @@ follow-up that already happens on WhatsApp can run as WhatsApp automation, once 
 
 appointment booking and calendar follow-through happen when connected to your system, once set up. the feature page is [ai appointment booking](/ai-appointment-booking).
 
-### integrations with many tools
+### calendar, email, WhatsApp, and custom integrations
 
-the voice can work with the tools the business already runs, when connected to your system. appointment status, booking, and similar lookups follow that connection. if a system isn't connected, the voice still takes the request and leaves it for the team.
+agentomatic connects with your calendar, email, and WhatsApp when set up. booking and email actions run when connected to your system. CRM, file storage, and many other tools can be added as a custom integration. if a system isn't connected yet, the front desk still captures the request in a post-call summary for staff.
 
 ### 24/7 availability
 
@@ -60,7 +60,7 @@ coverage is 24/7, including nights, weekends, and the hour after close. more on 
 
 ### warm human handoff
 
-when a person is needed, the voice can alert them, [warm transfer](/warm-transfer) the call, or leave a context summary. the person who picks up should already have the request and why the caller is on the line.
+when a person is needed, the voice can alert them, [warm transfer](/warm-transfer) the call, or leave a context summary. on a transfer, the person picking up hears a short briefing on why the caller needs them.
 
 ### the product, industries, and pricing
 
