@@ -44,7 +44,7 @@ export const EDITORIAL_POLICY = {
     {
       heading: "What we aim for",
       paragraphs: [
-        "We write for clinics, firms, and growth teams that still pick up the phone. The product is a phone-ready AI front desk (also called an AI receptionist): it answers, qualifies, books when calendars are connected, reminds, and hands off to a person with context. Channels in one thread can include phone, WhatsApp, email, and calendar. Language coverage is 17+ languages. Plan prices live only on /pricing.",
+        "We write for clinics, firms, and growth teams that still pick up the phone. The product is a phone-ready AI front desk (also called an AI receptionist): it answers, qualifies, books when calendars are connected, reminds, and hands off to a person with context. Channels in one thread can include phone, WhatsApp, email, and calendar. Language coverage is 100+ languages. Plan prices live only on /pricing.",
         "We prefer clear operational language over slogans. We don't invent call volumes, conversion lifts, customer logos, or case studies.",
       ],
     },
@@ -102,7 +102,7 @@ export const BLOG_INDEX = {
     {
       heading: "What you will find here",
       paragraphs: [
-        "Expect operational scenes and clear language: the interruption tax after a short ring, the invisible labour of answering the same questions again, the hand-off gap when intake context never fully arrives with the next person. Expect product language that stays honest about what an AI front desk (AI receptionist) can do: answer, qualify, book when calendars are connected, remind, and hand off with context across phone, WhatsApp, email, and calendar, in 17+ languages.",
+        "Expect operational scenes and clear language: the interruption tax after a short ring, the invisible labour of answering the same questions again, the hand-off gap when intake context never fully arrives with the next person. Expect product language that stays honest about what an AI front desk (AI receptionist) can do: answer, qualify, book when calendars are connected, remind, and hand off with context across phone, WhatsApp, email, and calendar, in 100+ languages.",
         "You won't find invented customer logos, call-volume brags, or “replace your receptionist” pitches. For plans, see /pricing. For a voice demo, see /contact.",
       ],
     },

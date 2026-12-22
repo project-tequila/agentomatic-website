@@ -75,7 +75,7 @@ export default async function BlogPage() {
             context never fully arrives with the next person. Expect product language that stays
             honest about what an AI front desk (AI receptionist) can do: answer, qualify, book when
             calendars are connected, remind, and hand off with context across phone, WhatsApp,
-            email, and calendar, in 17+ languages.
+            email, and calendar, in 100+ languages.
           </p>
           <p className="site-blog-prose__paragraph">
             You won&apos;t find invented customer logos, call-volume brags, or &ldquo;replace your

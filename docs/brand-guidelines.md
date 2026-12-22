@@ -178,7 +178,7 @@ your ai front desk.
 | always on | available 24/7. nights, weekends, rush hour — someone's still picking up. |
 | never busy | no busy tone. ever. three lines ringing? nobody hears a busy tone. |
 | one thread | phone · whatsapp · email · calendar. one thread knows the whole story. |
-| their language | 17+ languages. they call in their language. your desk answers like it belongs. |
+| their language | 100+ languages. they call in their language. your desk answers like it belongs. |
 | human when needed | human support, right when it's needed. hands off with context — no repeat-yourself moment. |
 | keep the chair filled | smart reminders. nudge before they forget — fewer empty chairs. |
 | ops view | your ops command center. one chat thread. your whole front desk. |
@@ -238,7 +238,7 @@ Do not add "Book a Demo", "Get Started Today", or "Learn More" as default labels
 Allowed because they are on agentomatic.in:
 
 - phone, WhatsApp, email, calendar in one place
-- 24/7 coverage, concurrent lines, multilingual (17+ languages)
+- 24/7 coverage, concurrent lines, multilingual (100+ languages)
 - warm human handoff with context
 - appointment booking, reminders, call summaries
 - live voice demo / request a callback
