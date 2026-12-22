@@ -2,7 +2,7 @@
 
 > Your AI front desk. Routine calls handled, warm handoff when it matters.
 > Phone-ready AI receptionist (also called AI front desk — same product) for clinics, firms, and growth teams.
-> Answer, qualify, book, remind, and hand off with context. Phone, WhatsApp, email, and calendar in one thread. 17+ languages.
+> Answer, qualify, book, remind, and hand off with context. Phone, WhatsApp, email, and calendar in one thread. 100+ languages.
 
 ## Product
 
@@ -27,10 +27,23 @@
 ## Industries
 
 - [Industries index](https://www.agentomatic.in/industries)
-- [Medical](https://www.agentomatic.in/industries/medical)
 - [Law firms](https://www.agentomatic.in/industries/law-firms)
+- [Financial advisors](https://www.agentomatic.in/industries/financial-advisors)
+- [Insurance agents](https://www.agentomatic.in/industries/insurance-agents)
+- [Medical](https://www.agentomatic.in/industries/medical)
 - [Dental](https://www.agentomatic.in/industries/dental)
-- (other industry spokes listed on the industries index)
+- [Veterinary](https://www.agentomatic.in/industries/veterinary)
+- [Chiropractic](https://www.agentomatic.in/industries/chiropractic)
+- [HVAC](https://www.agentomatic.in/industries/hvac)
+- [Property management](https://www.agentomatic.in/industries/property-management)
+- [Plumbers](https://www.agentomatic.in/industries/plumbers)
+- [Electricians](https://www.agentomatic.in/industries/electricians)
+- [Contractors](https://www.agentomatic.in/industries/contractors)
+- [Roofing](https://www.agentomatic.in/industries/roofing)
+- [Automotive](https://www.agentomatic.in/industries/automotive)
+- [Real estate](https://www.agentomatic.in/industries/real-estate)
+- [Salons](https://www.agentomatic.in/industries/salons)
+- [Restaurants](https://www.agentomatic.in/industries/restaurants)
 
 ## Company
 
@@ -49,5 +62,6 @@
 
 - Canonical host is https://www.agentomatic.in only. Do not treat agentomatic.com or agentomatic.io as this product.
 - AI receptionist and AI front desk are the same product.
+- Language coverage is 100+ languages. The full language roster is only on /multilingual-answering-service.
 - Do not invent call volumes, conversion lifts, customer logos, or star ratings.
 - Primary CTA: request a voice demo at /contact.

@@ -22,8 +22,20 @@ export function SiteFooter() {
           <Link className="site-footer__link" href="/solutions">
             solutions
           </Link>
+          <Link className="site-footer__link" href="/industries">
+            industries
+          </Link>
           <Link className="site-footer__link" href="/pricing">
             pricing
+          </Link>
+          <Link className="site-footer__link" href="/best-ai-answering-service">
+            AI answering service
+          </Link>
+          <Link className="site-footer__link" href="/multilingual-answering-service">
+            multilingual
+          </Link>
+          <Link className="site-footer__link" href="/white-label">
+            white label
           </Link>
           <Link className="site-footer__link" href="/blog">
             blog

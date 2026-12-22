@@ -47,7 +47,7 @@ that can include:
 
 status questions may be answered when connected to your system. the voice only books what the business has allowed.
 
-after hours, the same voice stays on the line. related coverage is on [after hours answering service](/after-hours-answering-service), [multilingual answering service](/multilingual-answering-service), and [whatsapp automation](/whatsapp-automation). for how this looks by vertical, go to [all industries](/industries).
+after hours, the same voice stays on the line. related coverage is on [after hours answering service](/after-hours-answering-service), [multilingual answering service](/multilingual-answering-service), and [whatsapp automation](/whatsapp-automation). for how this looks by vertical, go to [all industries](/industries), including [real estate](/industries/real-estate).
 
 ### best AI voice agents: what to look for
 
@@ -90,6 +90,7 @@ if you want to hear how these ai voice agents sound on a live line, [request voi
 - [x] `/whatsapp-automation` — "whatsapp automation"
 - [x] `/best-ai-answering-service` — "best AI answering service"
 - [x] `/industries` — "all industries"
+- [x] `/industries/real-estate` — "real estate"
 - [x] `/contact` — request voice demo
 - [x] `https://www.agentomatic.in/signup` — start a free trial
 

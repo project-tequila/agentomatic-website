@@ -64,7 +64,7 @@ when a person is needed, the voice can alert them, [warm transfer](/warm-transfe
 
 ### the product, industries, and pricing
 
-the product destination is [AI receptionist](/ai-receptionist). to see the work by vertical, go to [all industries](/industries). official plans are on [pricing](/pricing).
+the product destination is [AI receptionist](/ai-receptionist). to see the work by vertical, go to [all industries](/industries). official plans are on [pricing](/pricing). for buying criteria, see [best AI answering service](/best-ai-answering-service).
 
 agencies and other partners looking for a white-label path can start at [white label ai receptionist](/white-label).
 
@@ -85,6 +85,7 @@ if you want to hear how this sounds on a line, [request voice demo](/contact). p
 - [x] `/pricing` — "pricing"
 - [x] `/industries` — "all industries"
 - [x] `/white-label` — "white label ai receptionist" (partners wording, not a feature card)
+- [x] `/best-ai-answering-service` — "best AI answering service"
 - [x] `/contact` — request voice demo
 - [x] `https://www.agentomatic.in/signup` — start a free trial
 

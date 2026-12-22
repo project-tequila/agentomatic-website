@@ -22,7 +22,7 @@ These files are working copies for review. Nothing has been published or edited 
 | `/warm-transfer` | [batch-1/warm-transfer.md](batch-1/warm-transfer.md) | warm transfer \| warm human handoff \| agentomatic | warm human handoff; no busy tone; 24/7 (in after-hours examples) |
 | `/pricing` | [batch-1/pricing.md](batch-1/pricing.md) | ai receptionist pricing \| plans from $299 \| agentomatic | all seven, summarized at a high level under what is included |
 
-The industries hub lists all 17 industries from the start. Only the five Batch 1 launch spokes are linked (law firms, medical, dental, HVAC, property management). The other 12 appear as plain names marked coming soon, with no href, and each switches to a live link when its page publishes. Founder closed this on 21 November 2026 (via CoS).
+The industries hub lists all 17 industries and links every live spoke (no "(coming soon)" labels). Updated 22 December 2026.
 
 ## Batch 2 (drafted)
 
@@ -162,7 +162,7 @@ Drafts are now in `live-and-company/`. Status: draft in review (not yet re-verif
 
 ## Open questions worth review
 
-- **Industries hub listing: closed.** Founder (via CoS, 21 November 2026, Asia/Calcutta): list all 17 industries from the start. Only the five Batch 1 launch spokes have hrefs (law firms, medical, dental, HVAC, property management). The other 12 appear as plain names marked coming soon, with no href: financial advisors, insurance agents, veterinary, chiropractic, plumbers, electricians, contractors, roofing, automotive, real estate, salons, and restaurants. Each switches to a live link when its page publishes.
+- **Industries hub listing:** all 17 industry spokes are live and linked; "(coming soon)" labels removed (22 December 2026).
 - **Live `/pricing` confirmation:** checked 21 November 2026 (Asia/Calcutta). The public page still matches starter $299 / month, growth $799 / month, and enterprise custom. Plan inclusions in the draft were taken from that live page, not invented. Reconfirm immediately before any live edit.
 - **Pricing CTAs:** the live page currently uses "get started" and "contact sales." The draft uses brand labels: request voice demo, start a free trial (linking `https://www.agentomatic.in/signup`), and contact us. Confirm the live CTA swap before any live edit.
 - **Free trial: resolved.** Founder (via CoS, 25 November 2026, Asia/Calcutta): sign up in the app, no card needed, get free credits, and when the credits run out, add a payment method in the app. Never state a trial length or a credit amount. The primary trial CTA is `start a free trial`, linking `https://www.agentomatic.in/signup` (the existing public sign-up URL). The website demo CTA remains `request voice demo` at `/contact` (talk to the agent in the browser, or take a phone call).

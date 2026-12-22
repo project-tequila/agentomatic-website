@@ -98,7 +98,7 @@ A shop owner in my neighbourhood would pick up mid-conversation with a customer 
 
 At first I thought it was a small-business thing. Then I started looking wider.
 
-Hospitality. Healthcare. Real estate. Legal intake. Home services. Education. Same shape kept showing up: high call volume, a thick layer of routine questions, and a person in the middle who's supposed to be running the business, not reciting hours and directions for the eighth time before lunch.
+Hospitality. Healthcare. [Real estate](/industries/real-estate). Legal intake. Home services. Education. Same shape kept showing up: high call volume, a thick layer of routine questions, and a person in the middle who's supposed to be running the business, not reciting hours and directions for the eighth time before lunch.
 
 Different industries. Same loop.
 
@@ -140,6 +140,7 @@ Later notes on [Shop Talk](/blog) are [the interruption tax](/blog/the-interrupt
 - [x] `/blog/the-hand-off-gap` — "the hand-off gap"
 - [x] `/ai-receptionist` — "ai receptionist"
 - [x] `/pricing` — "pricing"
+- [x] `/industries/real-estate` — "Real estate"
 - [ ] `/warm-transfer` — not linked; the essay is not about handoff
 
 Breadcrumb when built: Home → Shop Talk → The Curse of the Invisible Labour.

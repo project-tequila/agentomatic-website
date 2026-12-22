@@ -76,7 +76,7 @@ yes, when the company's rules allow that slot to be booked. dripping faucets, cl
 
 ### hear it on a plumbing line
 
-if you want to hear how this sounds on a plumbing line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries).
+if you want to hear how this sounds on a plumbing line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries), including [electricians](/industries/electricians) and [HVAC](/industries/hvac).
 
 ## Internal-link checklist
 

@@ -54,20 +54,20 @@ searches for AI receptionist software, an AI receptionist app, AI receptionists 
 
 the details that matter in that setup:
 
-- the line is answered, with no busy tone. more on the voice itself is on the AI voice agents page.
-- coverage is 24/7. after-hours depth lives on the after-hours answering service page.
-- the voice can be set to 100+ languages, including Spanish, Hindi, and English. the language page is the multilingual answering service page.
+- the line is answered, with no busy tone. more on the voice itself is on the [AI voice agents](/ai-voice-agents) page.
+- coverage is 24/7. after-hours depth lives on the [after-hours answering service](/after-hours-answering-service) page.
+- the voice can be set to 100+ languages, including Spanish, Hindi, and English. the language page is the [multilingual answering service](/multilingual-answering-service) page.
 - phone, email, WhatsApp, and calendar can sit in one thread.
-- WhatsApp automation can run confirmations and reminders once the business has set it up.
+- [WhatsApp automation](/whatsapp-automation) can run confirmations and reminders once the business has set it up.
 - appointment booking and calendar follow-through happen when connected to your system.
 - it integrates with many tools, when connected to your system.
 - when a person should take the call, the handoff is warm, with context attached.
 
-an artificial intelligence receptionist and an AI front desk receptionist are the same product, described in the words people type. if you want a definition-first guide, see the virtual receptionist page. if you want buying criteria rather than a vendor shoot-out, see the best AI answering service page. a list of capabilities is also on [solutions](/solutions).
+an artificial intelligence receptionist and an AI front desk receptionist are the same product, described in the words people type. if you want a definition-first guide, see the [virtual receptionist](/virtual-receptionist) page. if you want buying criteria rather than a vendor shoot-out, see the [best AI answering service](/best-ai-answering-service) page. a list of capabilities is also on [solutions](/solutions).
 
 ### who it's for (and who it isn't)
 
-this is for clinics, firms, and growth teams that still pick up the phone. industry detail lives under [industries](/industries), including law firms, medical and dental practices, HVAC shops, and property managers.
+this is for clinics, firms, and growth teams that still pick up the phone. industry detail lives under [industries](/industries), including law firms, medical and dental practices, HVAC shops, property managers, and [real estate](/industries/real-estate) teams.
 
 it is not a nurse line. it is not legal advice. it isn't a salon scheduling product, even though a salon can use it to book into tools the salon already has. each of those limits is explained on the matching industry page, not restated here as a second site.
 
@@ -98,12 +98,13 @@ official plans and the cost questions live on [pricing](/pricing).
 - [x] `/warm-transfer` — "warm transfer"
 - [x] `/industries` — "industries"
 - [x] `/solutions` — "solutions" (live, HTTP 200 on 21 November 2026)
-- [ ] `/after-hours-answering-service` — HOLD; 404 on 21 November 2026; name may appear in body text; no href
-- [ ] `/ai-voice-agents` — HOLD; 404 on 21 November 2026; name may appear in body text; no href
-- [ ] `/whatsapp-automation` — HOLD; 404 on 21 November 2026; name may appear in body text; no href
-- [ ] `/multilingual-answering-service` — HOLD; 404 on 21 November 2026; name may appear in body text; no href
-- [ ] `/virtual-receptionist` — HOLD; 404 on 21 November 2026; name may appear in body text; no href
-- [ ] `/best-ai-answering-service` — HOLD; 404 on 21 November 2026; name may appear in body text; no href
+- [x] `/after-hours-answering-service` — "after-hours answering service"
+- [x] `/ai-voice-agents` — "AI voice agents"
+- [x] `/whatsapp-automation` — "WhatsApp automation"
+- [x] `/multilingual-answering-service` — "multilingual answering service"
+- [x] `/virtual-receptionist` — "virtual receptionist"
+- [x] `/best-ai-answering-service` — "best AI answering service"
+- [x] `/industries/real-estate` — "real estate"
 - [x] `/contact` — request voice demo
 - [x] `https://www.agentomatic.in/signup` — start a free trial
 

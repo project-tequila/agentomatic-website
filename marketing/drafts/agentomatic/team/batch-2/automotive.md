@@ -76,7 +76,7 @@ the voice answers the call. it can take a booking or a message, and it can escal
 
 ### hear it on a shop line
 
-if you want to hear how this sounds on a service line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries).
+if you want to hear how this sounds on a service line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries), including [HVAC](/industries/hvac) and [property management](/industries/property-management).
 
 ## Internal-link checklist
 
