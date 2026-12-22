@@ -77,7 +77,7 @@ yes, when the company's rules allow that slot to be booked. if booking isn't all
 
 ### hear it on an electrician's line
 
-if you want to hear how this sounds on an electrician's line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries).
+if you want to hear how this sounds on an electrician's line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries), including [plumbers](/industries/plumbers) and [contractors](/industries/contractors).
 
 ## Internal-link checklist
 

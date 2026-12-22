@@ -42,7 +42,7 @@ Do not add colors or fonts that are not already on the site.
 Only claims already on https://www.agentomatic.in:
 
 - phone, WhatsApp, email, and calendar in one place
-- 24/7 coverage, concurrent lines, 17+ languages
+- 24/7 coverage, concurrent lines, 100+ languages
 - warm human handoff with context
 - appointment booking, reminders, and call summaries
 - live voice demo, and a callback from the contact form

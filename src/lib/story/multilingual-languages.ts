@@ -101,7 +101,11 @@ export const ALL_TTS_LANGUAGES = unionCodes(DEEPGRAM_TTS_LANGUAGES, SARVAM_TTS_L
 /** STT on any provider ∩ TTS on any provider. */
 export const MULTILINGUAL_DUPLEX_LANGUAGE_CODES = intersectCodes(ALL_STT_LANGUAGES, ALL_TTS_LANGUAGES);
 
+/** Duplex STT∩TTS roster length. Public copy uses MULTILINGUAL_PUBLIC_LANGUAGE_CLAIM instead. */
 export const MULTILINGUAL_LANGUAGE_COUNT = MULTILINGUAL_DUPLEX_LANGUAGE_CODES.length;
+
+/** Founder-locked public language claim. Not the homepage duplex animation roster. */
+export const MULTILINGUAL_PUBLIC_LANGUAGE_CLAIM = "100+";
 
 export const MULTILINGUAL_AVAILABILITY_PHRASE_EN = "Now available in your language";
 
@@ -204,8 +208,8 @@ export function multilingualAvailabilityScript(languageId: string): string {
   return MULTILINGUAL_AVAILABILITY_SCRIPTS[languageId] ?? MULTILINGUAL_AVAILABILITY_PHRASE_EN;
 }
 
-export const MULTILINGUAL_PROVIDER_HEADLINE = `${MULTILINGUAL_LANGUAGE_COUNT} languages.`;
-export const MULTILINGUAL_PROVIDER_BADGE = `${MULTILINGUAL_LANGUAGE_COUNT} langs`;
-export const MULTILINGUAL_PROVIDER_BADGE_WIDTH = 54;
+export const MULTILINGUAL_PROVIDER_HEADLINE = `${MULTILINGUAL_PUBLIC_LANGUAGE_CLAIM} languages.`;
+export const MULTILINGUAL_PROVIDER_BADGE = `${MULTILINGUAL_PUBLIC_LANGUAGE_CLAIM} langs`;
+export const MULTILINGUAL_PROVIDER_BADGE_WIDTH = 72;
 
 export const MULTILINGUAL_LANGUAGE_ROSTER = MULTILINGUAL_LANGUAGES.map((language) => language.label).join("  ·  ");

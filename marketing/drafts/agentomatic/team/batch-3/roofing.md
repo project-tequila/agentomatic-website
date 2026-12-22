@@ -76,7 +76,7 @@ no. it can take the question and the claim details the caller offers, then leave
 
 ### hear it on a roofing line
 
-if you want to hear how this sounds on a roofing line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries).
+if you want to hear how this sounds on a roofing line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries), including [contractors](/industries/contractors) and [property management](/industries/property-management).
 
 ## Internal-link checklist
 

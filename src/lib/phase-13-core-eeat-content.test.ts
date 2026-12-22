@@ -28,6 +28,15 @@ test("editorial policy pack covers T05/T06 sections without inventing SLA or cor
   assert.doesNotMatch(text, /"@type"\s*:\s*"Person"/);
 });
 
+test("editorial and blog packs use the 100+ language claim", () => {
+  const editorial = editorialPolicyCrawlablePlainText();
+  const blog = blogIndexCrawlablePlainText();
+  assert.match(editorial, /100\+ languages/);
+  assert.match(blog, /100\+ languages/);
+  assert.doesNotMatch(editorial, /17\+ languages/);
+  assert.doesNotMatch(blog, /17\+ languages/);
+});
+
 test("blog index pack meets Phase 13 lift floor (≥2 FAQ, editorial-policy link, founder byline)", () => {
   const text = blogIndexCrawlablePlainText();
   assert.ok(wordCount(text) >= 250, `expected ≥250 words, got ${wordCount(text)}`);

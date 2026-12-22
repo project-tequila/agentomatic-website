@@ -64,7 +64,7 @@ the voice follows the clinic's written path. that may include directing the call
 
 ### hear it on a veterinary line
 
-if you want to hear how this sounds on a veterinary line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries).
+if you want to hear how this sounds on a veterinary line, [request voice demo](/contact). you can also [start a free trial](https://www.agentomatic.in/signup) or look at [pricing](/pricing). to see other verticals, go back to [all industries](/industries), including [medical](/industries/medical) and [dental](/industries/dental).
 
 ## Internal-link checklist
 

@@ -63,7 +63,7 @@ export const homeFeatureBlocks: readonly ExtractabilityBlock[] = [
   },
   {
     heading: "Is the AI receptionist available after hours?",
-    body: "Yes. Nights, weekends, and rush periods still get an answer. Concurrent lines avoid a busy tone when several calls land together. Callers can speak in their language; the desk answers across 17+ languages. Coverage stays on so your team isn’t glued to every ring.",
+    body: "Yes. Nights, weekends, and rush periods still get an answer. Concurrent lines avoid a busy tone when several calls land together. Callers can speak in their language; the desk answers across 100+ languages. Coverage stays on so your team isn’t glued to every ring.",
     level: "h3",
   },
 ] as const;

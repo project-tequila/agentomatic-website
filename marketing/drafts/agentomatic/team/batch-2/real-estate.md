@@ -40,11 +40,11 @@ this is the same [AI receptionist](/ai-receptionist) described for a sales team,
 
 ### answering service real estate, after hours and weekend inquiries
 
-people also look for an answering service for real estate. that wording belongs here. people often house-hunt in the evening and on weekends, when the agent is already out or the office is closed.
+people also look for an answering service for real estate. people often house-hunt in the evening and on weekends, when the agent is already out or the office is closed.
 
 what can be sourced is the official picture of how purchases still close. in the [NAR 2025 Profile of Home Buyers and Sellers](https://cms.nar.realtor/sites/default/files/2025-11/2025-profile-of-home-buyers-and-sellers-highlights-11-04-2025.pdf), covering transactions from July 2024 through June 2025, 88% of home buyers purchased through a real estate agent or broker, and 91% of sellers sold with an agent (up from 90%). for-sale-by-owner was 5%, an all-time low in that report.
 
-agentomatic answers every call, including those evenings and weekends. no busy tone. coverage is available 24/7. after close, the voice can take the inquiry, book an allowed showing or callback, or leave a message for the morning. if the team also wants those after-hours inquiries in writing, WhatsApp automation can sit alongside the phone line once that channel is in scope. more on nights and weekends is on the after-hours answering service page.
+agentomatic answers every call, including those evenings and weekends. no busy tone. coverage is available 24/7. after close, the voice can take the inquiry, book an allowed showing or callback, or leave a message for the morning. if the team also wants those after-hours inquiries in writing, [WhatsApp automation](/whatsapp-automation) can sit alongside the phone line once that channel is in scope. more on nights and weekends is on the [after-hours answering service](/after-hours-answering-service) page. the voice itself is covered on [ai voice agents](/ai-voice-agents).
 
 ### when a person is needed
 
@@ -88,8 +88,9 @@ if you want to hear how this sounds on a real-estate line, [request voice demo](
 - [x] `/ai-receptionist` — "AI receptionist"
 - [x] `/pricing` — "pricing"
 - [x] `/warm-transfer` — "warm transfer"
-- [ ] `/after-hours-answering-service` — HOLD; 404 on 21 November 2026; named in body text, no href until the page ships.
-- [ ] `/whatsapp-automation` — HOLD; 404 on 21 November 2026; named in body text, no href until the page ships.
+- [x] `/after-hours-answering-service` — "after-hours answering service"
+- [x] `/whatsapp-automation` — "WhatsApp automation"
+- [x] `/ai-voice-agents` — "ai voice agents"
 - [x] `/industries/property-management` — "property management" (boundary only)
 - [x] `/contact` — request voice demo
 - [x] `https://www.agentomatic.in/signup` — start a free trial

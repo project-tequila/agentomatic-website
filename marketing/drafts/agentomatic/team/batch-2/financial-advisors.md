@@ -39,7 +39,7 @@ it can't take product recommendations, account values, or trade instructions. if
 
 ### answering service for financial advisors
 
-people also look for an answering service for financial advisors. that wording belongs here. this is the same [AI receptionist](/ai-receptionist) described for an advisory practice: the phone is answered, a meeting can be booked, and advice stays with a registered person.
+people also look for an answering service for financial advisors. this is the same [AI receptionist](/ai-receptionist) described for an advisory practice: the phone is answered, a meeting can be booked, and advice stays with a registered person.
 
 the voice stays inside a narrow range. it can invite the caller to a firm event, ask whether they want to talk to a registered advisor, and ask whether they want literature. it does not discuss products, pre-qualify financial status or objectives, or solicit an account.
 

@@ -5,7 +5,7 @@
 **Canonical host:** www.agentomatic.in  
 **Date drafted:** 21 November 2026 (Asia/Calcutta)  
 **Sources:** batch-1 brief, brand guidelines, Messaging Spine v2, and the approved spoke jobs in the briefs index. Written fresh as an IA hub. Not a keyword page and not a rewrite of CoS scratch.  
-**Revision:** 21 November 2026 (Asia/Calcutta) — founder (via CoS, relayed by HoM): list all 17 industries from the start. Only the five Batch 1 launch spokes are linked. The other 12 are unlinked names marked coming soon, and switch to live links when those pages publish. The hub linking question is closed.
+**Revision:** 22 December 2026 — all 17 industry spokes are live; hub links every industry and drops "(coming soon)" labels.
 
 ## Proposed title, meta, and H1
 
@@ -37,10 +37,10 @@ see [pricing](/pricing)
 **[law firms](/industries/law-firms)**  
 basic screening, urgent flags, and consultation booking. it does not give legal advice.
 
-**financial advisors** (coming soon)  
+**[financial advisors](/industries/financial-advisors)**  
 books or routes the caller to a registered person. it does not give investment advice.
 
-**insurance agents** (coming soon)  
+**[insurance agents](/industries/insurance-agents)**  
 after-hours first notice of loss and quote capture. it does not quote or bind coverage.
 
 ### clinics and practices
@@ -51,10 +51,10 @@ schedules routine visits, captures requests for staff, and routes urgent calls. 
 **[dental](/industries/dental)**  
 answers busy and after-hours calls, books the chair, and hands off when a person is needed.
 
-**veterinary** (coming soon)  
+**[veterinary](/industries/veterinary)**  
 books visits and routes after-hours calls. it does not give treatment advice.
 
-**chiropractic** (coming soon)  
+**[chiropractic](/industries/chiropractic)**  
 care-plan rebooking, overflow during adjusting hours, and PI or lien intake. this isn't a medical-office page with the label changed.
 
 ### trades and property
@@ -65,40 +65,40 @@ sorts emergency heat and cool from routine work, and can alert the on-call techn
 **[property management](/industries/property-management)**  
 splits tenant, owner, and vendor calls, and routes habitability emergencies.
 
-**plumbers** (coming soon)  
+**[plumbers](/industries/plumbers)**  
 takes burst-pipe and routine plumbing calls, with a way to reach the on-call person.
 
-**electricians** (coming soon)  
+**[electricians](/industries/electricians)**  
 intake for outages and electrical safety concerns, routed per the company's rules.
 
-**contractors** (coming soon)  
+**[contractors](/industries/contractors)**  
 bid requests and project coordination, not a relabeled emergency-trade page.
 
-**roofing** (coming soon)  
+**[roofing](/industries/roofing)**  
 storm, tarp, and insurance intake, with the company's after-hours rules applied.
 
 ### other businesses
 
-**automotive** (coming soon)  
+**[automotive](/industries/automotive)**  
 books the visit. job status is available only when connected to the shop's system.
 
-**real estate** (coming soon)  
+**[real estate](/industries/real-estate)**  
 lead and showing calls for buyers and sellers, not tenant maintenance.
 
-**salons** (coming soon)  
+**[salons](/industries/salons)**  
 books into the salon's existing tools, rather than replacing them.
 
-**restaurants** (coming soon)  
+**[restaurants](/industries/restaurants)**  
 reservations, hours, events, and phone or takeout orders.
 
 ### prefer to see the product first?
 
-start with the [AI receptionist](/ai-receptionist) product page, or read how a [warm transfer](/warm-transfer) works when a person is needed. plan details live on [pricing](/pricing).
+start with the [AI receptionist](/ai-receptionist) product page, or read how a [warm transfer](/warm-transfer) works when a person is needed. plan details live on [pricing](/pricing). related feature pages include [multilingual answering service](/multilingual-answering-service), [white label](/white-label), and [best AI answering service](/best-ai-answering-service).
 
 ### FAQ
 
 **do you serve my industry?**  
-if the name is a link, open that page for the specifics. if it says coming soon, that page isn't live yet. [request voice demo](/contact) or use the contact path and tell us what the line needs to do.
+open the matching industry page for the specifics, or [request voice demo](/contact) and tell us what the line needs to do.
 
 ### hear it on your line
 
@@ -111,34 +111,36 @@ if the name is a link, open that page for the specifics. if it says coming soon,
 - [x] `/industries/dental` — "dental"
 - [x] `/industries/hvac` — "HVAC"
 - [x] `/industries/property-management` — "property management"
-- [ ] `/industries/financial-advisors` — named, coming soon; no href until the page publishes
-- [ ] `/industries/insurance-agents` — named, coming soon; no href until the page publishes
-- [ ] `/industries/veterinary` — named, coming soon; no href until the page publishes
-- [ ] `/industries/chiropractic` — named, coming soon; no href until the page publishes
-- [ ] `/industries/plumbers` — named, coming soon; no href until the page publishes
-- [ ] `/industries/electricians` — named, coming soon; no href until the page publishes
-- [ ] `/industries/contractors` — named, coming soon; no href until the page publishes
-- [ ] `/industries/roofing` — named, coming soon; no href until the page publishes
-- [ ] `/industries/automotive` — named, coming soon; no href until the page publishes
-- [ ] `/industries/real-estate` — named, coming soon; no href until the page publishes
-- [ ] `/industries/salons` — named, coming soon; no href until the page publishes
-- [ ] `/industries/restaurants` — named, coming soon; no href until the page publishes
+- [x] `/industries/financial-advisors` — "financial advisors"
+- [x] `/industries/insurance-agents` — "insurance agents"
+- [x] `/industries/veterinary` — "veterinary"
+- [x] `/industries/chiropractic` — "chiropractic"
+- [x] `/industries/plumbers` — "plumbers"
+- [x] `/industries/electricians` — "electricians"
+- [x] `/industries/contractors` — "contractors"
+- [x] `/industries/roofing` — "roofing"
+- [x] `/industries/automotive` — "automotive"
+- [x] `/industries/real-estate` — "real estate"
+- [x] `/industries/salons` — "salons"
+- [x] `/industries/restaurants` — "restaurants"
 - [x] `/ai-receptionist` — "AI receptionist"
 - [x] `/pricing` — "pricing"
 - [x] `/warm-transfer` — "warm transfer"
+- [x] `/multilingual-answering-service` — "multilingual answering service"
+- [x] `/white-label` — "white label"
+- [x] `/best-ai-answering-service` — "best AI answering service"
 - [x] `/contact` — request voice demo
 - [x] `https://www.agentomatic.in/signup` — start a free trial
 
-Breadcrumb when built: Home → Industries. Feature-page links are omitted so the cards stay short.
+Breadcrumb when built: Home → Industries.
 
 ## Humanizer notes
 
 Ran `humanizer_humanize_text` (business, meaning preserved) on the draft page copy. Mechanical risk score 10 LOW → 5 LOW via contractions. The mechanical rewrite flattened markdown, so it was not used as the body. A copy-edit pass applied contractions by hand and kept each vertical's unique line. First-person voice was not added beyond the existing "tell us" in the FAQ. No industry counts or logos were added.
 
-Copy-editing: title and H1 stay descriptive hub labels, not spoke heads. A founder decision on 21 November 2026 restored all 17 industry cards. Only the five Batch 1 launch spokes are linked. The other 12 keep their unique lines as unlinked names marked coming soon.
+Copy-editing: title and H1 stay descriptive hub labels, not spoke heads. All 17 industry cards are linked.
 
 ## Open questions
 
-- Industries hub listing: closed. Founder (via CoS, 21 November 2026, Asia/Calcutta): list all 17 industries from the start. Only the five Batch 1 launch spokes have hrefs (law firms, medical, dental, HVAC, property management). The other 12 appear as plain names with "coming soon" and no href, and each switches to a live link when its page publishes.
-- Batch 1 launch linking: public hrefs are limited to the nine Batch 1 pages plus `/contact`, `/solutions`, and `/blog/the-hand-off-gap`. `/solutions` and `/blog/the-hand-off-gap` were confirmed live (HTTP 200) on 21 November 2026. HOLD URLs that 404'd on that check may be named in body text but are not href'd.
+- Industries hub listing: all 17 industry spokes are live and linked; "(coming soon)" labels removed.
 - Trial CTA: resolved 25 November 2026 (founder via CoS, Asia/Calcutta). `start a free trial` links `https://www.agentomatic.in/signup`. Sign up in the app, no card needed, with free credits; when the credits run out, add a payment method in the app. Never state a trial length or a credit amount.

@@ -23,6 +23,12 @@ test("homepage pack meets Phase 6 extractability floor (~500 words, ≥5 FAQ)", 
   assert.ok(homeFaqs.length >= 5, `expected ≥5 FAQ, got ${homeFaqs.length}`);
 });
 
+test("homepage pack uses the 100+ language claim", () => {
+  const text = homeCrawlablePlainText();
+  assert.match(text, /100\+ languages/);
+  assert.doesNotMatch(text, /17\+ languages/);
+});
+
 test("homepage pack defines AI receptionist with AI front desk alias", () => {
   const body = homeProductDefinition.body;
   assert.match(body, /AI receptionist/i);
